@@ -1,8 +1,0 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
-<root>
-	<car language="en">DetroitDiesel</car>
-	<car language="cn">DetroitDiesel</car>
-	<address>https://login-dtna.prd.freightliner.com/siteminderagent/forms/FTLloginPWC.fcc?TYPE=100728833&amp;REALMOID=06-2c8c9dd1-2a93-111c-a8a3-83e23d730cb3&amp;GUID=&amp;SMAUTHREASON=0&amp;METHOD=GET&amp;SMAGENTNAME=$SM$MAukjK9Qz5ph2XiZwB%2f2iyIVub5GlDV2ykz67mLQ35pFzttnay2BNmpHrElZ50pJIcOd37xWoBDpDsjn5Ys3eCJ7O4Nr3GwL&amp;TARGET=$SM$https%3a%2f%2fdtnacontent-dtna%2eprd%2efreightliner%2ecom%2fcontent%2fdtna-connect%2fit%2fdownload-center%2ehtml</address>
-	<version>V2.00.13</version>
-	<date>2019.04.18</date>
-</root>

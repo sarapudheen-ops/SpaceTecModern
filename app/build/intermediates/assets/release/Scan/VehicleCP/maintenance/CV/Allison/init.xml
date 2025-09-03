@@ -1,8 +1,0 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
-<root>
-	<car language="en">Allison</car>
-	<car language="cn">Allison</car>
-	<address>https://hub.allisontransmission.com/login?URLToLoad=https%3A%2F%2Fhub.allisontransmission.com%2F</address>
-	<version>V2.00.13</version>
-	<date>2019.04.18</date>
-</root>

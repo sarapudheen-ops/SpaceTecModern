@@ -1,0 +1,1457 @@
+46	13M	Man Truck And Bus Corporation	Buses	CVBMan
+52	145	Hyundai Steel Industries Inc	Trucks	CVTHyundaild
+66	145	CVTHyundaild,CVTHyundai Steel Industries Inc	Trucks	CVTHyundai
+39	14H	U-Haul Intl	Trucks	CVTInternational
+42	163	Volvo Road Machinery	Machines	CVMVolvo
+35	18B	Bock Industries	Trucks	CVTIsuzu
+37	18B	Bock Industries	Trucks	CVTIsuzuhd
+34	18B	Bock Industries	Buses	CVBIsuzu
+38	18D	DRI Industries Inc	Trucks	CVTIsuzu
+40	18D	DRI Industries Inc	Trucks	CVTIsuzuhd
+37	18D	DRI Industries Inc	Buses	CVBIsuzu
+53	1A9754	American Eagle Trailers Inc	Trucks	CVTSprinter
+42	1B9094	Bock Industries Inc	Trucks	CVTIsuzu
+44	1B9094	Bock Industries Inc	Trucks	CVTIsuzuhd
+41	1B9094	Bock Industries Inc	Buses	CVBIsuzu
+51	1B9581	Bluebird International Inc	Buses	CVBBluebird
+37	1B9625	Brazier Trailers	Trucks	CVTBmc
+44	1BA	Blue Bird Body Company	Buses	CVBBluebird
+44	1BB	Blue Bird Body Company	Buses	CVBBluebird
+44	1BC	Blue Bird Body Company	Buses	CVBBluebird
+44	1BD	Blue Bird Body Company	Buses	CVBBluebird
+44	1BE	Blue Bird Body Company	Buses	CVBBluebird
+44	1BF	Blue Bird Body Company	Buses	CVBBluebird
+44	1BG	Blue Bird Body Company	Buses	CVBBluebird
+29	1C4	FCA US LLC	Trucks	CVTFiat
+30	1C6	FCA US LLC	Trucks	CVTDodge
+30	1C7	FCA US LLC	Trucks	CVTDodge
+41	1C9334	Capacity Trucks	Trucks	CVTCapacity
+30	1D4	FCA US LLC	Trucks	CVTDodge
+30	1D6	FCA US LLC	Trucks	CVTDodge
+30	1D7	FCA US LLC	Trucks	CVTDodge
+54	1D9143	Donna Ford Manufacturing Company	Trucks	CVTFord
+46	1D9791	Dennis Eagle Inc.	Trucks	CVTDenniseagle
+53	1E9521	Eagle Ford Tanks & Trailers LLC	Trucks	CVTFord
+37	1F1	Ford Motor Company	Trucks	CVTFord
+54	1F8	American Transportation Corporation	Trucks	CVTFord
+42	1F9368	Fords Trailers Sales	Trucks	CVTFord
+36	1F9407	Ford Steel LLC	Trucks	CVTFord
+37	1FC	Ford Motor Company	Trucks	CVTFord
+37	1FD	Ford Motor Company	Trucks	CVTFord
+37	1FT	Ford Motor Company	Trucks	CVTFord
+37	1FL	Ford Motor Company	Trucks	CVTFord
+37	1FM	Ford Motor Company	Trucks	CVTFord
+50	1FN	Felps Manufacturing Corporation	Trucks	CVTFord
+59	1FU	Daimler Trucks North America LLC	Trucks	CVTFreightliner
+59	1FV	Daimler Trucks North America LLC	Trucks	CVTFreightliner
+58	1FV	Daimler Trucks North America LLC	Buses	CVBFreightliner
+38	1G6	General Motors	Trucks	CVTChevrolet
+37	1G9489	GM Welding	Trucks	CVTChevrolet
+38	1GB	General Motors	Trucks	CVTChevrolet
+38	1GD	General Motors	Trucks	CVTChevrolet
+32	1GD	General Motors	Trucks	CVTGmc
+38	1GE	General Motors	Trucks	CVTChevrolet
+34	1GG	General Motors	Trucks	CVTIsuzu
+36	1GG	General Motors	Trucks	CVTIsuzuhd
+27	1GG	CVBIsuzu	Buses	CVBIsuzu
+38	1GJ	General Motors	Trucks	CVTChevrolet
+42	1GL	Gladiator Incorporated	Trucks	CVTDodge
+38	1GM	General Motors	Trucks	CVTChevrolet
+38	1GN	General Motors	Trucks	CVTChevrolet
+32	1GT	General Motors	Trucks	CVTGmc
+38	1GY	General Motors	Trucks	CVTChevrolet
+36	1H9060	Hino Motor USA	Trucks	CVTHino
+38	1H9060	Hino Motor USA	Trucks	CVTHinohd
+35	1H9714	HBC Group LLC	Buses	CVBHiger
+40	1HA	Navistar Inc	Trucks	CVTInternational
+56	1HB	Heller Truck Body Corporation	Buses	CVBInternational
+40	1HC	Navistar Inc	Trucks	CVTInternational
+40	1HE	Navistar Inc	Trucks	CVTInternational
+40	1HP	Navistar Inc	Trucks	CVTInternational
+40	1HR	Navistar Inc	Trucks	CVTInternational
+40	1HS	Navistar Inc	Trucks	CVTInternational
+40	1HT	Navistar Inc	Trucks	CVTInternational
+39	1HV	Navistar Inc	Buses	CVBInternational
+30	1J4	FCA US LLC	Trucks	CVTDodge
+30	1J7	FCA US LLC	Trucks	CVTDodge
+43	1KB	Custom Chassis Products	Trucks	CVTIsuzu
+45	1KB	Custom Chassis Products	Trucks	CVTIsuzuhd
+27	1KB	CVBIsuzu	Buses	CVBIsuzu
+43	1KD	Custom Chassis Products	Trucks	CVTIsuzu
+45	1KD	Custom Chassis Products	Trucks	CVTIsuzuhd
+27	1KD	CVBIsuzu	Buses	CVBIsuzu
+35	1M1	Volvo Powertrain	Trucks	CVTMack
+35	1M2	Volvo Powertrain	Trucks	CVTMack
+35	1M3	Volvo Powertrain	Trucks	CVTMack
+35	1M4	Volvo Powertrain	Trucks	CVTMack
+47	1M9190	Isuzu Motors America LLC	Trucks	CVTIsuzu
+49	1M9190	Isuzu Motors America LLC	Trucks	CVTIsuzuhd
+30	1M9190	CVBIsuzu	Buses	CVBIsuzu
+31	1N1	PACCAR Inc	Expert	CVEPaccar
+31	1N2	PACCAR Inc	Expert	CVEPaccar
+46	1N6	Nissan Motor Mfg Corp USA	Trucks	CVTNissan
+31	1ND	PACCAR Inc	Expert	CVEPaccar
+37	1NJ	Ford Motor Company	Trucks	CVTFord
+33	1NK	PACCAR Inc	Trucks	CVTKenworth
+31	1NK	PACCAR Inc	Expert	CVEPaccar
+34	1NP	PACCAR Inc	Trucks	CVTPeterbilt
+40	1P9323	Precison Welding	Expert	CVEPaccar
+51	1P9760	Premier Motorcoach Company LLC	Trucks	CVTGmc
+57	1P9770	Prestige Motorcoach Corporation	Trucks	CVTSprinter
+40	1R9171	R C Mcleod Co	Trucks	CVTPeterbilt
+48	1S9098	Saab Scania of America In	Buses	CVBScania
+47	1S9410	Savage Manufacturing Corp	Trucks	CVTMack
+32	1SM	Airstream Inc	Trucks	CVTFiat
+41	1ST	Airstream Inc	Trucks	CVTInternational
+47	1T7	Thomas Built Buses Inc	Buses	CVBThomasbuilt
+47	1T8	Thomas Built Buses Inc	Buses	CVBThomasbuilt
+41	1TH	International	Trucks	CVTInternational
+36	1VH	Daimler Commercial	Buses	CVBBenz
+53	1W9204	Workhorse Utility Trailers	Trucks	CVTWorkhorse
+60	1W9419	Workhorse Industries of Texas Inc	Trucks	CVTWorkhorse
+51	1W9508	Woody's Dodge-Jeep-Eagle Inc	Trucks	CVTDodge
+49	1W9532	Workhorse Trailers LLC	Trucks	CVTWorkhorse
+31	1X1	PACCAR Inc	Expert	CVEPaccar
+31	1X2	PACCAR Inc	Expert	CVEPaccar
+31	1XD	PACCAR Inc	Expert	CVEPaccar
+33	1XK	PACCAR Inc	Trucks	CVTKenworth
+34	1XP	PACCAR Inc	Trucks	CVTPeterbilt
+50	1YV	Auto Alliance International Inc	Trucks	CVTFord
+51	1YV	Auto Alliance International Inc	Trucks	CVTMazda
+50	1YX	Auto Alliance International Inc	Trucks	CVTFord
+51	1YX	Auto Alliance International Inc	Trucks	CVTMazda
+50	1YY	Auto Alliance International Inc	Trucks	CVTFord
+51	1YY	Auto Alliance International Inc	Trucks	CVTMazda
+35	1Z7	FCA US LLC	Trucks	CVTMitsubishi
+43	1Z9346	Isuzu Diesel Midwest	Trucks	CVTIsuzu
+45	1Z9346	Isuzu Diesel Midwest	Trucks	CVTIsuzuhd
+30	1Z9346	CVBIsuzu	Buses	CVBIsuzu
+50	1ZX	Auto Alliance International Inc	Trucks	CVTFord
+51	1ZX	Auto Alliance International Inc	Trucks	CVTMazda
+50	1ZY	Auto Alliance International Inc	Trucks	CVTFord
+51	1ZY	Auto Alliance International Inc	Trucks	CVTMazda
+51	1ZZ	Auto Alliance International Inc	Trucks	CVTMazda
+50	1ZZ	Auto Alliance International Inc	Trucks	CVTFord
+41	2AY	Hino Motors Canada Ltd	Trucks	CVTHino
+41	2AZ	Hino Motors Canada Ltd	Trucks	CVTHino
+34	2B3	FCA Canada Inc	Trucks	CVTDodge
+34	2B4	FCA Canada Inc	Trucks	CVTDodge
+34	2B5	FCA Canada Inc	Trucks	CVTDodge
+34	2B6	FCA Canada Inc	Trucks	CVTDodge
+34	2B7	FCA Canada Inc	Trucks	CVTDodge
+44	2C0	Cami Automotive Inc.	Trucks	CVTChevrolet
+33	2CK	CAMI Automotive	Trucks	CVTGmc
+39	2CN	CAMI Automotive	Trucks	CVTChevrolet
+39	2CT	CAMI Automotive	Trucks	CVTChevrolet
+55	2FD	Ford Motor Company of Canada Limited	Trucks	CVTFord
+34	2FE	Fruehauf Canada	Trucks	CVTFord
+53	2FJ	Freightliner of Canada Ltd	Trucks	CVTFreightliner
+53	2FS	Freightliner of Canada Ltd	Trucks	CVTFreightliner
+53	2FU	Freightliner of Canada Ltd	Trucks	CVTFreightliner
+53	2FV	Freightliner of Canada Ltd	Trucks	CVTFreightliner
+53	2FW	Freightliner Sterling Division	Trucks	CVTSterling
+57	2FW	Freightliner Sterling Division	Trucks	CVTFreightliner
+57	2FZ	Freightliner Sterling Division	Trucks	CVTFreightliner
+53	2FZ	Freightliner Sterling Division	Trucks	CVTSterling
+50	2GD	General Motors of Canada Limited	Trucks	CVTGmc
+56	2GE	General Motors of Canada Limited	Trucks	CVTChevrolet
+50	2GH	General Motors of Canada Limited	Trucks	CVTGmc
+56	2GJ	General Motors of Canada Limited	Trucks	CVTChevrolet
+56	2GK	General Motors of Canada Limited	Trucks	CVTChevrolet
+56	2GN	General Motors of Canada Limited	Trucks	CVTChevrolet
+50	2GT	General Motors of Canada Limited	Trucks	CVTGmc
+47	2HA	Navistar Canada Inc	Trucks	CVTInternational
+48	2HB	Holland Equipment Ltd	Buses	CVBInternational
+47	2HC	Navistar Canada Inc	Trucks	CVTInternational
+47	2HE	Navistar Canada Inc	Trucks	CVTInternational
+47	2HP	Navistar Canada Inc	Trucks	CVTInternational
+47	2HR	Navistar Canada Inc	Trucks	CVTInternational
+47	2HS	Navistar Canada Inc	Trucks	CVTInternational
+47	2HT	Navistar Canada Inc	Trucks	CVTInternational
+46	2HV	Navistar Canada Inc	Buses	CVBInternational
+55	2LJ	Ford Motor Company of Canada Limited	Trucks	CVTFord
+55	2LM	Ford Motor Company of Canada Limited	Trucks	CVTFord
+34	2M1	Mack Canada Inc	Trucks	CVTMack
+34	2M2	Mack Canada Inc	Trucks	CVTMack
+34	2M3	Mack Canada Inc	Trucks	CVTMack
+34	2M4	Mack Canada Inc	Trucks	CVTMack
+34	2MA	Mack Canada Inc	Trucks	CVTMack
+34	2MC	Mack Canada Inc	Trucks	CVTMack
+34	2MK	Mack Canada Inc	Trucks	CVTMack
+34	2MT	Mack Canada Inc	Trucks	CVTMack
+48	2NK	Canadian Kenworth Company	Trucks	CVTKenworth
+49	2NP	Canadian Kenworth Company	Trucks	CVTPeterbilt
+42	2NV	Volvo Group Canada Inc.	Buses	CVBVolvo
+42	2PC	Volvo Group Canada Inc.	Buses	CVBVolvo
+48	2S9010	Saturn Industries Ltd	Trucks	CVTChevrolet
+49	2WA	Western Star Trucks Inc	Trucks	CVTWesternstar
+49	2WB	Western Star Trucks Inc	Trucks	CVTWesternstar
+49	2WD	Western Star Trucks Inc	Trucks	CVTWesternstar
+49	2WE	Western Star Trucks Inc	Trucks	CVTWesternstar
+49	2WH	Western Star Trucks Inc	Trucks	CVTWesternstar
+49	2WJ	Western Star Trucks Inc	Trucks	CVTWesternstar
+49	2WK	Western Star Trucks Inc	Trucks	CVTWesternstar
+49	2WL	Western Star Trucks Inc	Trucks	CVTWesternstar
+49	2WM	Western Star Trucks Inc	Trucks	CVTWesternstar
+49	2WN	Western Star Trucks Inc	Trucks	CVTWesternstar
+49	2WP	Western Star Trucks Inc	Trucks	CVTWesternstar
+49	2WS	Western Star Trucks Inc	Trucks	CVTWesternstar
+49	2WU	Western Star Trucks Inc	Trucks	CVTWesternstar
+49	2WX	Western Star Trucks Inc	Trucks	CVTWesternstar
+49	2WY	Western Star Trucks Inc	Trucks	CVTWesternstar
+48	2XK	Canadian Kenworth Company	Trucks	CVTKenworth
+49	2XP	Canadian Kenworth Company	Trucks	CVTPeterbilt
+56	3AK	Daimler Vehiculos Comerciales	Trucks	CVTFreightliner
+55	3AL	Daimler Vehiculos Comerciales	Buses	CVBFreightliner
+56	3AL	Daimler Vehiculos Comerciales	Trucks	CVTFreightliner
+26	3AX	SCANIA	Buses	CVBScania
+46	3AX	Scania De Mexico SA de CV	Trucks	CVTScania
+43	3B5	FCA Mexico S.A. de C.V.	Trucks	CVTDodge
+43	3B6	FCA Mexico S.A. de C.V.	Trucks	CVTDodge
+43	3B7	FCA Mexico S.A. de C.V.	Trucks	CVTDodge
+27	3BE	SCANIA	Trucks	CVTScania
+45	3BE	Scania De Mexico SA de CV	Buses	CVBScania
+45	3BH	Western Star Trucks	Trucks	CVTWesternstar
+45	3BJ	Western Star Trucks	Trucks	CVTWesternstar
+49	3BK	Kenworth Mexicana SA de CV	Trucks	CVTKenworth
+50	3BP	Kenworth Mexicana SA de CV	Trucks	CVTPeterbilt
+45	3BR	Renault Mexico Sa De Cv	Trucks	CVTRenault
+42	3C4	FCA Mexico S.A. de C.V.	Trucks	CVTFiat
+43	3C6	FCA Mexico S.A. de C.V.	Trucks	CVTDodge
+43	3C7	FCA Mexico S.A. de C.V.	Trucks	CVTDodge
+49	3CE	Volvo Buses de Mexico SA de CV	Buses	CVBVolvo
+43	3D2	FCA Mexico S.A. de C.V.	Trucks	CVTDodge
+43	3D6	FCA Mexico S.A. de C.V.	Trucks	CVTDodge
+43	3D7	FCA Mexico S.A. de C.V.	Trucks	CVTDodge
+49	3F6	Daimler de Mexico SA de CV	Trucks	CVTSterling
+46	3F9025	Ferrostaal Mexico SA de CV	Buses	CVBMan
+47	3F9025	Ferrostaal Mexico SA de CV	Trucks	CVTMan
+41	3FB	Ford Motor Co SA de CV	Trucks	CVTFord
+41	3FC	Ford Motor Co SA de CV	Trucks	CVTFord
+41	3FD	Ford Motor Co SA de CV	Trucks	CVTFord
+41	3FE	Ford Motor Co SA de CV	Trucks	CVTFord
+41	3FM	Ford Motor Co SA de CV	Trucks	CVTFord
+48	3FN	Navistar Mexico S DE RL DE CV	Trucks	CVTFord
+48	3FP	Navistar Mexico S DE RL DE CV	Trucks	CVTFord
+48	3FR	Navistar Mexico S DE RL DE CV	Trucks	CVTFord
+48	3FS	Navistar Mexico S DE RL DE CV	Trucks	CVTFord
+41	3FT	Ford Motor Co SA de CV	Trucks	CVTFord
+62	3G2	General Motors de Mexico S de RL de CV	Trucks	CVTChevrolet
+62	3G5	General Motors de Mexico S de RL de CV	Trucks	CVTChevrolet
+62	3G7	General Motors de Mexico S de RL de CV	Trucks	CVTChevrolet
+62	3G8	General Motors de Mexico S de RL de CV	Trucks	CVTChevrolet
+62	3GB	General Motors de Mexico S de RL de CV	Trucks	CVTChevrolet
+56	3GD	General Motors de Mexico S de RL de CV	Trucks	CVTGmc
+62	3GG	General Motors de Mexico S de RL de CV	Trucks	CVTChevrolet
+62	3GK	General Motors de Mexico S de RL de CV	Trucks	CVTChevrolet
+62	3GN	General Motors de Mexico S de RL de CV	Trucks	CVTChevrolet
+62	3GT	General Motors de Mexico S de RL de CV	Trucks	CVTChevrolet
+62	3GY	General Motors de Mexico S de RL de CV	Trucks	CVTChevrolet
+64	3H3	CVTHyundaild,CVTHyundai de Mexico SA de CV	Trucks	CVTHyundai
+50	3H3	Hyundai de Mexico SA de CV	Trucks	CVTHyundaild
+57	3HA	Navistar Mexico S DE RL DE CV	Trucks	CVTInternational
+56	3HB	Navistar Mexico S DE RL DE CV	Buses	CVBInternational
+57	3HC	Navistar Mexico S DE RL DE CV	Trucks	CVTInternational
+57	3HR	Navistar Mexico S DE RL DE CV	Trucks	CVTInternational
+57	3HS	Navistar Mexico S DE RL DE CV	Trucks	CVTInternational
+57	3HT	Navistar Mexico S DE RL DE CV	Trucks	CVTInternational
+56	3HV	Navistar Mexico S DE RL DE CV	Buses	CVBInternational
+47	3MB	Daimler Vehiculos Comerciales	Buses	CVBBenz
+45	3N6	Nissan Mexicana SA de CV	Trucks	CVTNissan
+45	3N8	Nissan Mexicana SA de CV	Trucks	CVTNissan
+50	3NA	Blue Bird de Mexico SA de CV	Buses	CVBBluebird
+50	3NB	Blue Bird de Mexico SA de CV	Buses	CVBBluebird
+50	3NC	Blue Bird de Mexico SA de CV	Buses	CVBBluebird
+50	3ND	Blue Bird de Mexico SA de CV	Buses	CVBBluebird
+49	3NK	Kenworth Mexicana SA de CV	Trucks	CVTKenworth
+49	3NM	Kenworth Mexicana SA de CV	Trucks	CVTKenworth
+45	3NP	Nissan Mexicana SA de CV	Trucks	CVTNissan
+46	3PC	Nissan North America Inc.	Trucks	CVTNissan
+61	3TM	Toyota Motor Mfg De Baja California S De	Trucks	CVTToyota
+49	3WK	Kenworth Mexicana SA de CV	Trucks	CVTKenworth
+49	3WM	Kenworth Mexicana SA de CV	Trucks	CVTKenworth
+50	3WP	Kenworth Mexicana SA de CV	Trucks	CVTPeterbilt
+49	3XK	Kenworth Mexicana SA de CV	Trucks	CVTKenworth
+47	453	Suburu Isuzu Automotive Inc	Trucks	CVTIsuzu
+49	453	Suburu Isuzu Automotive Inc	Trucks	CVTIsuzuhd
+27	453	CVBIsuzu	Buses	CVBIsuzu
+47	454	Suburu Isuzu Automotive Inc	Trucks	CVTIsuzu
+49	454	Suburu Isuzu Automotive Inc	Trucks	CVTIsuzuhd
+27	454	CVBIsuzu	Buses	CVBIsuzu
+55	480	Daimler Trucks North America LLC	Trucks	CVTSterling
+43	48B	United Express Line Inc	Trucks	CVTIsuzu
+45	48B	United Express Line Inc	Trucks	CVTIsuzuhd
+27	48B	CVBIsuzu	Buses	CVBIsuzu
+55	49H	Daimler Trucks North America LLC	Trucks	CVTSterling
+39	4B9038	BYD Coach & Bus LLC	Buses	CVBByd
+39	4B9174	BYD Coach & Bus LLC	Buses	CVBByd
+52	4B9180	Bluebird Turf Products LLLP	Buses	CVBBluebird
+41	4C9260	Capacity Trucks	Trucks	CVTCapacity
+37	4DR	IC Bus LLC	Buses	CVBInternational
+38	4F4	Ford Motor Company	Trucks	CVTMazda
+33	4GD	General Motors	Trucks	CVTOpel
+34	4GT	General Motors	Trucks	CVTIsuzu
+36	4GT	General Motors	Trucks	CVTIsuzuhd
+27	4GT	CVBIsuzu	Buses	CVBIsuzu
+42	4H0	Volvo Road Machinery	Machines	CVMVolvo
+30	4J4	FCA US LLC	Trucks	CVTDodge
+41	4K8	Big Tex Trailer World	Trucks	CVTIsuzu
+43	4K8	Big Tex Trailer World	Trucks	CVTIsuzuhd
+27	4K8	CVBIsuzu	Buses	CVBIsuzu
+38	4KA	IC Bus LLC	Trucks	CVTInternational
+37	4KA	IC Bus LLC	Buses	CVBInternational
+38	4KB	General Motors	Trucks	CVTChevrolet
+32	4KD	General Motors	Trucks	CVTGmc
+34	4KL	General Motors	Trucks	CVTIsuzu
+36	4KL	General Motors	Trucks	CVTIsuzuhd
+27	4KL	CVBIsuzu	Buses	CVBIsuzu
+38	4LM	Capacity Trucks	Trucks	CVTCapacity
+37	4M4	Ford Motor Company	Trucks	CVTFord
+39	4N2	Ford Motor Company	Trucks	CVTNissan
+39	4N3	Ford Motor Company	Trucks	CVTNissan
+39	4N4	Ford Motor Company	Trucks	CVTNissan
+38	4NS	General Motors	Trucks	CVTChevrolet
+38	4NT	General Motors	Trucks	CVTChevrolet
+34	4NU	General Motors	Trucks	CVTIsuzu
+36	4NU	General Motors	Trucks	CVTIsuzuhd
+27	4NU	CVBIsuzu	Buses	CVBIsuzu
+42	4RK	Volvo Group Canada Inc.	Buses	CVBVolvo
+44	4S1	Isuzu Motors America LLC	Trucks	CVTIsuzu
+46	4S1	Isuzu Motors America LLC	Trucks	CVTIsuzuhd
+27	4S1	CVBIsuzu	Buses	CVBIsuzu
+44	4S2	Isuzu Motors America LLC	Trucks	CVTIsuzu
+46	4S2	Isuzu Motors America LLC	Trucks	CVTIsuzuhd
+27	4S2	CVBIsuzu	Buses	CVBIsuzu
+44	4S5	Isuzu Motors America LLC	Trucks	CVTIsuzu
+46	4S5	Isuzu Motors America LLC	Trucks	CVTIsuzuhd
+27	4S5	CVBIsuzu	Buses	CVBIsuzu
+44	4TA	Toyota Auto Body Co Inc	Trucks	CVTToyota
+37	4TJ	Texan Truck Body	Trucks	CVTToyota
+59	4UZ	Freightliner Custom Chassis Corp	Trucks	CVTFreightliner
+46	4V1	Volvo Trucks North America	Trucks	CVTVolvo
+46	4V2	Volvo Trucks North America	Trucks	CVTVolvo
+46	4V3	Volvo Trucks North America	Trucks	CVTVolvo
+46	4V4	Volvo Trucks North America	Trucks	CVTVolvo
+46	4V5	Volvo Trucks North America	Trucks	CVTVolvo
+46	4V6	Volvo Trucks North America	Trucks	CVTVolvo
+46	4V7	Volvo Trucks North America	Trucks	CVTVolvo
+46	4V8	Volvo Trucks North America	Trucks	CVTVolvo
+46	4VA	Volvo Trucks North America	Trucks	CVTVolvo
+46	4VB	Volvo Trucks North America	Trucks	CVTVolvo
+46	4VC	Volvo Trucks North America	Trucks	CVTVolvo
+46	4VD	Volvo Trucks North America	Trucks	CVTVolvo
+46	4VE	Volvo Trucks North America	Trucks	CVTVolvo
+46	4VF	Volvo Trucks North America	Trucks	CVTVolvo
+46	4VG	Volvo Trucks North America	Trucks	CVTVolvo
+46	4VH	Volvo Trucks North America	Trucks	CVTVolvo
+46	4VJ	Volvo Trucks North America	Trucks	CVTVolvo
+46	4VK	Volvo Trucks North America	Trucks	CVTVolvo
+41	4WT	Oshkosh Corporation	Trucks	CVTOshkosh
+41	4WU	Oshkosh Corporation	Trucks	CVTOshkosh
+44	516	Autocar Industries LLC	Trucks	CVTAutocar
+68	52U	Navistar-Modec Electric Vehicle Alliance	Trucks	CVTInternational
+68	52V	Navistar-Modec Electric Vehicle Alliance	Trucks	CVTInternational
+44	59P	Workhorse Group Inc.	Trucks	CVTWorkhorse
+44	59R	Workhorse Group Inc.	Trucks	CVTWorkhorse
+37	5AF	ARO of America Inc	Trucks	CVTFord
+52	5B4	Workhorse Custom Chassis LLC	Trucks	CVTWorkhorse
+36	5BP	Solectria Corp	Trucks	CVTHyundai
+38	5BP	Solectria Corp	Trucks	CVTHyundaild
+44	5BV	R & R Enterprises Inc	Trucks	CVTKenworth
+46	5BZ	Nissan Motor Mfg Corp USA	Trucks	CVTNissan
+49	5CJ	Western Star Trucks Inc	Trucks	CVTWesternstar
+49	5CK	Western Star Trucks Inc	Trucks	CVTWesternstar
+36	5DF	Daimler Commercial	Buses	CVBBenz
+51	5DH	Freightliner Custom Chassis Corp	Trucks	CVTBenz
+42	5E1	Volvo Road Machinery	Machines	CVMVolvo
+44	5FB	Fleetwood Enterprises Inc	Trucks	CVTFord
+38	5G1	General Motors	Trucks	CVTChevrolet
+38	5G3	General Motors	Trucks	CVTChevrolet
+38	5G4	General Motors	Trucks	CVTChevrolet
+38	5GA	General Motors	Trucks	CVTChevrolet
+38	5GZ	General Motors	Trucks	CVTChevrolet
+58	5KJ	Daimler Trucks North America LLC	Trucks	CVTWesternstar
+58	5KK	Daimler Trucks North America LLC	Trucks	CVTWesternstar
+37	5LD	Ford Motor Company	Trucks	CVTFord
+46	5N1	Nissan Motor Mfg Corp USA	Trucks	CVTNissan
+61	5NB	Hyundai Motor Manufacturing Alabama LLC	Trucks	CVTHyundai
+63	5NB	Hyundai Motor Manufacturing Alabama LLC	Trucks	CVTHyundaild
+40	5NL	Muletuf Trailer Mfg	Trucks	CVTNissan
+61	5NM	Hyundai Motor Manufacturing Alabama LLC	Trucks	CVTHyundai
+63	5NM	Hyundai Motor Manufacturing Alabama LLC	Trucks	CVTHyundaild
+61	5NT	Hyundai Motor Manufacturing Alabama LLC	Trucks	CVTHyundai
+63	5NT	Hyundai Motor Manufacturing Alabama LLC	Trucks	CVTHyundaild
+47	5P0	Thomas Built Buses Inc	Buses	CVBThomasbuilt
+42	5PV	Hino Motors Mfg USA Inc	Trucks	CVTHino
+41	5PV	Hino Motors Mfg USA Inc	Buses	CVBHino
+52	5T4	Workhorse Custom Chassis LLC	Trucks	CVTWorkhorse
+59	5TB	Toyota Motor Manufacturing Indiana Inc	Trucks	CVTToyota
+58	5TE	Toyota Motor Manufacturing California	Trucks	CVTToyota
+57	5TF	Toyota Motor Manufacturing Texas Inc	Trucks	CVTToyota
+33	5V4	Autocar LLC	Trucks	CVTAutocar
+33	5VC	Autocar LLC	Trucks	CVTAutocar
+37	5WE	IC Bus LLC	Buses	CVBInternational
+54	5XZ	Kia Motors Manufacturing Georgia Inc	Trucks	CVTKia
+54	5Y0	Kia Motors Manufacturing Georgia Inc	Trucks	CVTKia
+61	6F2	International Harvester Australia	Trucks	CVTInternational
+53	6F2	International Harvester Australia	Trucks	CVTIveco
+45	6F5	PACCAR Australia Pty Ltd	Expert	CVEPaccar
+56	6F9002	Western Star Trucks Pty Ltd	Trucks	CVTWesternstar
+42	6FB	Tracer Trailers Pty Ltd	Trucks	CVTFord
+48	6FM	Mack Trucks Australia Pty Ltd	Trucks	CVTMack
+46	6JT	Jeep Australia Pty Limited	Trucks	CVTDodge
+46	6JV	Jeep Australia Pty Limited	Trucks	CVTDodge
+47	6N3	Saturn Quality Trailers	Trucks	CVTChevrolet
+57	7A5	Ford Motor Company Of New Zealand  Ltd	Trucks	CVTFord
+49	7AT	New Zealand Transport Agency	Trucks	CVTNissan
+36	7GZ	Navistar Inc	Trucks	CVTChevrolet
+52	7H4	Hino Motors Manufacturing USA Inc	Trucks	CVTHino
+39	8A3	Scania Argentina SA	Buses	CVBScania
+40	8A3	Scania Argentina SA	Trucks	CVTScania
+37	8A4	Sevel Argentina SA	Trucks	CVTFiat
+46	8AB	Mercedes-Benz Argentina S.A.	Buses	CVBBenz
+47	8AB	Mercedes-Benz Argentina S.A.	Trucks	CVTBenz
+51	8AC	Mercedes-Benz Argentina S.A.	Trucks	CVTSprinter
+50	8AE	Peugeot-Citroen Argentina SA	Trucks	CVTPeugeot
+37	8AF	Ford Argentina SCA	Trucks	CVTFord
+39	8AJ	Toyota Argentina SA	Buses	CVBToyota
+40	8AJ	Toyota Argentina SA	Trucks	CVTToyota
+42	8AN	Nissan Argentina S.A.	Trucks	CVTNissan
+38	8AT	Iveco Argentina SA	Trucks	CVTIveco
+40	8AW	Volkswagen Argentina SA	Trucks	CVTVw
+40	8AX	Volkswagen Argentina SA	Trucks	CVTVw
+40	8AY	Volkswagen Argentina SA	Trucks	CVTVw
+40	8AZ	Volkswagen Argentina SA	Trucks	CVTVw
+48	8B4	Mercedes-Benz Argentina S.A.	Trucks	CVTDodge
+51	8BN	Mercedes-Benz Argentina S.A.	Trucks	CVTSprinter
+46	8BR	Mercedes-Benz Argentina S.A.	Buses	CVBBenz
+55	8D1	International Manufacture SA	Buses	CVBInternational
+47	8GG	General Motors Chile SA	Trucks	CVTChevrolet
+75	8L3	Negocios Automotrices NeoCVTHyundaild,CVTHyundai S.A.	Trucks	CVTHyundai
+61	8L3	Negocios Automotrices NeoHyundai S.A.	Trucks	CVTHyundaild
+49	8LB	Omnibus BB Transportes SA	Trucks	CVTChevrolet
+32	8LB	CVTIsuzuhd	Trucks	CVTIsuzuhd
+28	8LB	CVTIsuzu	Trucks	CVTIsuzu
+27	8LB	CVBIsuzu	Buses	CVBIsuzu
+53	8LH	General Motors Del Ecuador SA	Trucks	CVTChevrolet
+44	8XA	Toyota De Venezuela C A	Trucks	CVTToyota
+42	8XF	Mack De Venezuela CA	Trucks	CVTRenault
+39	8XG	Mack De Venezuela CA	Trucks	CVTMack
+42	8XJ	Mack De Venezuela CA	Trucks	CVTRenault
+37	8Y4	 de Venezuela LLC	Trucks	CVTDodge
+37	8Y8	 de Venezuela LLC	Trucks	CVTDodge
+45	8YT	Ford Motor de Venezuela SA	Trucks	CVTFord
+49	8ZC	General Motors Venezolana	Trucks	CVTChevrolet
+64	935	Peugeot Citroen Do Brasil Automoveis Ltd	Trucks	CVTCitroenld
+62	935	Peugeot Citroen Do Brasil Automoveis Ltd	Trucks	CVTPeugeot
+49	93K	Volvo do Brasil Veiculos Ltda	Trucks	CVTVolvo
+62	93M	International Industria Automotiva	Trucks	CVTInternational
+44	93R	Ford Motor Co Brasil Ltda	Trucks	CVTFord
+62	93S	International Industria Automotiva	Trucks	CVTInternational
+61	93V	International Industria Automotiva	Buses	CVBInternational
+53	94D	Nissan Do Brasil Automobeis Ltda	Trucks	CVTNissan
+57	953	Volkswagen Caminhoes E Onibus Ind.ComæŽ³	Trucks	CVTVw
+47	95P	Caoa Montadora Veiculos A	Trucks	CVTHyundai
+49	95P	Caoa Montadora Veiculos A	Trucks	CVTHyundaild
+56	979100	DAF Caminhoes Brasil Industria Ltda	Trucks	CVTDaf
+43	988	CVTFiat Automoveis Ltda.	Trucks	CVTFiat
+53	98P	DAF Caminhoes Brasil Industria Ltda	Trucks	CVTDaf
+45	9AC	Industrial Cabrini S/A	Trucks	CVTSprinter
+55	9B9CV5	Volvo Equipamentos de Construcao	Trucks	CVTVolvo
+40	9BD	CVTFiat Automoveis SA	Trucks	CVTFiat
+44	9BE	CVTFiat Diesel Brasil S/A	Trucks	CVTFiat
+50	9BF	Ford Motor Company Brasil Ltda.	Trucks	CVTFord
+57	9BH	Hyundai Motor Brasil Montadora De	Trucks	CVTHyundaild
+55	9BH	Hyundai Motor Brasil Montadora De	Trucks	CVTHyundai
+47	9BM	Mercedes-Benz do Brazil Ltda	Trucks	CVTBenz
+46	9BS	Scania Latin America Ltda	Trucks	CVTScania
+45	9BS	Scania Latin America Ltda	Buses	CVBScania
+49	9BV	Volvo do Brasil Veiculos Ltda	Trucks	CVTVolvo
+58	9BW	Volkswagen do Brasil Industria de	Trucks	CVTVolkswagen
+50	9BW	Volkswagen do Brasil Industria de	Trucks	CVTVw
+50	9DW	Volkswagen do Brasil Industria de	Trucks	CVTVw
+43	9DZ	Kia Motors Do Brasil Ltda	Trucks	CVTKia
+56	9F3	Hino Motors Manufacturing Colombia S A	Buses	CVBHino
+35	9F4	Praco Didacol S A	Buses	CVBHino
+53	9F9084	CIA Autoensamble Nissan Ltda.	Trucks	CVTNissan
+44	9F9322	Mack Y Trailers S.A.S.	Trucks	CVTMack
+59	9FA	Compania Colombiana Automotiriz SA	Trucks	CVTMitsubishi
+54	9FA	Compania Colombiana Automotiriz SA	Trucks	CVTMazda
+54	9FJ	Compania Colombiana Automotiriz SA	Trucks	CVTMazda
+59	9FJ	Compania Colombiana Automotiriz SA	Trucks	CVTMitsubishi
+32	9FP	Sofasa SA	Trucks	CVTDaihatsu
+52	9GB	General Motors Colmotores SA	Trucks	CVTChevrolet
+48	9GC	General Motors Colmotores SA	Trucks	CVTIsuzu
+50	9GC	General Motors Colmotores SA	Trucks	CVTIsuzuhd
+27	9GC	CVBIsuzu	Buses	CVBIsuzu
+52	9GC	General Motors Colmotores SA	Trucks	CVTChevrolet
+48	9GD	General Motors Colmotores SA	Trucks	CVTIsuzu
+50	9GD	General Motors Colmotores SA	Trucks	CVTIsuzuhd
+27	9GD	CVBIsuzu	Buses	CVBIsuzu
+52	9GD	General Motors Colmotores SA	Trucks	CVTChevrolet
+47	9UW	KIA Motors Uruguay Corp. S.A.	Trucks	CVTKia
+42	9UZ	Tatsa Buses S.A.	Buses	CVBGoldendragon
+37	9V1	Tatsa Uruguay S.A.	Trucks	CVTAvia
+38	AA9RP1	Scania Trading	Trucks	CVTScania
+37	AA9RP1	Scania Trading	Buses	CVBScania
+48	AAN	Iveco South Africa (Pty) Ltd	Trucks	CVTIveco
+51	AAV	Volkswagen of South Africa Pty Ltd	Trucks	CVTVw
+54	ACV	General Motors S African (Pty) Ltd	Trucks	CVTIsuzu
+56	ACV	General Motors S African (Pty) Ltd	Trucks	CVTIsuzuhd
+27	ACV	CVBIsuzu	Buses	CVBIsuzu
+54	ADM	General Motors S African (Pty) Ltd	Trucks	CVTIsuzu
+56	ADM	General Motors S African (Pty) Ltd	Trucks	CVTIsuzuhd
+27	ADM	CVBIsuzu	Buses	CVBIsuzu
+58	ADM	General Motors S African (Pty) Ltd	Trucks	CVTChevrolet
+53	ADM	General Motors S African (Pty) Ltd	Trucks	CVTOpel
+46	AFA	Samcor (Pretoria) (Pty) Ltd	Trucks	CVTFord
+48	AFV	Mercedes-Benz of SA (Pty) Ltd	Trucks	CVTBenz
+26	AFZ	CVTFiat	Trucks	CVTFiat
+36	AHH	Toyota SA Mfg Ltd	Trucks	CVTHino
+27	AHT	Toyota	Trucks	CVTToyota
+24	AXF	ICAR	Trucks	CVTIveco
+29	AXM	ICAR	Trucks	CVTMitsubishi
+25	AXN	ICAR	Trucks	CVTNissan
+57	BR3	Distribution Automobile et de Materiel	Trucks	CVTFuso
+42	BR9001	Sarl Atefi - Saida	Trucks	CVTScania
+41	BR9002	Sarl Atefi - Saida	Buses	CVBScania
+27	BRR	Toyota	Trucks	CVTToyota
+44	CA1	General Motors Egypt	Trucks	CVTChevrolet
+40	CA1	General Motors Egypt	Trucks	CVTIsuzu
+42	CA1	General Motors Egypt	Trucks	CVTIsuzuhd
+27	CA1	CVBIsuzu	Buses	CVBIsuzu
+39	CF9AV1	Renault Trucks	Trucks	CVTRenault
+51	CF9CU1	Kia Motors Binomeir Group S.A.	Trucks	CVTKia
+36	CFH	Toyota Du Maroc	Trucks	CVTToyota
+27	CFZ	Scania	Trucks	CVTScania
+26	CFZ	Scania	Buses	CVBScania
+34	CGK	KIA Motors Maroc	Trucks	CVTKia
+54	CS2	Mitsubishi Motors Corporation	Trucks	CVTMitsubishi
+54	CS5	Mitsubishi Motors Corporation	Trucks	CVTMitsubishi
+54	CT9	Mitsubishi Motors Corporation	Trucks	CVTMitsubishi
+51	DAA	CVTFiat Auto Egypt Industrial Co	Trucks	CVTFiat
+26	GDH	Toyota	Buses	CVBToyota
+27	GUN	Toyota	Trucks	CVTToyota
+54	H42	Mitsubishi Motors Corporation	Trucks	CVTMitsubishi
+54	H47	Mitsubishi Motors Corporation	Trucks	CVTMitsubishi
+54	H53	Mitsubishi Motors Corporation	Trucks	CVTMitsubishi
+54	H58	Mitsubishi Motors Corporation	Trucks	CVTMitsubishi
+54	H76	Mitsubishi Motors Corporation	Trucks	CVTMitsubishi
+54	H77	Mitsubishi Motors Corporation	Trucks	CVTMitsubishi
+54	H82	Mitsubishi Motors Corporation	Trucks	CVTMitsubishi
+34	J87	Isuzu Motor Co	Trucks	CVTIsuzu
+36	J87	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	J87	CVBIsuzu	Buses	CVBIsuzu
+34	J8A	Isuzu Motor Co	Trucks	CVTIsuzu
+36	J8A	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	J8A	CVBIsuzu	Buses	CVBIsuzu
+38	J8B	Isuzu Motor Co	Trucks	CVTChevrolet
+34	J8B	Isuzu Motor Co	Trucks	CVTIsuzu
+36	J8B	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	J8B	CVBIsuzu	Buses	CVBIsuzu
+34	J8C	Isuzu Motor Co	Trucks	CVTIsuzu
+36	J8C	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	J8C	CVBIsuzu	Buses	CVBIsuzu
+34	J8D	Isuzu Motor Co	Trucks	CVTIsuzu
+36	J8D	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	J8D	CVBIsuzu	Buses	CVBIsuzu
+34	J8E	Isuzu Motor Co	Trucks	CVTIsuzu
+36	J8E	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	J8E	CVBIsuzu	Buses	CVBIsuzu
+34	J8F	Isuzu Motor Co	Trucks	CVTIsuzu
+36	J8F	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	J8F	CVBIsuzu	Buses	CVBIsuzu
+34	J8G	Isuzu Motor Co	Trucks	CVTIsuzu
+36	J8G	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	J8G	CVBIsuzu	Buses	CVBIsuzu
+34	J8H	Isuzu Motor Co	Trucks	CVTIsuzu
+36	J8H	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	J8H	CVBIsuzu	Buses	CVBIsuzu
+34	J8K	Isuzu Motor Co	Trucks	CVTIsuzu
+36	J8K	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	J8K	CVBIsuzu	Buses	CVBIsuzu
+34	J8L	Isuzu Motor Co	Trucks	CVTIsuzu
+36	J8L	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	J8L	CVBIsuzu	Buses	CVBIsuzu
+34	J8M	Isuzu Motor Co	Trucks	CVTIsuzu
+36	J8M	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	J8M	CVBIsuzu	Buses	CVBIsuzu
+34	J8N	Isuzu Motor Co	Trucks	CVTIsuzu
+36	J8N	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	J8N	CVBIsuzu	Buses	CVBIsuzu
+34	J8P	Isuzu Motor Co	Trucks	CVTIsuzu
+36	J8P	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	J8P	CVBIsuzu	Buses	CVBIsuzu
+34	J8R	Isuzu Motor Co	Trucks	CVTIsuzu
+36	J8R	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	J8R	CVBIsuzu	Buses	CVBIsuzu
+34	J8S	Isuzu Motor Co	Trucks	CVTIsuzu
+36	J8S	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	J8S	CVBIsuzu	Buses	CVBIsuzu
+34	J8T	Isuzu Motor Co	Trucks	CVTIsuzu
+36	J8T	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	J8T	CVBIsuzu	Buses	CVBIsuzu
+34	J8U	Isuzu Motor Co	Trucks	CVTIsuzu
+36	J8U	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	J8U	CVBIsuzu	Buses	CVBIsuzu
+34	J8V	Isuzu Motor Co	Trucks	CVTIsuzu
+36	J8V	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	J8V	CVBIsuzu	Buses	CVBIsuzu
+34	J8W	Isuzu Motor Co	Trucks	CVTIsuzu
+36	J8W	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	J8W	CVBIsuzu	Buses	CVBIsuzu
+34	J8X	Isuzu Motor Co	Trucks	CVTIsuzu
+36	J8X	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	J8X	CVBIsuzu	Buses	CVBIsuzu
+34	J8Y	Isuzu Motor Co	Trucks	CVTIsuzu
+36	J8Y	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	J8Y	CVBIsuzu	Buses	CVBIsuzu
+38	J8Y	Isuzu Motor Co	Trucks	CVTChevrolet
+38	J8Z	Isuzu Motor Co	Trucks	CVTChevrolet
+34	J8Z	Isuzu Motor Co	Trucks	CVTIsuzu
+36	J8Z	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	J8Z	CVBIsuzu	Buses	CVBIsuzu
+54	JA3	Mitsubishi Motors Corporation	Trucks	CVTMitsubishi
+54	JA4	Mitsubishi Motors Corporation	Trucks	CVTMitsubishi
+54	JA6	Mitsubishi Motors Corporation	Trucks	CVTMitsubishi
+54	JA7	Mitsubishi Motors Corporation	Trucks	CVTMitsubishi
+34	JAA	Isuzu Motor Co	Trucks	CVTIsuzu
+36	JAA	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	JAA	CVBIsuzu	Buses	CVBIsuzu
+34	JAB	Isuzu Motor Co	Trucks	CVTIsuzu
+36	JAB	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	JAB	CVBIsuzu	Buses	CVBIsuzu
+34	JAC	Isuzu Motor Co	Trucks	CVTIsuzu
+36	JAC	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	JAC	CVBIsuzu	Buses	CVBIsuzu
+34	JAD	Isuzu Motor Co	Trucks	CVTIsuzu
+35	JAD	Isuzu Motor Co	Buses	CVTIsuzuhd
+27	JAD	CVBIsuzu	Buses	CVBIsuzu
+34	JAF	Isuzu Motor Co	Trucks	CVTIsuzu
+36	JAF	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	JAF	CVBIsuzu	Buses	CVBIsuzu
+34	JAG	Isuzu Motor Co	Trucks	CVTIsuzu
+36	JAG	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	JAG	CVBIsuzu	Buses	CVBIsuzu
+34	JAH	Isuzu Motor Co	Trucks	CVTIsuzu
+36	JAH	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	JAH	CVBIsuzu	Buses	CVBIsuzu
+34	JAJ	Isuzu Motor Co	Trucks	CVTIsuzu
+35	JAJ	Isuzu Motor Co	Buses	CVTIsuzuhd
+27	JAJ	CVBIsuzu	Buses	CVBIsuzu
+34	JAK	Isuzu Motor Co	Trucks	CVTIsuzu
+36	JAK	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	JAK	CVBIsuzu	Buses	CVBIsuzu
+34	JAL	Isuzu Motor Co	Trucks	CVTIsuzu
+36	JAL	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	JAL	CVBIsuzu	Buses	CVBIsuzu
+34	JAM	Isuzu Motor Co	Trucks	CVTIsuzu
+36	JAM	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	JAM	CVBIsuzu	Buses	CVBIsuzu
+34	JAN	Isuzu Motor Co	Trucks	CVTIsuzu
+36	JAN	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	JAN	CVBIsuzu	Buses	CVBIsuzu
+34	JAP	Isuzu Motor Co	Trucks	CVTIsuzu
+36	JAP	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	JAP	CVBIsuzu	Buses	CVBIsuzu
+34	JAR	Isuzu Motor Co	Trucks	CVTIsuzu
+36	JAR	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	JAR	CVBIsuzu	Buses	CVBIsuzu
+34	JAS	Isuzu Motor Co	Trucks	CVTIsuzu
+36	JAS	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	JAS	CVBIsuzu	Buses	CVBIsuzu
+34	JAT	Isuzu Motor Co	Trucks	CVTIsuzu
+36	JAT	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	JAT	CVBIsuzu	Buses	CVBIsuzu
+34	JAU	Isuzu Motor Co	Trucks	CVTIsuzu
+36	JAU	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	JAU	CVBIsuzu	Buses	CVBIsuzu
+34	JAV	Isuzu Motor Co	Trucks	CVTIsuzu
+36	JAV	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	JAV	CVBIsuzu	Buses	CVBIsuzu
+34	JAW	Isuzu Motor Co	Trucks	CVTIsuzu
+36	JAW	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	JAW	CVBIsuzu	Buses	CVBIsuzu
+34	JAX	Isuzu Motor Co	Trucks	CVTIsuzu
+36	JAX	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	JAX	CVBIsuzu	Buses	CVBIsuzu
+34	JAY	Isuzu Motor Co	Trucks	CVTIsuzu
+36	JAY	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	JAY	CVBIsuzu	Buses	CVBIsuzu
+34	JAZ	Isuzu Motor Co	Trucks	CVTIsuzu
+36	JAZ	Isuzu Motor Co	Trucks	CVTIsuzuhd
+27	JAZ	CVBIsuzu	Buses	CVBIsuzu
+49	JB4	Mitsubishi Motors Corporation	Trucks	CVTDodge
+49	JB5	Mitsubishi Motors Corporation	Trucks	CVTDodge
+49	JB6	Mitsubishi Motors Corporation	Trucks	CVTDodge
+49	JB7	Mitsubishi Motors Corporation	Trucks	CVTDodge
+35	JC2	Mazda Motor Corp	Trucks	CVTFord
+35	JC4	Mazda Motor Corp	Trucks	CVTFord
+54	JE4	Mitsubishi Motors Corporation	Trucks	CVTMitsubishi
+54	JE5	Mitsubishi Motors Corporation	Trucks	CVTMitsubishi
+54	JE6	Mitsubishi Motors Corporation	Trucks	CVTMitsubishi
+34	JH6	Hino Motors Ltd	Trucks	CVTHino
+34	JH7	Hino Motors Ltd	Trucks	CVTHino
+34	JH8	Hino Motors Ltd	Trucks	CVTHino
+34	JHA	Hino Motors Ltd	Trucks	CVTHino
+34	JHB	Hino Motors Ltd	Trucks	CVTHino
+33	JHC	Hino Motors Ltd	Buses	CVBHino
+34	JHD	Hino Motors Ltd	Trucks	CVTHino
+34	JHE	Hino Motors Ltd	Trucks	CVTHino
+34	JHF	Hino Motors Ltd	Trucks	CVTHino
+34	JHG	Hino Motors Ltd	Trucks	CVTHino
+34	JHH	Hino Motors Ltd	Trucks	CVTHino
+34	JHJ	Hino Motors Ltd	Trucks	CVTHino
+34	JHK	Hino Motors Ltd	Trucks	CVTHino
+34	JHN	Hino Motors Ltd	Trucks	CVTHino
+34	JHP	Hino Motors Ltd	Trucks	CVTHino
+34	JHR	Hino Motors Ltd	Trucks	CVTHino
+34	JHS	Hino Motors Ltd	Trucks	CVTHino
+34	JHT	Hino Motors Ltd	Trucks	CVTHino
+34	JHU	Hino Motors Ltd	Trucks	CVTHino
+34	JHV	Hino Motors Ltd	Trucks	CVTHino
+54	JJ5	Mitsubishi Motors Corporation	Trucks	CVTMitsubishi
+50	JL0	Mitsubishi FUSO Truck & Bus Corp	Buses	CVBFuso
+51	JL0	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFuso
+51	JL1	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFuso
+50	JL1	Mitsubishi FUSO Truck & Bus Corp	Buses	CVBFuso
+51	JL2	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFuso
+50	JL2	Mitsubishi FUSO Truck & Bus Corp	Buses	CVBFuso
+51	JL3	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFuso
+50	JL3	Mitsubishi FUSO Truck & Bus Corp	Buses	CVBFuso
+50	JL4	Mitsubishi FUSO Truck & Bus Corp	Buses	CVBFuso
+51	JL4	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFuso
+50	JL5	Mitsubishi FUSO Truck & Bus Corp	Buses	CVBFuso
+51	JL5	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFuso
+50	JL6	Mitsubishi FUSO Truck & Bus Corp	Buses	CVBFuso
+51	JL6	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFuso
+51	JL7	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFuso
+50	JL7	Mitsubishi FUSO Truck & Bus Corp	Buses	CVBFuso
+50	JL8	Mitsubishi FUSO Truck & Bus Corp	Buses	CVBFuso
+51	JL8	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFuso
+51	JLA	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFuso
+50	JLA	Mitsubishi FUSO Truck & Bus Corp	Buses	CVBFuso
+50	JLB	Mitsubishi FUSO Truck & Bus Corp	Buses	CVBFuso
+51	JLB	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFuso
+50	JLC	Mitsubishi FUSO Truck & Bus Corp	Buses	CVBFuso
+51	JLC	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFuso
+51	JLD	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFuso
+50	JLD	Mitsubishi FUSO Truck & Bus Corp	Buses	CVBFuso
+51	JLE	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFuso
+50	JLE	Mitsubishi FUSO Truck & Bus Corp	Buses	CVBFuso
+51	JLF	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFuso
+50	JLF	Mitsubishi FUSO Truck & Bus Corp	Buses	CVBFuso
+51	JLG	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFuso
+50	JLG	Mitsubishi FUSO Truck & Bus Corp	Buses	CVBFuso
+51	JLH	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFuso
+50	JLH	Mitsubishi FUSO Truck & Bus Corp	Buses	CVBFuso
+50	JLJ	Mitsubishi FUSO Truck & Bus Corp	Buses	CVBFuso
+51	JLJ	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFuso
+51	JLK	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFuso
+50	JLK	Mitsubishi FUSO Truck & Bus Corp	Buses	CVBFuso
+50	JLL	Mitsubishi FUSO Truck & Bus Corp	Buses	CVBFuso
+51	JLL	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFuso
+51	JLM	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFuso
+50	JLM	Mitsubishi FUSO Truck & Bus Corp	Buses	CVBFuso
+50	JLN	Mitsubishi FUSO Truck & Bus Corp	Buses	CVBFuso
+51	JLN	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFuso
+51	JLP	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFuso
+50	JLP	Mitsubishi FUSO Truck & Bus Corp	Buses	CVBFuso
+51	JLR	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFuso
+50	JLR	Mitsubishi FUSO Truck & Bus Corp	Buses	CVBFuso
+50	JLS	Mitsubishi FUSO Truck & Bus Corp	Buses	CVBFuso
+51	JLS	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFuso
+50	JLT	Mitsubishi FUSO Truck & Bus Corp	Buses	CVBFuso
+51	JLT	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFuso
+50	JLU	Mitsubishi FUSO Truck & Bus Corp	Buses	CVBFuso
+51	JLU	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFuso
+51	JLV	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFuso
+50	JLV	Mitsubishi FUSO Truck & Bus Corp	Buses	CVBFuso
+51	JLW	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFuso
+50	JLW	Mitsubishi FUSO Truck & Bus Corp	Buses	CVBFuso
+51	JLX	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFuso
+50	JLX	Mitsubishi FUSO Truck & Bus Corp	Buses	CVBFuso
+51	JLY	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFuso
+50	JLY	Mitsubishi FUSO Truck & Bus Corp	Buses	CVBFuso
+51	JLZ	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFuso
+50	JLZ	Mitsubishi FUSO Truck & Bus Corp	Buses	CVBFuso
+36	JM2	Mazda Motor Corp	Trucks	CVTMazda
+54	JMA	Mitsubishi Motors Corporation	Trucks	CVTMitsubishi
+54	JMB	Mitsubishi Motors Corporation	Trucks	CVTMitsubishi
+54	JMC	Mitsubishi Motors Corporation	Trucks	CVTMitsubishi
+54	JMD	Mitsubishi Motors Corporation	Trucks	CVTMitsubishi
+54	JME	Mitsubishi Motors Corporation	Trucks	CVTMitsubishi
+54	JMF	Mitsubishi Motors Corporation	Trucks	CVTMitsubishi
+54	JMG	Mitsubishi Motors Corporation	Trucks	CVTMitsubishi
+54	JMH	Mitsubishi Motors Corporation	Trucks	CVTMitsubishi
+54	JMJ	Mitsubishi Motors Corporation	Trucks	CVTMitsubishi
+54	JMK	Mitsubishi Motors Corporation	Trucks	CVTMitsubishi
+54	JML	Mitsubishi Motors Corporation	Trucks	CVTMitsubishi
+54	JMM	Mitsubishi Motors Corporation	Trucks	CVTMitsubishi
+54	JMN	Mitsubishi Motors Corporation	Trucks	CVTMitsubishi
+54	JMP	Mitsubishi Motors Corporation	Trucks	CVTMitsubishi
+54	JMR	Mitsubishi Motors Corporation	Trucks	CVTMitsubishi
+54	JMS	Mitsubishi Motors Corporation	Trucks	CVTMitsubishi
+54	JMT	Mitsubishi Motors Corporation	Trucks	CVTMitsubishi
+54	JMU	Mitsubishi Motors Corporation	Trucks	CVTMitsubishi
+54	JMV	Mitsubishi Motors Corporation	Trucks	CVTMitsubishi
+54	JMW	Mitsubishi Motors Corporation	Trucks	CVTMitsubishi
+54	JMX	Mitsubishi Motors Corporation	Trucks	CVTMitsubishi
+54	JMY	Mitsubishi Motors Corporation	Trucks	CVTMitsubishi
+40	JN3	Nissan Motor Co Ltd	Trucks	CVTNissan
+40	JN6	Nissan Motor Co Ltd	Trucks	CVTNissan
+40	JN8	Nissan Motor Co Ltd	Trucks	CVTNissan
+43	JNA	Nissan Diesel Motor Co Ltd	Trucks	CVTUd
+47	JNB	Nissan Diesel Motor Co Ltd	Trucks	CVTNissan
+43	JNE	Nissan Diesel Motor Co Ltd	Trucks	CVTUd
+40	JNT	Nissan Motor Co Ltd	Trucks	CVTNissan
+47	JPA	Nissan Diesel Motor Co Ltd	Trucks	CVTNissan
+47	JPE	Nissan Diesel Motor Co Ltd	Trucks	CVTNissan
+38	JT1	Toyota Motor Corp	Trucks	CVTToyota
+38	JT4	Toyota Motor Corp	Trucks	CVTToyota
+26	JTF	Toyota	Buses	CVBToyota
+26	JTG	Toyota	Buses	CVBToyota
+26	JTN	Toyota	Buses	CVBToyota
+38	JVW	Toyota Motor Corp	Trucks	CVTToyota
+54	KB9	Mitsubishi Motors Corporation	Trucks	CVTMitsubishi
+52	KFB	Automotive Industries Ltd	Trucks	CVTFreightliner
+40	KL1	GM Korea Company	Trucks	CVTChevrolet
+36	KL2	GM Korea Company	Trucks	CVTIsuzu
+38	KL2	GM Korea Company	Trucks	CVTIsuzuhd
+27	KL2	CVBIsuzu	Buses	CVBIsuzu
+40	KL2	GM Korea Company	Trucks	CVTChevrolet
+35	KL3	GM Korea Company	Trucks	CVTOpel
+40	KL4	GM Korea Company	Trucks	CVTChevrolet
+40	KL5	GM Korea Company	Trucks	CVTChevrolet
+40	KL6	GM Korea Company	Trucks	CVTChevrolet
+40	KL7	GM Korea Company	Trucks	CVTChevrolet
+40	KL8	GM Korea Company	Trucks	CVTChevrolet
+38	KM2	Hyundai Motor Co	Trucks	CVTHyundai
+40	KM2	Hyundai Motor Co	Trucks	CVTHyundaild
+38	KM3	Hyundai Motor Co	Trucks	CVTHyundai
+40	KM3	Hyundai Motor Co	Trucks	CVTHyundaild
+38	KM5	Hyundai Motor Co	Trucks	CVTHyundai
+40	KM5	Hyundai Motor Co	Trucks	CVTHyundaild
+40	KM6	Hyundai Motor Co	Trucks	CVTHyundaild
+38	KM6	Hyundai Motor Co	Trucks	CVTHyundai
+40	KM7	Hyundai Motor Co	Trucks	CVTHyundaild
+38	KM7	Hyundai Motor Co	Trucks	CVTHyundai
+40	KM8	Hyundai Motor Co	Trucks	CVTHyundaild
+38	KM8	Hyundai Motor Co	Trucks	CVTHyundai
+40	KMB	Hyundai Motor Co	Trucks	CVTHyundaild
+38	KMB	Hyundai Motor Co	Trucks	CVTHyundai
+40	KMC	Hyundai Motor Co	Trucks	CVTHyundaild
+38	KMC	Hyundai Motor Co	Trucks	CVTHyundai
+38	KME	Hyundai Motor Co	Trucks	CVTHyundai
+40	KME	Hyundai Motor Co	Trucks	CVTHyundaild
+38	KMF	Hyundai Motor Co	Trucks	CVTHyundai
+40	KMF	Hyundai Motor Co	Trucks	CVTHyundaild
+38	KMH	Hyundai Motor Co	Trucks	CVTHyundai
+40	KMH	Hyundai Motor Co	Trucks	CVTHyundaild
+38	KMJ	Hyundai Motor Co	Trucks	CVTHyundai
+40	KMJ	Hyundai Motor Co	Trucks	CVTHyundaild
+48	KMK	Kia Industrial Company Limited	Trucks	CVTKia
+40	KML	Hyundai Motor Co	Trucks	CVTHyundaild
+38	KML	Hyundai Motor Co	Trucks	CVTHyundai
+40	KMM	Hyundai Motor Co	Trucks	CVTHyundaild
+38	KMM	Hyundai Motor Co	Trucks	CVTHyundai
+38	KMN	Hyundai Motor Co	Trucks	CVTHyundai
+40	KMN	Hyundai Motor Co	Trucks	CVTHyundaild
+40	KMP	Hyundai Motor Co	Trucks	CVTHyundaild
+38	KMP	Hyundai Motor Co	Trucks	CVTHyundai
+40	KMR	Hyundai Motor Co	Trucks	CVTHyundaild
+38	KMR	Hyundai Motor Co	Trucks	CVTHyundai
+40	KMT	Hyundai Motor Co	Trucks	CVTHyundaild
+38	KMT	Hyundai Motor Co	Trucks	CVTHyundai
+38	KMU	Hyundai Motor Co	Trucks	CVTHyundai
+40	KMU	Hyundai Motor Co	Trucks	CVTHyundaild
+40	KMV	Hyundai Motor Co	Trucks	CVTHyundaild
+38	KMV	Hyundai Motor Co	Trucks	CVTHyundai
+40	KMX	Hyundai Motor Co	Trucks	CVTHyundaild
+38	KMX	Hyundai Motor Co	Trucks	CVTHyundai
+40	KMZ	Hyundai Motor Co	Trucks	CVTHyundaild
+38	KMZ	Hyundai Motor Co	Trucks	CVTHyundai
+40	KN1	Hyundai Motor Co	Trucks	CVTHyundaild
+38	KN1	Hyundai Motor Co	Trucks	CVTHyundai
+40	KN2	Hyundai Motor Co	Trucks	CVTHyundaild
+38	KN2	Hyundai Motor Co	Trucks	CVTHyundai
+33	KN4	Kia Motors Corp	Trucks	CVTKia
+33	KN5	Kia Motors Corp	Trucks	CVTKia
+33	KN6	Kia Motors Corp	Trucks	CVTKia
+33	KNA	Kia Motors Corp	Trucks	CVTKia
+33	KNB	Kia Motors Corp	Trucks	CVTKia
+33	KNC	Kia Motors Corp	Trucks	CVTKia
+33	KND	Kia Motors Corp	Trucks	CVTKia
+33	KNE	Kia Motors Corp	Trucks	CVTKia
+33	KNF	Kia Motors Corp	Trucks	CVTKia
+33	KNG	Kia Motors Corp	Trucks	CVTKia
+33	KNH	Kia Motors Corp	Trucks	CVTKia
+33	KNK	Kia Motors Corp	Trucks	CVTKia
+35	KNL	Kia Motech Co Ltd	Trucks	CVTKia
+39	KNM	Samsung Motors Inc	Trucks	CVTNissan
+38	KNN	Hyundai Motor Co	Trucks	CVTHyundai
+40	KNN	Hyundai Motor Co	Trucks	CVTHyundaild
+38	KNP	Hyundai Motor Co	Trucks	CVTHyundai
+40	KNP	Hyundai Motor Co	Trucks	CVTHyundaild
+38	KNR	Hyundai Motor Co	Trucks	CVTHyundai
+40	KNR	Hyundai Motor Co	Trucks	CVTHyundaild
+40	KNS	Hyundai Motor Co	Trucks	CVTHyundaild
+38	KNS	Hyundai Motor Co	Trucks	CVTHyundai
+38	KNV	Hyundai Motor Co	Trucks	CVTHyundai
+40	KNV	Hyundai Motor Co	Trucks	CVTHyundaild
+31	KNW	KIA Precision	Trucks	CVTKia
+31	KNX	KIA Precision	Trucks	CVTKia
+31	KNY	KIA Precision	Trucks	CVTKia
+31	KNZ	KIA Precision	Trucks	CVTKia
+38	KRT	Hyundai Motor Co	Trucks	CVTHyundai
+40	KRT	Hyundai Motor Co	Trucks	CVTHyundaild
+38	KRU	Hyundai Motor Co	Trucks	CVTHyundai
+40	KRU	Hyundai Motor Co	Trucks	CVTHyundaild
+27	KUN	Toyota	Trucks	CVTToyota
+58	L01	Anhui Jianghuai Yangtian Automobile Co L	Trucks	CVTJac
+57	L8A	Jinhua YoungMan Automoble Mfg Co Ltd	Buses	CVBNeoplan
+62	LA6	Xiamen Kinglong United Automotive Indust	Buses	CVBKinglong
+48	LA8	Anhui Ankai Automobile Co Ltd	Buses	CVBAnkai
+50	LA9HFC	Hefei Jianghuai Motors Factory	Buses	CVBJac
+51	LA9HFF	Anhui Ankai Automobile Co Ltd	Buses	CVBAnkai
+60	LA9JBF	Jinhua YoungMan Automoble Mfg Co Ltd	Buses	CVBNeoplan
+53	LA9LC0	BYD Auto Industry Company Limited	Buses	CVBByd
+34	LB1	CVTSprinter	Trucks	CVTSprinter
+57	LBE	Beijing Hyundai Automotive Co Ltd	Trucks	CVTHyundaild
+55	LBE	Beijing Hyundai Automotive Co Ltd	Trucks	CVTHyundai
+50	LC0	BYD Auto Industry Company Limited	Buses	CVBByd
+53	LCN	Chongqing Lifan Automobile Co Ltd	Trucks	CVTLifan
+54	LCN	Chongqing Lifan Automobile Co Ltd	Trucks	CVLDLifan
+51	LCN	Chongqing Lifan Automobile Co Ltd	Trucks	CVTJac
+57	LCU	China First Automobile Group Company	Trucks	CVTToyota
+56	LDD	Dandong Huanghai Automobile Co Ltd	Buses	CVBHuanghai
+58	LDD	Dandong Huanghai Automobile Co Ltd	Trucks	CVLDHuanghai
+51	LDY	Zhongtong Bus Holding Co Ltd	Buses	CVBZhongtong
+41	LEF	Jiangling Motors Group	Trucks	CVLDJmc
+58	LET	The Documents of Jiangling-Isuzu Motors	Trucks	CVLDJmc
+61	LFB	China First Automotive Group Company	Trucks	CVLDFawhongta
+56	LFM	China First Automotive Group Company	Buses	CVBToyota
+54	LFN	China First Automotive Group Company	Trucks	CVTFaw
+54	LFW	China First Automotive Group Company	Trucks	CVTFaw
+61	LFZ	Fujian New Forta Automobile Industry Co	Buses	CVBKinglong
+47	LG0	Yongkang Eagle Motor Co Ltd.	Trucks	CVTDfcv
+56	LG1	Rongcheng Huatai Automobile Co Ltd	Trucks	CVLDHawTai
+51	LG6	Sichuan Yinhe Automobile Co Ltd	Trucks	CVTDayun
+45	LGA	Dongfeng Motor Corporation	Trucks	CVTDfcv
+44	LGD	Dongfeng Motor Corporation	Buses	CVBDfcv
+45	LGD	Dongfeng Motor Corporation	Trucks	CVTDfcv
+45	LGG	Dongfeng Motor Corporation	Trucks	CVTDfcv
+45	LGH	Dongfeng Motor Corporation	Trucks	CVTDfcv
+49	LGL	Guilin Bus Industrial Group Co	Trucks	CVTSGMW
+56	LGW	Great Wall Motor Company Limited	Trucks	CVTGreatwall
+46	LGY	Guilin Daewoo Bus Co Ltd	Buses	CVBGldaewoo
+57	LHB	Beijing Automotive Group Co. Ltd.	Trucks	CVTBAICMotor
+62	LHM	Suzhou Jiangnan Aero Mech & Elec Ind Cor	Trucks	CVTRenault
+52	LJ1	Anhui Jianghuai Automotive Co Ltd	Trucks	CVLDJac
+51	LJ1	Anhui Jianghuai Automotive Co Ltd	Trucks	CVTJac
+50	LJ1	Anhui Jianghuai Automotive Co Ltd	Buses	CVBJac
+57	LJB	Beijing Automotive Group Co. Ltd.	Trucks	CVTBAICMotor
+54	LJD	Dongfeng Yueda Kia Automobile Co Ltd	Trucks	CVTKia
+58	LJN	Zhengzhou Nissan Automobile Co Ltd	Trucks	CVLDZznissan
+56	LJS	Yangzhou Yaxing Motor Coach Co Ltd	Buses	CVBAsiastar
+54	LJV	Chengdu Wangpai Motors Group Co Ltd	Buses	CVBCnhtc
+55	LJV	Chengdu Wangpai Motors Group Co Ltd	Trucks	CVTCnhtc
+42	LJX	Jiangling Motors Co Ltd	Trucks	CVLDJmc
+61	LKC	Jiangxi Changhe Automobile Co. Ltd.	Trucks	CVTChangheAuto
+47	LKD	Xi'An Silverbus Corporation	Buses	CVBSilver
+61	LKE	Guizhou Yunma Aircraft Manufacturer	Trucks	CVTChangheAuto
+39	LKH	Hafei Motor Co Ltd	Trucks	CVLDHafei
+44	LKL	Higer Bus Company Limited	Buses	CVBHiger
+57	LL3	Xiamen Golden Dragon Bus Co Ltd	Buses	CVBGoldendragon
+64	LL6	Hunan Changfeng Manufacture Joint-Stock	Trucks	CVTMitsubishi
+57	LLB	Beijing Automotive Group Co. Ltd.	Trucks	CVTBAICMotor
+58	LLT	China Yituo Group Corporation Limited	Trucks	CVLDFoDay
+24	LLW	CVTFaw	Trucks	CVTFaw
+57	LMB	Beijing Automotive Group Co. Ltd.	Trucks	CVTBAICMotor
+57	LNB	Beijing Automotive Group Co. Ltd.	Trucks	CVTBAICMotor
+57	LNP	Nanjing Automobile (Group) Corporation	Trucks	CVTFiat
+56	LPA	Changan PSA Automotomiles Co Ltd	Trucks	CVTCitroenld
+57	LPB	Beijing Automotive Group Co. Ltd.	Trucks	CVTBAICMotor
+53	LRD	Beijing Foton Daimler Motor Co Ltd	Buses	CVBFoton
+54	LRD	Beijing Foton Daimler Motor Co Ltd	Trucks	CVTFoton
+56	LRH	Rongcheng Huatai Automobile Co Ltd	Trucks	CVLDHawTai
+56	LS4	Chongqing Changan Automobile Co Ltd	Buses	CVBChangan
+58	LSC	Chongqing Changan Automobile Co Ltd	Trucks	CVLDChangan
+31	LSC	CVBChangan	Buses	CVBChangan
+50	LSF	SAIC Motor Corporation Limited	Buses	CVBSunwin
+51	LSF	SAIC Motor Corporation Limited	Trucks	CVTYuejin
+62	LST	Shandong Lufeng Special Purp Vehicle Co	Trucks	CVLDChangan
+59	LSY	Jinbei Automotive Company Limited	Trucks	CVLDBrilliance
+57	LSY	Jinbei Automotive Company Limited	Trucks	CVLDMyhrAuto
+57	LSY	Jinbei Automotive Company Limited	Trucks	CVLDHCXYAuto
+55	LTA	Hebei Zhongxing Automobile Co Ltd	Trucks	CVLDZxAuto
+56	LTV	China First Automobile Group Company	Buses	CVBToyota
+59	LUD	Dongfeng Nissan Diesel Motor Co Ltd	Trucks	CVLDZznissan
+36	LUX	CVLDLandWind	Trucks	CVLDLandWind
+27	LV8	CVBFoton	Buses	CVBFoton
+28	LV8	CVTFoton	Trucks	CVTFoton
+43	LVA	Beiqi Foton Motor Co Ltd	Buses	CVBFoton
+44	LVA	Beiqi Foton Motor Co Ltd	Trucks	CVTFoton
+43	LVB	Beiqi Foton Motor Co Ltd	Buses	CVBFoton
+44	LVB	Beiqi Foton Motor Co Ltd	Trucks	CVTFoton
+45	LVC	Beiqi Foton Motor Co. Ltd.	Buses	CVBFoton
+46	LVC	Beiqi Foton Motor Co. Ltd.	Trucks	CVTFoton
+46	LVD	Beiqi Foton Motor Co. Ltd.	Trucks	CVTFoton
+59	LVE	Langfang Jinglian Automobile Refitting C	Buses	CVBFoton
+60	LVE	Langfang Jinglian Automobile Refitting C	Trucks	CVTFoton
+66	LVF	Jiangxi Changhe Suzuki Automobile Co Ltd	Trucks	CVTChangheAuto
+68	LVF	Jiangxi Changhe Suzuki Automobile Co Ltd	Trucks	CVTChangheSuzuki
+28	LVH	CVTFoton	Trucks	CVTFoton
+27	LVH	CVBFoton	Buses	CVBFoton
+44	LVM	Chery Automobile Co Ltd	Trucks	CVLDChery
+44	LVV	Chery Automobile Co Ltd	Trucks	CVLDChery
+44	LVV	Chery Automobile Co Ltd	Trucks	CVLDKarry
+43	LVV	Chery Automobile Co Ltd	Trucks	CVLDRely
+44	LVT	Chery Automobile Co Ltd	Trucks	CVLDKarry
+58	LVX	Jiangxi Jiangling Holdings Limited	Trucks	CVLDLandWind
+40	LVZ	DFSK Motor Co. Ltd.	Trucks	CVLDFoDay
+25	LWL	Isuzu	Trucks	CVTIsuzu
+27	LWL	Isuzu	Trucks	CVTIsuzuhd
+51	LWL	Qingling Motors Group Co Ltd	Trucks	CVTQingling
+54	LWU	Shandong Kama Automobile Mfg Co Ltd	Trucks	CVTKama
+45	LYC	Guangqi Hino Motors Co Ltd	Trucks	CVTHino
+45	LYC	Guangqi Hino Motors Co Ltd	Trucks	CVTGhmc
+47	LYC	Guangqi Hino Motors Co Ltd	Trucks	CVTHinohd
+44	LYC	Guangqi Hino Motors Co Ltd	Buses	CVBHino
+56	LZ5	Anhui Hualing Automobile Group Co Ltd	Trucks	CVTCamc
+56	LZA	Great Wall Motor Company Limited	Trucks	CVTGreatwall
+52	LZF	Chongqing Hongyan Motor Co Ltd	Trucks	CVTHongyan
+53	LZG	Shaanxi Automobile Group Co Ltd	Trucks	CVTShacman
+46	LZU	Guangzhou Isuzu Bus Co Ltd	Trucks	CVTIsuzu
+48	LZU	Guangzhou Isuzu Bus Co Ltd	Trucks	CVTIsuzuhd
+27	LZU	CVBIsuzu	Buses	CVBIsuzu
+51	LZW	SAIC GM Wuling Automobile Co Ltd	Trucks	CVTSGMW
+48	LZY	Zhengzhou Yutong Bus Co Ltd	Buses	CVBSunlong
+47	LZY	Zhengzhou Yutong Bus Co Ltd	Buses	CVBYutong
+60	LZZ	China National Heavy Duty Truck Group Co	Trucks	CVTCnhtc
+48	M3G	Isuzu Motors India Pvt. Ltd.	Trucks	CVTIsuzu
+50	M3G	Isuzu Motors India Pvt. Ltd.	Trucks	CVTIsuzuhd
+27	M3G	CVBIsuzu	Buses	CVBIsuzu
+47	MAL	Hyundai Motor India Ltd	Trucks	CVTHyundaild
+45	MAL	Hyundai Motor India Ltd	Trucks	CVTHyundai
+45	MB2	Hyundai Motor India Ltd	Trucks	CVTHyundai
+47	MB2	Hyundai Motor India Ltd	Trucks	CVTHyundaild
+45	MB6	Hyundai Motor India Ltd	Trucks	CVTHyundai
+47	MB6	Hyundai Motor India Ltd	Trucks	CVTHyundaild
+37	MBU	SML Isuzu Limited	Trucks	CVTIsuzu
+39	MBU	SML Isuzu Limited	Trucks	CVTIsuzuhd
+27	MBU	CVBIsuzu	Buses	CVBIsuzu
+52	MC6	Volvo Buses India Private Limited	Buses	CVBVolvo
+55	MDH	Nissan Motor India Private Limited	Trucks	CVTNissan
+59	MEC	Daimler India Commercial Vehicles Pvt Lt	Trucks	CVTFuso
+59	MEC	Daimler India Commercial Vehicles Pvt Lt	Trucks	CVTBenz
+67	MEC	Daimler India Commercial Vehicles Pvt Lt	Trucks	CVTFotondaimler
+54	MEK	Ashok Leyland Nissan Vehicles Ltd	Trucks	CVTNissan
+51	MEY	M/s Volvo India Private Limited	Trucks	CVTVolvo
+57	MFB	PT General Motors Buana Indonesia	Trucks	CVTChevrolet
+25	MFT	CVBFuso	Buses	CVBFuso
+25	MHC	Isuzu	Trucks	CVTIsuzu
+27	MHC	Isuzu	Trucks	CVTIsuzuhd
+27	MHC	CVBIsuzu	Buses	CVBIsuzu
+48	MHL	PT German Motor Manufacturing	Trucks	CVTBenz
+51	MM0	Auto Alliance (Thailand) Co Ltd	Trucks	CVTMazda
+51	MM1	Auto Alliance (Thailand) Co Ltd	Trucks	CVTMazda
+51	MM2	Auto Alliance (Thailand) Co Ltd	Trucks	CVTMazda
+51	MM3	Auto Alliance (Thailand) Co Ltd	Trucks	CVTMazda
+51	MM4	Auto Alliance (Thailand) Co Ltd	Trucks	CVTMazda
+51	MM5	Auto Alliance (Thailand) Co Ltd	Trucks	CVTMazda
+51	MM6	Auto Alliance (Thailand) Co Ltd	Trucks	CVTMazda
+51	MM7	Auto Alliance (Thailand) Co Ltd	Trucks	CVTMazda
+51	MM8	Auto Alliance (Thailand) Co Ltd	Trucks	CVTMazda
+60	MMA	Mitsubishi Motors (Thailand) Co Ltd	Trucks	CVTMitsubishi
+60	MMB	Mitsubishi Motors (Thailand) Co Ltd	Trucks	CVTMitsubishi
+60	MMC	Mitsubishi Motors (Thailand) Co Ltd	Trucks	CVTMitsubishi
+60	MMD	Mitsubishi Motors (Thailand) Co Ltd	Trucks	CVTMitsubishi
+60	MME	Mitsubishi Motors (Thailand) Co Ltd	Trucks	CVTMitsubishi
+26	MMK	Toyota	Buses	CVBToyota
+60	MMT	Mitsubishi Motors (Thailand) Co Ltd	Trucks	CVTMitsubishi
+55	MMM	General Motors Thailand Limited	Trucks	CVTChevrolet
+51	MMZ	Auto Alliance (Thailand) Co Ltd	Trucks	CVTMazda
+50	MNA	Auto Alliance (Thailand) Co Ltd	Trucks	CVTFord
+50	MNB	Auto Alliance (Thailand) Co Ltd	Trucks	CVTFord
+50	MNC	Auto Alliance (Thailand) Co Ltd	Trucks	CVTFord
+50	MND	Auto Alliance (Thailand) Co Ltd	Trucks	CVTFord
+50	MNE	Auto Alliance (Thailand) Co Ltd	Trucks	CVTFord
+50	MNF	Auto Alliance (Thailand) Co Ltd	Trucks	CVTFord
+50	MNG	Auto Alliance (Thailand) Co Ltd	Trucks	CVTFord
+50	MNH	Auto Alliance (Thailand) Co Ltd	Trucks	CVTFord
+50	MNJ	Auto Alliance (Thailand) Co Ltd	Trucks	CVTFord
+59	MNK	Hino Motors Manufacturing (Thailand) Ltd	Trucks	CVTHino
+50	MNZ	Auto Alliance (Thailand) Co Ltd	Trucks	CVTFord
+28	MP1	CVTIsuzu	Trucks	CVTIsuzu
+30	MP1	CVTIsuzu	Trucks	CVTIsuzuhd
+27	MP1	CVBIsuzu	Buses	CVBIsuzu
+59	MPA	Isuzu Motors Company (Thailand) Limited	Trucks	CVTIsuzu
+61	MPA	Isuzu Motors Company (Thailand) Limited	Trucks	CVTIsuzuhd
+27	MPA	CVBIsuzu	Buses	CVBIsuzu
+27	MR0	Toyota	Trucks	CVTToyota
+41	MS5	Capital Motors Limited	Trucks	CVTFord
+41	MS6	Capital Motors Limited	Trucks	CVTFord
+44	MX2	Hyundai Trans Auto LLP	Trucks	CVTHyundai
+46	MX2	Hyundai Trans Auto LLP	Trucks	CVTHyundaild
+46	MX3	Hyundai Trans Auto LLP	Trucks	CVTHyundaild
+44	MX3	Hyundai Trans Auto LLP	Trucks	CVTHyundai
+46	MX6	Hyundai Trans Auto LLP	Trucks	CVTHyundaild
+44	MX6	Hyundai Trans Auto LLP	Trucks	CVTHyundai
+48	MX9021	TOO Hino Motors Kazakhstan	Trucks	CVTHino
+46	MXE	Hyundai Trans Auto LLP	Trucks	CVTHyundaild
+44	MXE	Hyundai Trans Auto LLP	Trucks	CVTHyundai
+50	MYK	M/s Scania Commercial Vehicles	Buses	CVBScania
+51	MYK	M/s Scania Commercial Vehicles	Trucks	CVTScania
+37	NAB	Iran Khodro Diesel	Trucks	CVTBenz
+48	NL9001	Man Kamyon Ve Otobus San AS	Trucks	CVTMan
+41	NLE	Mercedes-Benz Turk A S	Trucks	CVTBenz
+41	NLG	Mercedes-Benz Turk A S	Trucks	CVTBenz
+35	NLJ	Hyundai Assan	Trucks	CVTHyundai
+37	NLJ	Hyundai Assan	Trucks	CVTHyundaild
+51	NM4	Tofas Turk Otomobil Fabrikasi AS	Trucks	CVTFiat
+32	NMA	Man Turkiye AS	Trucks	CVTMan
+41	NMB	Mercedes-Benz Turk A S	Trucks	CVTBenz
+51	NMC	BMC Otomotiv Sanayi Ve Ticaret AS	Trucks	CVTBmc
+51	NNA	Anadolu Isuzu Otomotiv San.A.S.	Trucks	CVTIsuzu
+53	NNA	Anadolu Isuzu Otomotiv San.A.S.	Trucks	CVTIsuzuhd
+27	NNA	CVBIsuzu	Buses	CVBIsuzu
+54	PA4	Hino Motors Philippines Corporation	Trucks	CVTHino
+49	PAA	Isuzu Philippines Corporation	Trucks	CVTIsuzu
+51	PAA	Isuzu Philippines Corporation	Trucks	CVTIsuzuhd
+27	PAA	CVBIsuzu	Buses	CVBIsuzu
+49	PAB	Isuzu Philippines Corporation	Trucks	CVTIsuzu
+51	PAB	Isuzu Philippines Corporation	Trucks	CVTIsuzuhd
+27	PAB	CVBIsuzu	Buses	CVBIsuzu
+49	PAC	Isuzu Philippines Corporation	Trucks	CVTIsuzu
+51	PAC	Isuzu Philippines Corporation	Trucks	CVTIsuzuhd
+27	PAC	CVBIsuzu	Buses	CVBIsuzu
+59	PAE	Mitsubishi Motors Philippines Corp	Trucks	CVTMitsubishi
+48	PE2	Ford Motor Co Philippines Inc	Trucks	CVTFord
+57	PL1	Perusahaan Otomobil Nasional Berhad	Buses	CVBYoungman
+43	PLH	Hino Motors (M) SDN. BHD.	Buses	CVBHino
+49	PLJ	Mercedes-Benz Malaysia Sdn Bhd	Trucks	CVTFuso
+50	PLZ	Isuzu Hicom Malaysia Sdn. Bhd.	Trucks	CVTIsuzu
+52	PLZ	Isuzu Hicom Malaysia Sdn. Bhd.	Trucks	CVTIsuzuhd
+27	PLZ	CVBIsuzu	Buses	CVBIsuzu
+59	PM7	Mitsubishi Motors Malaysia SDN BDH	Trucks	CVTMitsubishi
+45	PMA	Man Truck & Bus (M) Sdn Bhd	Trucks	CVTMan
+44	PMA	Man Truck & Bus (M) Sdn Bhd	Buses	CVBMan
+27	PN1	Toyota	Trucks	CVTToyota
+45	PN2	UMW Toyota Motor Sdn Bhd	Trucks	CVTToyota
+44	PN4	UMW Toyota Motor Sdn Bhd	Buses	CVBToyota
+54	PN9001	TC Trucks Sales Sdn. Bhd.	Buses	CVBGoldendragon
+61	PND	Tan Chong And Sons Motor Company Sdn Bhd	Trucks	CVTNissan
+46	PPD	Deauto Industries Sdn. Bhd.	Trucks	CVTCamc
+46	RFM	Taiwan Isuzu Motors Co Ltd	Trucks	CVTIsuzu
+48	RFM	Taiwan Isuzu Motors Co Ltd	Trucks	CVTIsuzuhd
+27	RFM	CVBIsuzu	Buses	CVBIsuzu
+46	RFN	Taiwan Isuzu Motors Co Ltd	Trucks	CVTIsuzu
+48	RFN	Taiwan Isuzu Motors Co Ltd	Trucks	CVTIsuzuhd
+27	RFN	CVBIsuzu	Buses	CVBIsuzu
+46	RFP	Taiwan Isuzu Motors Co Ltd	Trucks	CVTIsuzu
+48	RFP	Taiwan Isuzu Motors Co Ltd	Trucks	CVTIsuzuhd
+27	RFP	CVBIsuzu	Buses	CVBIsuzu
+49	RHN	Golden Stout Industry Co. Ltd.	Trucks	CVTBenz
+48	RKM	China Motor Corporation	Trucks	CVTMitsubishi
+42	RKM	China Motor Corporation	Trucks	CVTFuso
+39	RL2	Ford Vietnam Limited	Trucks	CVTFord
+39	RL3	Ford Vietnam Limited	Trucks	CVTFord
+49	RL4	Toyota Motor Vietnam Co Ltd.	Trucks	CVTToyota
+40	RLD	Isuzu Vietnam Co Ltd	Trucks	CVTIsuzu
+42	RLD	Isuzu Vietnam Co Ltd	Trucks	CVTIsuzuhd
+27	RLD	CVBIsuzu	Buses	CVBIsuzu
+40	RLE	Isuzu Vietnam Co Ltd	Trucks	CVTIsuzu
+42	RLE	Isuzu Vietnam Co Ltd	Trucks	CVTIsuzuhd
+27	RLE	CVBIsuzu	Buses	CVBIsuzu
+44	RLM	Mercedes-Benz Vietnam Ltd	Trucks	CVTBenz
+57	RS0	Saudi Automotive Manufacturing Co. Ltd.	Trucks	CVTMan
+53	RS1	Isuzu Motors Saudi Arabia Company	Trucks	CVTIsuzu
+55	RS1	Isuzu Motors Saudi Arabia Company	Trucks	CVTIsuzuhd
+27	RS1	CVBIsuzu	Buses	CVBIsuzu
+53	RS2	Isuzu Motors Saudi Arabia Company	Trucks	CVTIsuzu
+55	RS2	Isuzu Motors Saudi Arabia Company	Trucks	CVTIsuzuhd
+27	RS2	CVBIsuzu	Buses	CVBIsuzu
+54	RS3	National Automobile Industry Co Ltd	Trucks	CVTBenz
+62	RSA	National Automobile Industry Co Ltd	Trucks	CVTFreightliner
+62	RSB	National Automobile Industry Co Ltd	Trucks	CVTFreightliner
+39	SA9093	Leyland Trucks Ltd	Trucks	CVTDaf
+48	SA9344	Globalforce Contracts Ltd.	Trucks	CVTFiat
+42	SA9352	Pickup Systems Ltd	Trucks	CVTToyota
+41	SA9352	Pickup Systems Ltd	Trucks	CVTIsuzu
+43	SA9352	Pickup Systems Ltd	Trucks	CVTIsuzuhd
+30	SA9352	CVBIsuzu	Buses	CVBIsuzu
+25	SAF	ERF Ltd	Trucks	CVTErf
+56	SB1	Toyota Motor Manufacturing (UK) Ltd	Trucks	CVTToyota
+39	SBC	IVECO Ford Truck Ltd	Trucks	CVTFord
+41	SBV	Leyland Trucks Ltd	Trucks	CVTKenworth
+36	SCT	Rice Trailers Ltd	Trucks	CVTFord
+40	SCV	Volvo Truck & Bus Ltd	Buses	CVBVolvo
+41	SCV	Volvo Truck & Bus Ltd	Trucks	CVTVolvo
+31	SDD	 Uk Limited	Trucks	CVTDodge
+38	SEG	Dennis Eagle	Trucks	CVTDenniseagle
+31	SEY	LDV Group Ltd	Trucks	CVTLdv
+49	SFD	Alexander Dennis Ltd	Buses	CVBAlexanderdennis
+49	SFE	Alexander Dennis Ltd	Buses	CVBAlexanderdennis
+32	SFN	Foden Trucks	Trucks	CVTFoden
+33	SJZ	Autocar Ltd	Trucks	CVTAutocar
+32	SLV	Volvo Bus Ltd	Buses	CVBVolvo
+36	SMP	Blue Bird (UK)	Buses	CVBBluebird
+54	SU9PN1	Solaris Bus & Coach Sp. Z O.O.	Buses	CVBSolaris
+41	SUF	CVTFiat Auto Poland SA	Trucks	CVTFiat
+51	SUU	Solaris Bus & Coach Sp. Z O.O.	Buses	CVBSolaris
+48	SZA	Scania Production Slupsk S A	Buses	CVBScania
+26	TAW	CVTBenz	Trucks	CVTBenz
+41	TK9AH2	AVIA Kutna Hora a s	Trucks	CVTAvia
+33	TK9SP3	Saturn	Trucks	CVTChevrolet
+40	TM9SE3	SKODA ELECTRIC s r o	Trucks	CVTVw
+38	TM9SK3	SKODA OSTROV s r o	Trucks	CVTVw
+64	TMA	Hyundai Motor Manufacturing Czech s.r.o.	Trucks	CVTHyundaild
+62	TMA	Hyundai Motor Manufacturing Czech s.r.o.	Trucks	CVTHyundai
+58	TMA	Hyundai Motor Manufacturing Czech s.r.o.	Trucks	CVTKia
+62	TMC	Hyundai Motor Manufacturing Czech s.r.o.	Trucks	CVTHyundai
+64	TMC	Hyundai Motor Manufacturing Czech s.r.o.	Trucks	CVTHyundaild
+34	TMT	Tatra Kombinat	Trucks	CVTTatra
+41	TNA	Avia Hamilton Standard	Trucks	CVTAvia
+64	TND	Hyundai Motor Manufacturing Czech s.r.o.	Trucks	CVTHyundaild
+62	TND	Hyundai Motor Manufacturing Czech s.r.o.	Trucks	CVTHyundai
+41	TNH	Avia Hamilton Standard	Trucks	CVTAvia
+34	TNT	Tatra Kombinat	Trucks	CVTTatra
+34	TNU	Tatra Kombinat	Trucks	CVTTatra
+49	TW8	General Motors De Portugal Lda	Trucks	CVTOpel
+51	TX1	Movar Montagem De Automoveis De	Trucks	CVTMazda
+63	TY1	Mitsubishi Motors de Portugal SA Paulo	Trucks	CVTMitsubishi
+64	TYA	Mitsubishi Trucks Europe - Sociedad  De	Trucks	CVTMitsubishi
+64	TYB	Mitsubishi Trucks Europe - Sociedad  De	Trucks	CVTMitsubishi
+64	U61	Mitsubishi Trucks Europe - Sociedad  De	Trucks	CVTMitsubishi
+64	U62	Mitsubishi Trucks Europe - Sociedad  De	Trucks	CVTMitsubishi
+40	U6D	Skoda-Sipox Slovakia AS	Trucks	CVTVw
+44	U6Y	KIA Motors Slovakia s.r.o.	Trucks	CVTKia
+44	U7Y	KIA Motors Slovakia s.r.o.	Trucks	CVTKia
+38	UA2	Santana Motor S.A.	Trucks	CVTIveco
+26	UH9	SCANIA	Buses	CVBScania
+27	UH9	SCANIA	Trucks	CVTScania
+38	UH9BC1	BMC Transtech A/S	Trucks	CVTBmc
+64	V63	Mitsubishi Trucks Europe - Sociedad  De	Trucks	CVTMitsubishi
+64	V73	Mitsubishi Trucks Europe - Sociedad  De	Trucks	CVTMitsubishi
+64	V77	Mitsubishi Trucks Europe - Sociedad  De	Trucks	CVTMitsubishi
+64	V83	Mitsubishi Trucks Europe - Sociedad  De	Trucks	CVTMitsubishi
+64	V87	Mitsubishi Trucks Europe - Sociedad  De	Trucks	CVTMitsubishi
+64	V88	Mitsubishi Trucks Europe - Sociedad  De	Trucks	CVTMitsubishi
+64	V93	Mitsubishi Trucks Europe - Sociedad  De	Trucks	CVTMitsubishi
+64	V97	Mitsubishi Trucks Europe - Sociedad  De	Trucks	CVTMitsubishi
+64	V98	Mitsubishi Trucks Europe - Sociedad  De	Trucks	CVTMitsubishi
+49	VA0	Osterreichische Automobilfabrik	Trucks	CVTMan
+49	VAN	MAN Nutzfahrzeuge Osterreich AG	Trucks	CVTMan
+33	VF1	RENAULT SAS	Trucks	CVTRenault
+33	VF5	Iveco Unic Sa	Trucks	CVTIveco
+39	VF6	Renault Trucks SA	Trucks	CVTRenault
+38	VF9172	IVECO France SA	Trucks	CVTIveco
+45	VF9276	Volvo Road Machinery	Machines	CVMVolvo
+51	VF9664	Scania Production Angers Sas	Buses	CVBScania
+52	VF9664	Scania Production Angers Sas	Trucks	CVTScania
+44	VHC	Renault Trucks Defense	Trucks	CVTRenault
+44	VKG	Renault Trucks Defense	Trucks	CVTRenault
+47	VLU	Scania Production Angers Sa	Buses	CVBScania
+48	VLU	Scania Production Angers Sa	Trucks	CVTScania
+33	VMK	RENAULT SAS	Trucks	CVTRenault
+24	VN1	Sovab	Trucks	CVTOpel
+33	VNV	RENAULT SAS	Trucks	CVTRenault
+32	VS2	Iveco-Pegaso	Trucks	CVTIveco
+31	VS9001	Setra SA	Trucks	CVTSetra
+40	VS9172	Evobus Iberica SA	Trucks	CVTSetra
+49	VS9952	Avia Ingenieria Y Diseno SL	Trucks	CVTAvia
+46	VSA	Mercedes-Benz Espana SA	Trucks	CVTSprinter
+44	VWA	Nissan Motor Iberica SA	Trucks	CVTNissan
+45	W09M04	Heinrich Mack Gmbh & Co	Trucks	CVTMack
+41	W09V16	Volkswagen Motorsport	Trucks	CVTVw
+48	W0S	OSV Opel Special Vehicle GmbH	Trucks	CVTOpel
+36	WAG	MAN Truck & Bus AG	Trucks	CVTMan
+39	WAG	MAN Truck & Bus AG	Buses	CVBNeoplan
+35	WAG	MAN Truck & Bus AG	Buses	CVBMan
+28	WCD	Daimler AG	Buses	CVBBenz
+33	WCD	Daimler AG	Trucks	CVTSprinter
+29	WCD	Daimler AG	Trucks	CVTBenz
+33	WD0	Daimler AG	Trucks	CVTSprinter
+33	WD1	Daimler AG	Trucks	CVTSprinter
+33	WD2	Daimler AG	Trucks	CVTSprinter
+33	WD3	Daimler AG	Trucks	CVTSprinter
+33	WD4	Daimler AG	Trucks	CVTSprinter
+33	WD5	Daimler AG	Trucks	CVTSprinter
+33	WD7	Daimler AG	Trucks	CVTSprinter
+33	WD8	Daimler AG	Trucks	CVTSprinter
+33	WDA	Daimler AG	Trucks	CVTSprinter
+33	WDB	Daimler AG	Trucks	CVTSprinter
+29	WDB	Daimler AG	Trucks	CVTBenz
+33	WDD	Daimler AG	Trucks	CVTSprinter
+29	WDF	Daimler AG	Trucks	CVTBenz
+33	WDF	Daimler AG	Trucks	CVTSprinter
+28	WDP	Daimler AG	Buses	CVBBenz
+29	WDP	Daimler AG	Trucks	CVTBenz
+33	WDP	Daimler AG	Trucks	CVTSprinter
+28	WDR	Daimler AG	Buses	CVBBenz
+29	WDR	Daimler AG	Trucks	CVTBenz
+33	WDR	Daimler AG	Trucks	CVTSprinter
+29	WDV	Daimler AG	Trucks	CVTBenz
+28	WDW	Daimler AG	Buses	CVBBenz
+28	WDX	Daimler AG	Buses	CVBBenz
+33	WDX	Daimler AG	Trucks	CVTSprinter
+29	WDX	Daimler AG	Trucks	CVTBenz
+28	WDY	Daimler AG	Buses	CVBBenz
+29	WDY	Daimler AG	Trucks	CVTBenz
+33	WDY	Daimler AG	Trucks	CVTSprinter
+28	WDZ	Daimler AG	Buses	CVBBenz
+33	WDZ	Daimler AG	Trucks	CVTSprinter
+29	WDZ	Daimler AG	Trucks	CVTBenz
+29	WEB	EvoBus GmbH	Buses	CVBBenz
+35	WJM	IVECO-Magirus AG	Buses	CVBIveco
+30	WKK	EvoBus GmbH	Buses	CVBSetra
+29	WKK	EvoBus GmbH	Buses	CVBBenz
+35	WMA	MAN Truck & Bus AG	Buses	CVBMan
+36	WMA	MAN Truck & Bus AG	Trucks	CVTMan
+33	WME	Daimler AG	Trucks	CVTSprinter
+30	WV1	Volkswagen AG	Trucks	CVTVw
+38	WV1	Volkswagen AG	Trucks	CVTVolkswagen
+30	WV2	Volkswagen AG	Trucks	CVTVw
+30	WV3	Volkswagen AG	Trucks	CVTVw
+30	WVG	Volkswagen AG	Trucks	CVTVw
+35	WVP	Viseon Bus GmbH	Buses	CVBViseon
+35	X14	Mack-Autorus Ltd	Trucks	CVTMack
+40	X3B	Zao Nizhegorod Motors	Trucks	CVTFiat
+36	X42	Iveco-Uralaz Ltd	Trucks	CVTIveco
+47	X7M	Taganrog Automotive Plant	Trucks	CVTHyundai
+49	X7M	Taganrog Automotive Plant	Trucks	CVTHyundaild
+38	X89CE7	Sprinter Ltd	Trucks	CVTSprinter
+27	X89CM7	NEFAZ	Buses	CVBNefaz
+36	X8U	Scania Peter LLC	Buses	CVBScania
+37	X8U	Scania Peter LLC	Trucks	CVTScania
+44	XL9015	Terberg Benschop BV	Trucks	CVTTerberg
+30	XL9041	DAF Sp BV	Trucks	CVTDaf
+53	XL9154	VOF Sprinter RV Trading Int	Trucks	CVTSprinter
+40	XLE	Scania Nederland BV	Trucks	CVTScania
+39	XLE	Scania Nederland BV	Buses	CVBScania
+24	XLR	DAF NV	Trucks	CVTDaf
+28	XLV	DAF Bus BV	Trucks	CVTDaf
+41	XLW	Terberg Benschop BV	Trucks	CVTTerberg
+41	XMG	VDL Bus International BV	Buses	CVBVdl
+42	XU5	Automotive Plant LLC	Trucks	CVTHyundai
+44	XU5	Automotive Plant LLC	Trucks	CVTHyundaild
+43	XUF	General Motors Auto	Trucks	CVTChevrolet
+26	XZB	Toyota	Buses	CVBToyota
+27	XZU	Toyota	Trucks	CVTToyota
+44	Y3N	Join-Stock Company Maz-Man	Trucks	CVTMan
+39	YA8	Opel Belgium NV	Trucks	CVTChevrolet
+46	YBC	Toyota Motor Europe NV/SA	Trucks	CVTToyota
+40	YBW	Volkswagen Bruxelles SA	Trucks	CVTVw
+43	YCM	Mazda Motor Europe GmbH	Trucks	CVTMazda
+25	YCZ	Volvo	Trucks	CVTVolvo
+29	YF0	Ford-Werke	Trucks	CVTFord
+36	YKC	Motorfordonsbyran	Trucks	CVTFord
+32	YS2	Scania CV AB	Buses	CVBScania
+33	YS2	Scania CV AB	Trucks	CVTScania
+27	YS4	SCANIA	Trucks	CVTScania
+36	YS4	Scania-Bussar Ab	Buses	CVBScania
+38	YS9033	Neoplan Syd AB	Buses	CVBNeoplan
+25	YTT	Volvo	Trucks	CVTVolvo
+37	YV2	AB Volvo Bus Corp	Trucks	CVTVolvo
+36	YV3	AB Volvo Bus Corp	Buses	CVBVolvo
+36	YV5	AB Volvo Bus Corp	Buses	CVBVolvo
+36	YV6	Volvo Truck Corp	Trucks	CVTVolvo
+52	YX9006	Bertel O Steen  Jeep Norge AS	Trucks	CVTDodge
+64	Z8T	Mitsubishi Trucks Europe - Sociedad  De	Trucks	CVTMitsubishi
+56	Z94	Hyundai Motor Manufacturing Russia	Trucks	CVTHyundai
+58	Z94	Hyundai Motor Manufacturing Russia	Trucks	CVTHyundaild
+52	Z94	Hyundai Motor Manufacturing Russia	Trucks	CVTKia
+52	ZA9A97	CVTFiat Carrelli Elevatori Spa	Trucks	CVTFiat
+36	ZAA	Alfa Romeo S.p.A.	Trucks	CVTFiat
+36	ZAB	Alfa Romeo S.p.A.	Trucks	CVTFiat
+36	ZAC	Alfa Romeo S.p.A.	Trucks	CVTFiat
+36	ZAD	Alfa Romeo S.p.A.	Trucks	CVTFiat
+32	ZCF	NJIVECO_HD	Trucks	NJIVECO_HD
+29	ZCF	IVECO SpA	Trucks	CVTDaily
+29	ZCF	IVECO SpA	Trucks	CVTIveco
+28	ZCF	IVECO SpA	Buses	CVBIveco
+41	ZCN	Astra Veicoli Inc Spa	Trucks	CVTAstra
+36	ZFB	Alfa Romeo S.p.A.	Trucks	CVTFiat
+36	ZFC	Alfa Romeo S.p.A.	Trucks	CVTFiat
+36	ZFD	Alfa Romeo S.p.A.	Trucks	CVTFiat
+35	ZFD	Alfa Romeo S.p.A.	Buses	CVBFiat
+30	Z7X	CVTIsuzuhd	Trucks	CVTIsuzu
+32	Z7X	CVTIsuzuhd	Trucks	CVTIsuzuhd
+27	Z7X	CVBIsuzu	Buses	CVBIsuzu
+62	ZK5	Hyundai Automobili Italia Importazioni S	Trucks	CVTHyundai
+64	ZK5	Hyundai Automobili Italia Importazioni S	Trucks	CVTHyundaild
+36	ZLX	Alfa Romeo S.p.A.	Trucks	CVTFiat
+29	ZCF	IVECO SpA	Trucks	CVTIveco
+61	LNJ	Nanjing Automobile (Group) Corporation	Trucks	CVLDNjiveco
+61	LNP	Nanjing Automobile (Group) Corporation	Trucks	CVLDNjiveco
+61	LNV	Nanjing Automobile (Group) Corporation	Trucks	CVLDNjiveco
+61	LNY	Nanjing Automobile (Group) Corporation	Trucks	CVLDNjiveco
+61	ZCF	Nanjing Automobile (Group) Corporation	Trucks	CVLDNjiveco
+43	2AY	Hino Motors Canada Ltd	Trucks	CVTHinohd
+43	2AZ	Hino Motors Canada Ltd	Trucks	CVTHinohd
+44	5PV	Hino Motors Mfg USA Inc	Trucks	CVTHinohd
+54	7H4	Hino Motors Manufacturing USA Inc	Trucks	CVTHinohd
+38	AHH	Toyota SA Mfg Ltd	Trucks	CVTHinohd
+36	JH6	Hino Motors Ltd	Trucks	CVTHinohd
+36	JH7	Hino Motors Ltd	Trucks	CVTHinohd
+36	JH8	Hino Motors Ltd	Trucks	CVTHinohd
+36	JHA	Hino Motors Ltd	Trucks	CVTHinohd
+36	JHB	Hino Motors Ltd	Trucks	CVTHinohd
+36	JHD	Hino Motors Ltd	Trucks	CVTHinohd
+36	JHE	Hino Motors Ltd	Trucks	CVTHinohd
+36	JHF	Hino Motors Ltd	Trucks	CVTHinohd
+36	JHG	Hino Motors Ltd	Trucks	CVTHinohd
+36	JHH	Hino Motors Ltd	Trucks	CVTHinohd
+36	JHJ	Hino Motors Ltd	Trucks	CVTHinohd
+36	JHK	Hino Motors Ltd	Trucks	CVTHinohd
+36	JHN	Hino Motors Ltd	Trucks	CVTHinohd
+36	JHP	Hino Motors Ltd	Trucks	CVTHinohd
+36	JHR	Hino Motors Ltd	Trucks	CVTHinohd
+36	JHS	Hino Motors Ltd	Trucks	CVTHinohd
+36	JHT	Hino Motors Ltd	Trucks	CVTHinohd
+36	JHU	Hino Motors Ltd	Trucks	CVTHinohd
+36	JHV	Hino Motors Ltd	Trucks	CVTHinohd
+47	LYC	Guangqi Hino Motors Co Ltd	Trucks	CVTHinohd
+61	MNK	Hino Motors Manufacturing (Thailand) Ltd	Trucks	CVTHinohd
+50	MX9021	TOO Hino Motors Kazakhstan	Trucks	CVTHinohd
+56	PA4	Hino Motors Philippines Corporation	Trucks	CVTHinohd
+53	JL0	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFusohd
+53	JL1	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFusohd
+53	JL2	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFusohd
+53	JL3	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFusohd
+53	JL4	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFusohd
+53	JL5	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFusohd
+53	JL6	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFusohd
+53	JL7	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFusohd
+53	JL8	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFusohd
+53	JLA	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFusohd
+53	JLB	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFusohd
+53	JLC	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFusohd
+53	JLD	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFusohd
+53	JLE	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFusohd
+53	JLF	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFusohd
+53	JLG	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFusohd
+53	JLH	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFusohd
+53	JLJ	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFusohd
+53	JLK	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFusohd
+53	JLL	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFusohd
+53	JLM	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFusohd
+53	JLN	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFusohd
+53	JLP	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFusohd
+53	JLR	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFusohd
+53	JLS	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFusohd
+53	JLT	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFusohd
+53	JLU	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFusohd
+53	JLV	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFusohd
+53	JLW	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFusohd
+53	JLX	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFusohd
+53	JLY	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFusohd
+53	JLZ	Mitsubishi FUSO Truck & Bus Corp	Trucks	CVTFusohd
+61	MEC	Daimler India Commercial Vehicles Pvt Lt	Trucks	CVTFusohd
+51	PLJ	Mercedes-Benz Malaysia Sdn Bhd	Trucks	CVTFusohd
+44	RKM	China Motor Corporation	Trucks	CVTFusohd
+56	LFN	China First Automotive Group Company	Trucks	CVTFawhd
+56	LFW	China First Automotive Group Company	Trucks	CVTFawhd
+26	LLW	CVTFaw	Trucks	CVTFawhd
+    ïëîžžëâžéè›ãîîîìãœêìâëœ˜žî˜ãìœžè

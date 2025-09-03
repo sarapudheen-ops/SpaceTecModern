@@ -25,7 +25,7 @@ import com.spacetec.diagnostic.services.AutelBluetoothService
 import com.spacetec.diagnostic.vci.VCIManager
 import kotlinx.coroutines.launch
 
-@SuppressLint("MissingPermission") // Permissions are handled by the new permission flow
+@SuppressLint("MissingPermission")
 class ConnectionActivity : AppCompatActivity() {
 
     private lateinit var binding: ActivityConnectionBinding
@@ -35,25 +35,23 @@ class ConnectionActivity : AppCompatActivity() {
     private val bluetoothAdapter: BluetoothAdapter? by lazy { BluetoothAdapter.getDefaultAdapter() }
     private val bluetoothLeScanner by lazy { bluetoothAdapter?.bluetoothLeScanner }
     private val devices = mutableListOf<DeviceInfo>()
-    private var useAutelService = false // Flag to switch between standard BLE and Autel SPP
+    private var useAutelService = false
 
-    // --- Permission Handling ---
     private val requestPermissionsLauncher = registerForActivityResult(
         ActivityResultContracts.RequestMultiplePermissions()
     ) { permissions ->
         if (permissions[Manifest.permission.BLUETOOTH_SCAN] == true) {
             startBluetoothScan()
         } else {
-            Toast.makeText(this, "Bluetooth permissions are required to scan for devices", Toast.LENGTH_LONG).show()
+            Toast.makeText(this, "Bluetooth permissions are required", Toast.LENGTH_LONG).show()
         }
     }
 
-    // --- Broadcast Receivers ---
     private val usbReceiver = object : BroadcastReceiver() {
         override fun onReceive(context: Context, intent: Intent) {
             when (intent.action) {
                 UsbManager.ACTION_USB_DEVICE_ATTACHED -> {
-                    Toast.makeText(context, "USB device attached. Attempting to connect...", Toast.LENGTH_SHORT).show()
+                    Toast.makeText(context, "USB device attached. Connecting...", Toast.LENGTH_SHORT).show()
                     checkForAutoConnectUsbDevice()
                 }
                 UsbManager.ACTION_USB_DEVICE_DETACHED -> {
@@ -66,14 +64,12 @@ class ConnectionActivity : AppCompatActivity() {
         }
     }
 
-    // --- Lifecycle Methods ---
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         binding = ActivityConnectionBinding.inflate(layoutInflater)
         setContentView(binding.root)
         vciManager = VCIManager(this)
 
-        // Initialize Autel Bluetooth Service
         autelBluetoothService = AutelBluetoothService(this)
         setupAutelServiceListener()
 
@@ -96,7 +92,7 @@ class ConnectionActivity : AppCompatActivity() {
                     binding.progressBar.visibility = View.GONE
                     binding.textViewStatus.text = "Connected to ${device.name}"
                     Toast.makeText(this@ConnectionActivity, "Connected to Autel device", Toast.LENGTH_SHORT).show()
-                    finish() // Return to main activity
+                    finish()
                 }
             }
 
@@ -109,7 +105,6 @@ class ConnectionActivity : AppCompatActivity() {
 
             override fun onDeviceFound(device: BluetoothDevice) {
                 runOnUiThread {
-                    // Add to our device list if not already present
                     if (!devices.any { it is DeviceInfo.Bluetooth && it.device.address == device.address }) {
                         devices.add(DeviceInfo.Bluetooth(device))
                         deviceAdapter.submitList(devices.toList())
@@ -118,13 +113,8 @@ class ConnectionActivity : AppCompatActivity() {
             }
 
             override fun onDataReceived(data: ByteArray) {
-                // Handle received data from Autel device
                 runOnUiThread {
-                    Toast.makeText(
-                        this@ConnectionActivity,
-                        "Received ${data.size} bytes from Autel",
-                        Toast.LENGTH_SHORT
-                    ).show()
+                    Toast.makeText(this@ConnectionActivity, "Received ${data.size} bytes", Toast.LENGTH_SHORT).show()
                 }
             }
 
@@ -137,7 +127,6 @@ class ConnectionActivity : AppCompatActivity() {
         })
     }
 
-    // --- UI Setup ---
     private fun setupUI() {
         setSupportActionBar(binding.toolbar)
         supportActionBar?.setDisplayHomeAsUpEnabled(true)
@@ -146,7 +135,7 @@ class ConnectionActivity : AppCompatActivity() {
         deviceAdapter = DeviceAdapter { deviceInfo ->
             when (deviceInfo) {
                 is DeviceInfo.Bluetooth -> connectToDevice(deviceInfo.device)
-                is DeviceInfo.Usb -> { /* Auto-connects, manual click not needed */ }
+                is DeviceInfo.Usb -> connectToDevice(deviceInfo.device) // Allow manual click
             }
         }
 
@@ -156,15 +145,13 @@ class ConnectionActivity : AppCompatActivity() {
         }
     }
 
-    // --- Device Scanning and Connection ---
     private fun checkForAutoConnectUsbDevice() {
         val usbDevices = vciManager.scanForUsbDevices()
         val officialVci = usbDevices.find { it.vendorId == 0xa5a5 && it.productId == 0x2543 }
         if (officialVci != null) {
-            Toast.makeText(this, "Official VCI found. Connecting automatically...", Toast.LENGTH_SHORT).show()
+            Toast.makeText(this, "Official VCI found. Connecting...", Toast.LENGTH_SHORT).show()
             connectToDevice(officialVci)
         } else {
-            // If no official device, scan for Bluetooth
             checkAndRequestBluetoothPermissions()
         }
     }
@@ -179,7 +166,6 @@ class ConnectionActivity : AppCompatActivity() {
                 )
             )
         } else {
-            // For older versions, permissions are granted at install time
             startBluetoothScan()
         }
     }
@@ -196,13 +182,9 @@ class ConnectionActivity : AppCompatActivity() {
         deviceAdapter.notifyDataSetChanged()
 
         if (useAutelService) {
-            // Use Autel SPP service for scanning
             binding.textViewStatus.text = "Scanning for Autel devices (SPP)..."
-            // Don't use quickConnect here as it automatically connects
-            // Just start discovery and let user tap to connect
             autelBluetoothService.startDiscovery()
         } else {
-            // Fallback to standard BLE scanning
             binding.textViewStatus.text = "Scanning for Bluetooth LE devices..."
             bluetoothLeScanner?.startScan(leScanCallback)
         }
@@ -217,15 +199,17 @@ class ConnectionActivity : AppCompatActivity() {
         override fun onScanResult(callbackType: Int, result: ScanResult) {
             super.onScanResult(callbackType, result)
             val device = result.device
-            if (device.name != null && !devices.any { it is DeviceInfo.Bluetooth && it.device.address == device.address }) {
+            if (device.name != null &&
+                !devices.any { it is DeviceInfo.Bluetooth && it.device.address == device.address }
+            ) {
                 devices.add(DeviceInfo.Bluetooth(device))
-                deviceAdapter.submitList(devices.toList()) // Submit a new list
+                deviceAdapter.submitList(devices.toList())
             }
         }
 
         override fun onScanFailed(errorCode: Int) {
             super.onScanFailed(errorCode)
-            Toast.makeText(this@ConnectionActivity, "Bluetooth scan failed: $errorCode", Toast.LENGTH_SHORT).show()
+            Toast.makeText(this@ConnectionActivity, "Scan failed: $errorCode", Toast.LENGTH_SHORT).show()
             binding.progressBar.visibility = View.GONE
         }
     }
@@ -247,7 +231,6 @@ class ConnectionActivity : AppCompatActivity() {
                     binding.progressBar.visibility = View.VISIBLE
                     binding.textViewStatus.text = "Connecting to ${device.name}..."
 
-                    // Use VCIManager for universal connection
                     val success = vciManager.universalConnect(
                         device,
                         com.spacetec.diagnostic.protocol.ProtocolType.AUTO
@@ -258,20 +241,14 @@ class ConnectionActivity : AppCompatActivity() {
                         Toast.makeText(this@ConnectionActivity, "Connected to ${device.name}", Toast.LENGTH_SHORT).show()
                         binding.textViewStatus.text = "Connected: ${device.name}"
 
-                        // Store connection in preferences or pass back to main activity
                         val prefs = getSharedPreferences("spacetec_prefs", Context.MODE_PRIVATE)
                         prefs.edit().putString("last_connected_device", device.address).apply()
 
-                        // Return to main activity
                         setResult(RESULT_OK)
                         finish()
                     } else {
                         binding.progressBar.visibility = View.GONE
-                        Toast.makeText(
-                            this@ConnectionActivity,
-                            "Failed to connect to ${device.name}",
-                            Toast.LENGTH_LONG
-                        ).show()
+                        Toast.makeText(this@ConnectionActivity, "Failed to connect", Toast.LENGTH_LONG).show()
                         binding.textViewStatus.text = "Connection failed"
                     }
                 }
@@ -283,10 +260,11 @@ class ConnectionActivity : AppCompatActivity() {
     }
 
     private fun registerReceivers() {
-        val filter = IntentFilter().apply {
+        IntentFilter().apply {
             addAction(UsbManager.ACTION_USB_DEVICE_ATTACHED)
             addAction(UsbManager.ACTION_USB_DEVICE_DETACHED)
+        }.also { filter ->
+            registerReceiver(usbReceiver, filter)
         }
-        registerReceiver(usbReceiver, filter)
     }
 }

@@ -17,8 +17,12 @@ class TestPlanActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         binding = ActivityTestPlanBinding.inflate(layoutInflater)
         setContentView(binding.root)
-        diag = DiagnosticService.getInstance(this)
+
+        // Initialize the singleton and assign
+        DiagnosticService.initialize(this)
+        diag = DiagnosticService
         engine = TestPlanEngine(diag)
+
         setupUI()
     }
 
@@ -72,6 +76,7 @@ class TestPlanActivity : AppCompatActivity() {
                 )
             )
         )
+
         lifecycleScope.launch {
             val results = mutableListOf<String>()
             engine.runTestPlan(plan, "0x7E0", results)

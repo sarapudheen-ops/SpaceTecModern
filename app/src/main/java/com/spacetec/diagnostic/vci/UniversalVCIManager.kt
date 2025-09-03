@@ -2,16 +2,15 @@ package com.spacetec.diagnostic.vci
 
 import android.content.Context
 import android.util.Log
-import com.spacetec.diagnostic.bluetooth.UniversalBluetoothManager
 
 /**
  * Universal VCI Manager integrating native libraries for all scanner types
  */
 class UniversalVCIManager(private val context: Context) {
-    
+
     companion object {
         private const val TAG = "UniversalVCI"
-        
+
         // Load all native libraries
         init {
             try {
@@ -20,28 +19,28 @@ class UniversalVCIManager(private val context: Context) {
                 System.loadLibrary("spacetec_core")
                 System.loadLibrary("spacetec_comm")
                 System.loadLibrary("spacetec_diagnostic")
-                
+
                 // Autel specific
                 System.loadLibrary("autel_bluetooth")
                 System.loadLibrary("AutelXmlProtol")
                 System.loadLibrary("MaxiDas")
                 System.loadLibrary("MaxiDasV2")
-                
+
                 // J2534 PassThru
                 System.loadLibrary("j2534")
                 System.loadLibrary("passthru")
-                
+
                 // Communication protocols
                 System.loadLibrary("Comm")
                 System.loadLibrary("bluetooth")
-                
+
                 Log.i(TAG, "All native libraries loaded successfully")
             } catch (e: UnsatisfiedLinkError) {
                 Log.e(TAG, "Failed to load native libraries: ${e.message}")
             }
         }
     }
-    
+
     // Native method declarations
     external fun initializeVCI(): Boolean
     external fun connectAutel(deviceAddress: String): Boolean
@@ -52,14 +51,14 @@ class UniversalVCIManager(private val context: Context) {
     external fun getDeviceInfo(): String?
     external fun getSupportedProtocols(): Array<String>
     external fun setProtocol(protocol: String): Boolean
-    
+
     // Autel specific methods
     external fun autelInitialize(): Boolean
     external fun autelSendXmlCommand(xmlCommand: String): String?
     external fun autelGetVehicleInfo(): String?
     external fun autelReadDTC(): String?
     external fun autelClearDTC(): Boolean
-    
+
     // J2534 PassThru methods
     external fun j2534Open(): Boolean
     external fun j2534Connect(protocol: Int, flags: Int): Int
@@ -68,17 +67,17 @@ class UniversalVCIManager(private val context: Context) {
     external fun j2534ReadMsgs(channelId: Int, maxMsgs: Int): Array<ByteArray>?
     external fun j2534Disconnect(channelId: Int): Boolean
     external fun j2534Close(): Boolean
-    
+
     private var isInitialized = false
     private var currentDeviceType = ""
     private var currentProtocol = ""
-    
+
     /**
      * Initialize VCI system
      */
     fun initialize(): Boolean {
         if (isInitialized) return true
-        
+
         return try {
             isInitialized = initializeVCI()
             if (isInitialized) {
@@ -92,7 +91,7 @@ class UniversalVCIManager(private val context: Context) {
             false
         }
     }
-    
+
     /**
      * Connect to device based on type
      */
@@ -100,10 +99,10 @@ class UniversalVCIManager(private val context: Context) {
         if (!isInitialized && !initialize()) {
             return false
         }
-        
+
         currentDeviceType = deviceType
         currentProtocol = protocol
-        
+
         return when (deviceType.lowercase()) {
             "autel" -> connectToAutel(deviceAddress)
             "launch", "bosch", "snapon" -> connectToJ2534Device(deviceAddress, protocol)
@@ -111,7 +110,7 @@ class UniversalVCIManager(private val context: Context) {
             else -> connectToGenericDevice(deviceAddress, protocol)
         }
     }
-    
+
     private fun connectToAutel(deviceAddress: String): Boolean {
         return try {
             val connected = connectAutel(deviceAddress)
@@ -125,7 +124,7 @@ class UniversalVCIManager(private val context: Context) {
             false
         }
     }
-    
+
     private fun connectToJ2534Device(deviceAddress: String, protocol: String): Boolean {
         return try {
             val connected = connectGeneric(deviceAddress, protocol)
@@ -140,7 +139,7 @@ class UniversalVCIManager(private val context: Context) {
             false
         }
     }
-    
+
     private fun connectToGenericDevice(deviceAddress: String, protocol: String): Boolean {
         return try {
             val connected = connectGeneric(deviceAddress, protocol)
@@ -153,7 +152,7 @@ class UniversalVCIManager(private val context: Context) {
             false
         }
     }
-    
+
     /**
      * Send OBD2 command with device-specific handling
      */
@@ -164,7 +163,7 @@ class UniversalVCIManager(private val context: Context) {
             else -> sendGenericCommand(command)
         }
     }
-    
+
     private fun sendAutelCommand(command: String): String? {
         return try {
             // For Autel, use XML protocol if available
@@ -178,13 +177,13 @@ class UniversalVCIManager(private val context: Context) {
             null
         }
     }
-    
+
     private fun sendJ2534Command(command: String): String? {
         return try {
             // Convert OBD command to J2534 message format
             val msgData = command.toByteArray()
             val msgs = arrayOf(msgData)
-            
+
             if (j2534WriteMsgs(1, msgs)) {
                 val responses = j2534ReadMsgs(1, 1)
                 responses?.firstOrNull()?.let { String(it) }
@@ -196,7 +195,7 @@ class UniversalVCIManager(private val context: Context) {
             null
         }
     }
-    
+
     private fun sendGenericCommand(command: String): String? {
         return try {
             sendCommand(command)
@@ -205,7 +204,7 @@ class UniversalVCIManager(private val context: Context) {
             null
         }
     }
-    
+
     /**
      * Read diagnostic trouble codes
      */
@@ -215,7 +214,7 @@ class UniversalVCIManager(private val context: Context) {
             else -> readGenericDTC()
         }
     }
-    
+
     private fun readAutelDTC(): List<String> {
         return try {
             val dtcData = autelReadDTC()
@@ -225,7 +224,7 @@ class UniversalVCIManager(private val context: Context) {
             emptyList()
         }
     }
-    
+
     private fun readGenericDTC(): List<String> {
         return try {
             val response = sendCommand("03") // Read stored DTCs
@@ -235,12 +234,12 @@ class UniversalVCIManager(private val context: Context) {
             emptyList()
         }
     }
-    
+
     private fun parseDTCResponse(response: String): List<String> {
         // Parse standard OBD2 DTC response
         val dtcs = mutableListOf<String>()
         val cleanResponse = response.replace(" ", "").replace("\r", "").replace("\n", "")
-        
+
         if (cleanResponse.startsWith("43")) {
             val dtcData = cleanResponse.substring(2)
             for (i in dtcData.indices step 4) {
@@ -252,10 +251,10 @@ class UniversalVCIManager(private val context: Context) {
                 }
             }
         }
-        
+
         return dtcs
     }
-    
+
     private fun formatDTCCode(hexCode: String): String {
         val firstChar = when (hexCode[0]) {
             '0' -> 'P'
@@ -276,10 +275,10 @@ class UniversalVCIManager(private val context: Context) {
             'F' -> 'U'
             else -> 'P'
         }
-        
+
         return "$firstChar${hexCode.substring(1)}"
     }
-    
+
     /**
      * Clear diagnostic trouble codes
      */
@@ -304,7 +303,7 @@ class UniversalVCIManager(private val context: Context) {
             }
         }
     }
-    
+
     /**
      * Get vehicle information
      */
@@ -314,7 +313,7 @@ class UniversalVCIManager(private val context: Context) {
             else -> getGenericVehicleInfo()
         }
     }
-    
+
     private fun getAutelVehicleInfo(): Map<String, String> {
         return try {
             val info = autelGetVehicleInfo()
@@ -324,35 +323,34 @@ class UniversalVCIManager(private val context: Context) {
             emptyMap()
         }
     }
-    
+
     private fun getGenericVehicleInfo(): Map<String, String> {
         val info = mutableMapOf<String, String>()
-        
+
         try {
             // VIN
             sendCommand("0902")?.let { response ->
                 info["VIN"] = parseVIN(response)
             }
-            
+
             // Calibration ID
             sendCommand("0904")?.let { response ->
                 info["Calibration ID"] = response
             }
-            
         } catch (e: Exception) {
             Log.e(TAG, "Failed to get generic vehicle info: ${e.message}")
         }
-        
+
         return info
     }
-    
+
     private fun parseVehicleInfo(info: String): Map<String, String> {
         // Parse Autel-specific vehicle info format
         val result = mutableMapOf<String, String>()
         // Implementation depends on Autel's specific format
         return result
     }
-    
+
     private fun parseVIN(response: String): String {
         // Parse VIN from OBD2 response
         val cleanResponse = response.replace(" ", "").replace("\r", "").replace("\n", "")
@@ -364,7 +362,7 @@ class UniversalVCIManager(private val context: Context) {
             "Unknown"
         }
     }
-    
+
     private fun hexToAscii(hex: String): String {
         val result = StringBuilder()
         for (i in hex.indices step 2) {
@@ -378,7 +376,7 @@ class UniversalVCIManager(private val context: Context) {
         }
         return result.toString()
     }
-    
+
     /**
      * Disconnect from current device
      */
@@ -396,7 +394,7 @@ class UniversalVCIManager(private val context: Context) {
             currentProtocol = ""
         }
     }
-    
+
     /**
      * Get supported protocols for current device
      */
@@ -408,17 +406,17 @@ class UniversalVCIManager(private val context: Context) {
             listOf("OBD2")
         }
     }
-    
+
     /**
      * Check if VCI is ready
      */
     fun isReady(): Boolean = isInitialized
-    
+
     /**
      * Get current device type
      */
     fun getCurrentDeviceType(): String = currentDeviceType
-    
+
     /**
      * Get current protocol
      */

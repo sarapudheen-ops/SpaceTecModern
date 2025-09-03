@@ -1,8 +1,0 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
-<root>
-	<car language="en">Truckpro</car>
-	<car language="cn">Truckpro</car>
-	<address>http://order.truckpro.com/Login/Index?ReturnUrl=%2F</address>
-	<version>V2.00.13</version>
-	<date>2019.04.18</date>
-</root>

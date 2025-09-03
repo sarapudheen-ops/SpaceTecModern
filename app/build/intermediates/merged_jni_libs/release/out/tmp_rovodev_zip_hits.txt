@@ -1,3 +1,0 @@
-armeabi-v7a/libAutelXmlProtol.so:414672:PK
-armeabi-v7a/libAutelXmlProtol.so:421220:PK
-armeabi-v7a/libAutelXmlProtol.so:425288:PK

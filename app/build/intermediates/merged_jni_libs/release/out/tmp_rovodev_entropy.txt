@@ -1,3 +1,0 @@
-armeabi-v7a/libInfoMaxiDasBase.so: size=52 bytes, entropy=5.4312 bits/byte
-armeabi-v7a/libInfoMaxiDas.so: size=48 bytes, entropy=5.1785 bits/byte
-armeabi-v7a/libDexHelper.so: size=694421 bytes, entropy=6.3424 bits/byte
