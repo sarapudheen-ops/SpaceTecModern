@@ -1,0 +1,283 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+    id 'kotlin-kapt'
+    id 'kotlin-parcelize'
+    id 'com.google.dagger.hilt.android'
+    id 'io.gitlab.arturbosch.detekt'
+    id 'org.jlleitschuh.gradle.ktlint'
+    id 'com.google.devtools.ksp'
+    id 'com.google.gms.google-services' // For Firebase Crashlytics
+}
+
+// Repository configuration is handled in settings.gradle
+
+android {
+    // Native build temporarily disabled for error fixing
+    // Will be re-enabled after Kotlin issues are resolved
+    
+    // Room schema export directory
+    defaultConfig {
+        javaCompileOptions {
+            annotationProcessorOptions {
+                arguments += [
+                    "room.schemaLocation": "$projectDir/schemas".toString(),
+                    "room.incremental": "true"
+                ]
+            }
+        }
+    }
+    
+    namespace 'com.spacetec.diagnostic'
+    compileSdk 34
+    
+    // Use compatible NDK version
+    ndkVersion "25.1.8937393"
+
+    signingConfigs {
+        release {
+            storeFile file('../spacetec-release-key.jks')
+            storePassword 'spacetec123'
+            keyAlias 'spacetec'
+            keyPassword 'spacetec123'
+        }
+    }
+
+    defaultConfig {
+        applicationId "com.spacetec.diagnostic"
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+        
+        // API Configuration
+        buildConfigField "String", "BASE_URL", "\"https://api.spacetec.com/v1/\""
+        buildConfigField "boolean", "DEBUG_MODE", "true"
+        
+        // Reduce native library targets for now
+        ndk {
+            abiFilters 'arm64-v8a', 'armeabi-v7a'
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            shrinkResources false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            signingConfig signingConfigs.release
+        }
+        debug {
+            debuggable true
+            minifyEnabled false
+        }
+    }
+    
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    
+    kotlinOptions {
+        jvmTarget = '17'
+        freeCompilerArgs += [
+            "-Xjvm-default=all"
+        ]
+        // Use stable language version
+        languageVersion = "1.9"
+        apiVersion = "1.9"
+    }
+    
+    kapt {
+        correctErrorTypes = true
+        arguments {
+            arg("room.schemaLocation", "$projectDir/schemas")
+        }
+    }
+    
+    ksp {
+        arg("room.schemaLocation", "$projectDir/schemas")
+    }
+    
+    buildFeatures {
+        dataBinding true
+        viewBinding true
+        compose true
+        buildConfig true
+    }
+    
+    composeOptions {
+        kotlinCompilerExtensionVersion = '1.5.11'
+    }
+    
+    lint {
+        disable 'RemoveWorkManagerInitializer'
+        abortOnError false
+    }
+    
+    packagingOptions {
+        pickFirst '**/libc++_shared.so'
+        
+        // Exclude problematic duplicate libraries
+        exclude 'META-INF/DEPENDENCIES'
+        exclude 'META-INF/LICENSE'
+        exclude 'META-INF/LICENSE.txt'
+        exclude 'META-INF/NOTICE'
+        exclude 'META-INF/NOTICE.txt'
+        
+        // Don't strip native libraries due to corruption issues
+        doNotStrip '**/*.so'
+    }
+}
+
+dependencies {
+    // AndroidX Core
+    implementation 'androidx.core:core-ktx:1.12.0'
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.11.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    
+    // Navigation
+    implementation 'androidx.navigation:navigation-fragment-ktx:2.7.6'
+    implementation 'androidx.navigation:navigation-ui-ktx:2.7.6'
+    
+    // Coroutines
+    implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3'
+    implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-core:1.7.3'
+    
+    // Lifecycle components
+    implementation 'androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0'
+    implementation 'androidx.lifecycle:lifecycle-livedata-ktx:2.7.0'
+    implementation 'androidx.lifecycle:lifecycle-runtime-ktx:2.7.0'
+    implementation 'androidx.lifecycle:lifecycle-common-java8:2.7.0'
+    
+    // Room
+    implementation "androidx.room:room-runtime:2.6.1"
+    implementation "androidx.room:room-ktx:2.6.1"
+    ksp "androidx.room:room-compiler:2.6.1"
+    
+    // Bluetooth
+    implementation 'androidx.bluetooth:bluetooth:1.0.0-alpha02'
+    
+    // USB Serial
+    implementation 'com.github.felHR85:UsbSerial:6.1.0'
+    implementation 'com.github.mik3y:usb-serial-for-android:3.7.0'
+    
+    // Hex and Byte Utilities
+    implementation 'commons-codec:commons-codec:1.16.0'
+    
+    // Charts
+    implementation 'com.github.PhilJay:MPAndroidChart:v3.1.0'
+    implementation 'com.google.guava:guava:31.1-android'
+    
+    // Logging
+    implementation 'com.jakewharton.timber:timber:5.0.1'
+
+    // Memory Leak Detection (only in debug builds)
+    debugImplementation 'com.squareup.leakcanary:leakcanary-android:2.12'
+
+    // Crash Reporting (Firebase Crashlytics)
+    implementation platform('com.google.firebase:firebase-bom:32.7.4')
+    implementation 'com.google.firebase:firebase-crashlytics'
+
+    // Dependency Injection
+    implementation 'com.google.dagger:hilt-android:2.51.1'
+    ksp 'com.google.dagger:hilt-android-compiler:2.51.1'
+    
+    // JSON Parsing
+    implementation 'com.google.code.gson:gson:2.10.1'
+    
+    // Networking
+    implementation 'com.squareup.retrofit2:retrofit:2.9.0'
+    implementation 'com.squareup.retrofit2:converter-gson:2.9.0'
+    implementation 'com.squareup.okhttp3:okhttp:4.12.0'
+    implementation 'com.squareup.okhttp3:logging-interceptor:4.12.0'
+    
+    // PDF Generation
+    implementation 'com.itextpdf:itextg:5.5.10'
+    
+    // Excel Generation (Apache POI)
+    implementation 'org.apache.poi:poi:5.2.4'
+    implementation 'org.apache.poi:poi-ooxml:5.2.4'
+    
+    // Security
+    implementation 'androidx.security:security-crypto:1.1.0-alpha06'
+    
+    // WorkManager
+    implementation 'androidx.work:work-runtime-ktx:2.9.0'
+    
+    // CardView
+    implementation 'androidx.cardview:cardview:1.0.0'
+    
+    // SwipeRefreshLayout
+    implementation 'androidx.swiperefreshlayout:swiperefreshlayout:1.1.0'
+    
+    // Preferences
+    implementation 'androidx.preference:preference-ktx:1.2.1'
+    
+    // Jetpack Compose
+    implementation platform('androidx.compose:compose-bom:2024.02.00')
+    implementation 'androidx.compose.ui:ui'
+    implementation 'androidx.compose.ui:ui-graphics'
+    implementation 'androidx.compose.ui:ui-tooling-preview'
+    implementation 'androidx.compose.material3:material3'
+    implementation 'androidx.activity:activity-compose:1.8.2'
+    implementation 'androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0'
+    implementation 'androidx.compose.runtime:runtime-livedata'
+    debugImplementation 'androidx.compose.ui:ui-tooling'
+    debugImplementation 'androidx.compose.ui:ui-test-manifest'
+    
+    // Testing
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.mockito:mockito-core:5.5.0'
+    testImplementation 'org.jetbrains.kotlinx:kotlinx-coroutines-test:1.7.3'
+    testImplementation 'androidx.arch.core:core-testing:2.2.0'
+    
+    androidTestImplementation 'androidx.test.ext:junit:1.1.5'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.5.1'
+    androidTestImplementation 'androidx.test:rules:1.5.0'
+    androidTestImplementation 'androidx.test:runner:1.5.2'
+}
+
+tasks.withType(org.jetbrains.kotlin.gradle.tasks.KotlinCompile).configureEach {
+    kotlinOptions {
+        jvmTarget = "17"
+    }
+}
+
+detekt {
+    buildUponDefaultConfig = true
+    allRules = false
+    config.setFrom("$rootDir/detekt.yml")
+    baseline = file("$projectDir/detekt-baseline.xml")
+    ignoreFailures = true  // Don't fail build on detekt issues
+    parallel = true
+    autoCorrect = true
+}
+
+tasks.withType(io.gitlab.arturbosch.detekt.Detekt).configureEach {
+    reports {
+        html.required.set(true)
+        xml.required.set(true)
+        txt.required.set(true) 
+        sarif.required.set(true)
+        md.required.set(true)
+    }
+}
+
+ktlint {
+    android = true
+    ignoreFailures = true  // Don't fail build on ktlint issues
+    disabledRules = ["no-wildcard-imports"]
+    reporters {
+        reporter "plain"
+        reporter "checkstyle"
+        reporter "html"
+    }
+    filter {
+        exclude("**/generated/**")
+        include("**/kotlin/**")
+    }
+}

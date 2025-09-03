@@ -1,0 +1,304 @@
+{
+  "diagnostic_features": {
+    "code_management": {
+      "read_codes": {
+        "dtc_types": [
+          "P_codes", "B_codes", "C_codes", "U_codes",
+          "manufacturer_specific", "pending_codes", "permanent_codes"
+        ],
+        "supported_protocols": [
+          "OBD-II", "EOBD", "JOBD", "CAN", "ISO9141", "KWP2000", "J1850"
+        ],
+        "features": {
+          "live_data_reading": true,
+          "freeze_frame_data": true,
+          "readiness_monitors": true,
+          "mil_status": true,
+          "vin_reading": true,
+          "ecm_info": true
+        }
+      },
+      "erase_codes": {
+        "clear_types": [
+          "dtc_codes", "freeze_frame", "readiness_monitors", "mil_reset"
+        ],
+        "safety_checks": {
+          "confirmation_required": true,
+          "backup_codes_before_clear": true,
+          "engine_running_check": true,
+          "critical_system_warning": true
+        },
+        "clear_modes": [
+          "all_codes", "specific_modules", "selected_codes_only"
+        ]
+      }
+    },
+    "immo_features": {
+      "immobilizer_functions": {
+        "key_programming": {
+          "supported_brands": [
+            "Audi", "BMW", "Mercedes-Benz", "Volkswagen", "Porsche",
+            "Toyota", "Lexus", "Honda", "Acura", "Nissan", "Infiniti",
+            "Hyundai", "Kia", "Ford", "Chevrolet", "Cadillac",
+            "Land Rover", "Jaguar", "Volvo", "Mitsubishi", "Subaru"
+          ],
+          "key_types": [
+            "transponder_keys", "smart_keys", "proximity_keys", "remote_keys"
+          ],
+          "programming_methods": [
+            "obd_programming", "bench_programming", "eeprom_programming"
+          ]
+        },
+        "immo_reset": {
+          "reset_types": [
+            "immo_off", "immo_virginize", "immo_adaptation", "key_counter_reset"
+          ],
+          "security_access": {
+            "pin_code_required": true,
+            "security_login": true,
+            "dealer_level_access": true
+          }
+        },
+        "key_learning": {
+          "learning_procedures": [
+            "all_keys_lost", "add_new_key", "replace_existing_key"
+          ],
+          "supported_systems": [
+            "bcm_based", "ecm_based", "integrated_systems"
+          ]
+        }
+      }
+    },
+    "ecu_identification": {
+      "ecu_info_reading": {
+        "basic_info": [
+          "ecu_part_number", "software_version", "hardware_version",
+          "calibration_id", "cvn_number", "serial_number",
+          "manufacture_date", "supplier_info"
+        ],
+        "advanced_info": [
+          "coding_data", "adaptation_values", "variant_coding",
+          "component_protection", "security_access_level"
+        ]
+      },
+      "supported_ecus": {
+        "engine_management": [
+          "ECM", "PCM", "TCM", "BCM", "ABS", "SRS", "HVAC",
+          "Instrument_Cluster", "Gateway", "Steering_Angle_Sensor"
+        ],
+        "brand_specific_modules": {
+          "BMW": [
+            "DME", "DDE", "CAS", "FRM", "KOMBI", "NBT", "CIC", "iDrive"
+          ],
+          "Mercedes": [
+            "ME", "CDI", "EIS", "SAM", "COMAND", "NTG", "ESP", "SBC"
+          ],
+          "Audi": [
+            "MED", "EDC", "J518", "J794", "MMI", "RNS", "Gateway"
+          ],
+          "Toyota": [
+            "89661", "89663", "Smart_Key_ECU", "Skid_Control", "Combination_Meter"
+          ],
+          "Honda": [
+            "37820", "39990", "Smart_Key_Unit", "VSA", "Gauge_Assembly"
+          ]
+        }
+      }
+    },
+    "coding_features": {
+      "ecu_coding": {
+        "coding_types": [
+          "long_coding", "short_coding", "adaptation", "basic_settings"
+        ],
+        "supported_functions": {
+          "BMW": [
+            "FSC_code_activation", "VO_coding", "Individual_coding",
+            "Component_activation", "Expert_mode"
+          ],
+          "Mercedes": [
+            "SCN_coding", "Variant_coding", "Individual_adaptation",
+            "Component_variants", "Personal_settings"
+          ],
+          "Audi_VW": [
+            "Long_coding", "Adaptation_channels", "Basic_settings",
+            "Component_protection", "Security_access"
+          ],
+          "Toyota": [
+            "Customization_settings", "Initialization", "Registration",
+            "Reset_procedures", "Calibration"
+          ]
+        }
+      },
+      "special_functions": {
+        "service_functions": [
+          "oil_service_reset", "brake_pad_reset", "tire_pressure_reset",
+          "battery_registration", "dpf_regeneration", "injector_coding"
+        ],
+        "calibration_functions": [
+          "steering_angle_calibration", "throttle_learning", "idle_learning",
+          "transmission_adaptation", "abs_bleeding", "suspension_calibration"
+        ]
+      }
+    },
+    "advanced_diagnostics": {
+      "bidirectional_controls": {
+        "actuator_tests": [
+          "fuel_injectors", "ignition_coils", "solenoids", "motors",
+          "relays", "fans", "pumps", "valves"
+        ],
+        "system_tests": [
+          "compression_test", "cylinder_balance", "fuel_trim_test",
+          "evap_system_test", "catalyst_test", "oxygen_sensor_test"
+        ]
+      },
+      "graphing_capabilities": {
+        "live_data_graphing": true,
+        "multiple_parameters": true,
+        "data_logging": true,
+        "playback_function": true,
+        "export_options": ["csv", "pdf", "image"]
+      }
+    },
+    "brand_specific_features": {
+      "German_brands": {
+        "BMW": {
+          "special_functions": [
+            "CBS_reset", "Brake_bleeding", "DPF_regeneration",
+            "Battery_registration", "Transmission_adaptation"
+          ],
+          "coding_capabilities": [
+            "FSC_activation", "VO_coding", "Individual_coding",
+            "Component_activation", "Expert_mode"
+          ]
+        },
+        "Mercedes": {
+          "special_functions": [
+            "ASSYST_reset", "Brake_pad_reset", "DPF_regeneration",
+            "Battery_registration", "Gearbox_adaptation"
+          ],
+          "coding_capabilities": [
+            "SCN_coding", "Variant_coding", "Individual_adaptation",
+            "Component_variants"
+          ]
+        },
+        "Audi": {
+          "special_functions": [
+            "Service_reset", "Brake_pad_reset", "DPF_regeneration",
+            "Battery_registration", "Transmission_matching"
+          ],
+          "coding_capabilities": [
+            "Long_coding", "Adaptation_channels", "Basic_settings",
+            "Component_protection"
+          ]
+        }
+      },
+      "Japanese_brands": {
+        "Toyota": {
+          "special_functions": [
+            "Maintenance_reset", "TPMS_reset", "Steering_angle_reset",
+            "Throttle_learning", "Airbag_reset"
+          ],
+          "immo_features": [
+            "Smart_key_programming", "Immobilizer_reset",
+            "Key_registration", "ECU_initialization"
+          ]
+        },
+        "Honda": {
+          "special_functions": [
+            "Maintenance_reset", "TPMS_reset", "Steering_angle_reset",
+            "Throttle_learning", "SRS_reset"
+          ],
+          "immo_features": [
+            "Smart_key_programming", "Immobilizer_reset",
+            "Key_learning", "PCM_replacement"
+          ]
+        },
+        "Nissan": {
+          "special_functions": [
+            "Service_reset", "TPMS_reset", "Steering_angle_reset",
+            "Throttle_learning", "CVT_learning"
+          ],
+          "immo_features": [
+            "Intelligent_key_programming", "NATS_reset",
+            "Key_registration", "BCM_programming"
+          ]
+        }
+      },
+      "Korean_brands": {
+        "Hyundai": {
+          "special_functions": [
+            "Service_reset", "TPMS_reset", "Steering_angle_reset",
+            "Throttle_learning", "Airbag_reset"
+          ],
+          "immo_features": [
+            "Smart_key_programming", "Immobilizer_reset",
+            "Key_learning", "ECU_replacement"
+          ]
+        },
+        "Kia": {
+          "special_functions": [
+            "Service_reset", "TPMS_reset", "Steering_angle_reset",
+            "Throttle_learning", "SRS_reset"
+          ],
+          "immo_features": [
+            "Smart_key_programming", "Immobilizer_reset",
+            "Key_learning", "PCM_replacement"
+          ]
+        }
+      },
+      "American_brands": {
+        "Ford": {
+          "special_functions": [
+            "Oil_life_reset", "TPMS_reset", "Steering_angle_reset",
+            "Throttle_learning", "Transmission_learning"
+          ],
+          "immo_features": [
+            "PATS_programming", "Key_programming",
+            "PCM_replacement", "Immobilizer_reset"
+          ]
+        },
+        "Chevrolet": {
+          "special_functions": [
+            "Oil_life_reset", "TPMS_reset", "Steering_angle_reset",
+            "Throttle_learning", "Transmission_adaptation"
+          ],
+          "immo_features": [
+            "Key_programming", "Immobilizer_reset",
+            "BCM_programming", "ECM_replacement"
+          ]
+        }
+      }
+    },
+    "protocols_supported": {
+      "obd_protocols": [
+        "SAE J1850 PWM", "SAE J1850 VPW", "ISO 9141-2",
+        "ISO 14230-4 (KWP2000)", "ISO 15765-4 (CAN)",
+        "SAE J2534", "SAE J2610"
+      ],
+      "manufacturer_protocols": [
+        "BMW DS2", "Mercedes 38400", "Audi KWP2000",
+        "Toyota TIS", "Honda HDS", "Nissan Consult",
+        "Hyundai GDS", "Ford IDS", "GM GDS2"
+      ]
+    },
+    "security_features": {
+      "access_control": {
+        "user_levels": [
+          "basic_user", "advanced_user", "professional", "dealer_level"
+        ],
+        "authentication": {
+          "pin_code_protection": true,
+          "security_dongles": true,
+          "online_verification": true,
+          "subscription_validation": true
+        }
+      },
+      "data_protection": {
+        "encrypted_communication": true,
+        "secure_key_storage": true,
+        "audit_logging": true,
+        "backup_verification": true
+      }
+    }
+  }
+}

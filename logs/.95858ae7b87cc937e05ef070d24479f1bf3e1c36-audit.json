@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "/home/natta/Desktop/spacetec/SpaceTecModern/logs/.95858ae7b87cc937e05ef070d24479f1bf3e1c36-audit.json",
+    "files": [
+        {
+            "date": 1753227187595,
+            "name": "/home/natta/Desktop/spacetec/SpaceTecModern/logs/mcp-puppeteer-2025-07-23.log",
+            "hash": "3fccf9439e1433eea446767e532325cf267b1b22b5a193b1231432c06a677071"
+        }
+    ],
+    "hashType": "sha256"
+}

@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Professional Primary Brand Colors -->
+    <color name="spacetec_primary">#0D47A1</color>
+    <color name="spacetec_primary_variant">#1565C0</color>
+    <color name="spacetec_primary_light">#1976D2</color>
+    <color name="spacetec_secondary">#FF6D00</color>
+    <color name="spacetec_secondary_variant">#FF8F00</color>
+    <color name="spacetec_accent">#00BCD4</color>
+    
+    <!-- Modern Background Colors -->
+    <color name="background_primary">#FAFAFA</color>
+    <color name="background_secondary">#FFFFFF</color>
+    <color name="background_card">#FFFFFF</color>
+    <color name="background_surface">#F8F9FA</color>
+    <color name="background_elevated">#FFFFFF</color>
+    <color name="background_dialog">#FFFFFF</color>
+    
+    <!-- Professional Text Colors -->
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#666666</color>
+    <color name="text_tertiary">#999999</color>
+    <color name="text_hint">#BDBDBD</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_on_secondary">#FFFFFF</color>
+    
+    <!-- Professional Status Colors -->
+    <color name="status_connected">#2E7D32</color>
+    <color name="status_disconnected">#D32F2F</color>
+    <color name="status_warning">#F57C00</color>
+    <color name="status_info">#1976D2</color>
+    <color name="status_success">#388E3C</color>
+    
+    <!-- Enhanced Diagnostic Colors -->
+    <color name="diagnostic_critical">#C62828</color>
+    <color name="diagnostic_warning">#F57C00</color>
+    <color name="diagnostic_info">#1976D2</color>
+    <color name="diagnostic_ok">#2E7D32</color>
+    <color name="diagnostic_pending">#9C27B0</color>
+    
+    <!-- Professional UI Element Colors -->
+    <color name="divider">#E0E0E0</color>
+    <color name="divider_dark">#BDBDBD</color>
+    <color name="ripple_light">#20000000</color>
+    <color name="ripple_dark">#40FFFFFF</color>
+    <color name="shadow">#1A000000</color>
+    
+    <!-- Brand Gradient Colors -->
+    <color name="gradient_start">#0D47A1</color>
+    <color name="gradient_end">#1976D2</color>
+    <color name="gradient_secondary_start">#FF6D00</color>
+    <color name="gradient_secondary_end">#FF8F00</color>
+    
+    <!-- Original Colors for Compatibility -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Launcher icon background -->
+    <color name="ic_launcher_background">#F5F5F5</color>
+    
+    <!-- Additional compatibility colors -->
+    <color name="background_color">@color/background_primary</color>
+    <color name="primary_color">@color/spacetec_primary</color>
+    <color name="card_background">@color/background_card</color>
+    <color name="error_color">@color/diagnostic_critical</color>
+    <color name="accent_color">@color/spacetec_accent</color>
+    <color name="divider_color">@color/divider</color>
+    <color name="colorPrimary">@color/spacetec_primary</color>
+    <color name="colorPrimaryDark">@color/spacetec_primary_variant</color>
+    <color name="colorAccent">@color/spacetec_accent</color>
+    <color name="cardBackground">@color/background_card</color>
+    <color name="primary_text">@color/text_primary</color>
+    <color name="secondary_text">@color/text_secondary</color>
+    <color name="accent_color_light">#4DFFEB3B</color>
+    <color name="success_color">@color/diagnostic_ok</color>
+    
+    <!-- OBD11 Dark Theme Colors -->
+    <color name="background_dark">#121212</color>
+    <color name="surface_dark">#1E1E1E</color>
+    <color name="surface_color">@color/background_surface</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="secondary">#FF6D00</color>
+    <color name="primary">#1976D2</color>
+    
+    <!-- Text Colors for Dark Theme -->
+    <color name="text_primary_dark">#FFFFFF</color>
+    <color name="text_secondary_dark">#B0B0B0</color>
+    <color name="success_color_light">#4CAF50</color>
+    
+    <!-- Advanced Diagnostic Colors -->
+    <color name="priority_critical">#D32F2F</color>
+    <color name="priority_high">#F57C00</color>
+    <color name="priority_medium">#1976D2</color>
+    <color name="priority_low">#388E3C</color>
+    
+    <color name="category_immediate">#FFEBEE</color>
+    <color name="category_scheduled">#E3F2FD</color>
+    <color name="category_monitoring">#F3E5F5</color>
+    <color name="category_info">#E8F5E8</color>
+    
+    <color name="difficulty_basic">#4CAF50</color>
+    <color name="difficulty_intermediate">#FF9800</color>
+    <color name="difficulty_advanced">#F44336</color>
+    <color name="difficulty_expert">#9C27B0</color>
+    
+    <!-- Default drawable colors -->
+    <color name="ic_engine">#FF6D00</color>
+    <color name="ic_abs">#1976D2</color>
+    <color name="ic_hvac">#2E7D32</color>
+    <color name="ic_transmission">#9C27B0</color>
+    <color name="ic_diagnostic">#424242</color>
+    
+    <!-- Trend Indicator Colors -->
+    <color name="red_500">#F44336</color>
+    <color name="green_500">#4CAF50</color>
+    <color name="gray_500">#9E9E9E</color>
+    
+    <!-- Material Grey Colors -->
+    <color name="grey_300">#E0E0E0</color>
+    
+    <!-- Gauge colors -->
+    <color name="yellow_500">#FFC107</color>
+    
+    <!-- Background colors -->
+    <color name="success_background">#4CAF50</color>
+    
+    <!-- Missing colors for DetailedRepairInfo -->
+    <color name="error">@color/diagnostic_critical</color>
+    <color name="success">@color/diagnostic_ok</color>
+    <color name="warning">@color/diagnostic_warning</color>
+    
+    <!-- Missing grey variations -->
+    <color name="lightGray">#F5F5F5</color>
+    <color name="grey">#9E9E9E</color>
+    <color name="darkGray">#616161</color>
+    <color name="gray">#9E9E9E</color>
+    <!-- Log Level Colors -->
+    <color name="log_debug">#808080</color>
+    <color name="log_info">#2196F3</color>
+    <color name="log_warning">#FF9800</color>
+    <color name="log_error">#F44336</color>
+    <color name="log_usb_data">#9C27B0</color>
+    
+    <!-- Info Colors for TPMS -->
+    <color name="info">#1976D2</color>
+    <color name="info_background">#E3F2FD</color>
+    
+    <!-- TPMS Specific Colors -->
+    <color name="tpms_primary">#FF6B35</color>
+    <color name="tpms_primary_dark">#E85A2C</color>
+    <color name="tpms_primary_light">#FF8A65</color>
+    <color name="tpms_accent">#2196F3</color>
+    
+    <!-- TPMS Status Colors -->
+    <color name="tpms_status_normal">#4CAF50</color>
+    <color name="tpms_status_warning">#FFC107</color>
+    <color name="tpms_status_critical">#F44336</color>
+    <color name="tpms_status_unknown">#9E9E9E</color>
+    
+    <!-- TPMS Background Colors -->
+    <color name="tpms_background">#F5F5F5</color>
+    <color name="tpms_card_background">#FFFFFF</color>
+    <color name="tpms_divider">#E0E0E0</color>
+    
+    <!-- TPMS Text Colors -->
+    <color name="tpms_text_primary">#212121</color>
+    <color name="tpms_text_secondary">#757575</color>
+    <color name="tpms_text_disabled">#BDBDBD</color>
+    
+    <!-- TPMS Sensor Position Colors -->
+    <color name="tpms_front_left">#3F51B5</color>
+    <color name="tpms_front_right">#673AB7</color>
+    <color name="tpms_rear_left">#009688</color>
+    <color name="tpms_rear_right">#795548</color>
+    <color name="tpms_spare">#607D8B</color>
+    
+    <!-- Missing colors for DTC items -->
+    <color name="warning_orange">#FF9800</color>
+</resources>

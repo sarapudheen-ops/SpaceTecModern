@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<car language="en">AUTOVIN</car>
+	<car language="cn">AUTOVIN</car>
+	<car language="es">AUTOVIN</car>
+	<car language="jp">AUTOVIN</car>
+	<car language="se">AUTOVIN</car>
+	<car language="hk">AUTOVIN</car>
+	<car language="pl">AUTOVIN</car>
+	<car language="de">AUTOVIN</car>
+	<car language="fr">AUTOVIN</car>
+	<car language="it">AUTOVIN</car>
+	<car language="kr">AUTOVIN</car>
+	<car language="nl">AUTOVIN</car>
+	<car language="pt">AUTOVIN</car>
+	<car language="ru">AUTOVIN</car>
+	<car language="gr">AUTOVIN</car>
+	<car language="th">AUTOVIN</car>
+	<car language="tr">AUTOVIN</car>
+	<car language="vi">AUTOVIN</car>
+	<version>V2.19</version>
+	<date>2020.2.26</date>
+	<img_ver>30</img_ver>
+</root>

@@ -1,0 +1,170 @@
+// FULLY FEATURED BUILD.GRADLE (COPY-PASTE READY)
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+    id 'kotlin-parcelize'
+    // id 'kotlin-kapt'  // Temporarily disabled
+    // id 'com.google.dagger.hilt.android'  // Temporarily disabled
+    id 'org.jlleitschuh.gradle.ktlint' version '11.6.1'
+}
+
+// Use Java 17 toolchain for Kotlin to avoid JDK 21 daemon issues with kapt
+kotlin {
+    jvmToolchain(17)
+}
+
+// Ensure kapt's javac uses Java 17
+// kapt {
+//     javacOptions {
+//         sourceCompatibility = JavaVersion.VERSION_17
+//         targetCompatibility = JavaVersion.VERSION_17
+//     }
+// }
+
+def localProperties = new Properties()
+try {
+    localProperties.load(new FileInputStream(rootProject.file("local.properties")))
+} catch (Exception e) {
+    logger.warn("local.properties not found - using defaults")
+}
+
+android {
+    namespace 'com.spacetec.diagnostic'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.spacetec.diagnostic"
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName "1.1.0"
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+        buildConfigField "String", "BASE_URL", '"https://api.spacetec.com/v1/"'
+        
+        ndk { abiFilters 'arm64-v8a' }
+        // The following lines are commented out because they are deprecated in AGP 8+
+        // renderscriptTargetApi 21
+        // renderscriptSupportModeEnabled true
+    }
+
+    signingConfigs {
+        release {
+            storeFile file('../spacetec-release-key.jks')
+            storePassword localProperties.getProperty('signing.password', 'default_password')
+            keyAlias 'spacetec'
+            keyPassword localProperties.getProperty('signing.keyPassword', 'default_password')
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-obd.pro'
+            signingConfig signingConfigs.release
+        }
+        debug {
+            debuggable true
+            crunchPngs false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    kotlinOptions {
+        jvmTarget = '17'
+        freeCompilerArgs += [
+            "-Xjvm-default=all",
+            "-opt-in=kotlin.RequiresOptIn"
+        ]
+    }
+
+    buildFeatures {
+        buildConfig true
+        viewBinding true
+        dataBinding true
+        compose true
+    }
+
+    composeOptions {
+        kotlinCompilerExtensionVersion '1.5.8'
+    }
+
+    packaging {
+        resources {
+            pickFirsts += ['**/libc++_shared.so']
+            excludes += ['META-INF/DEPENDENCIES']
+        }
+    }
+
+    lint {
+        abortOnError false
+    }
+}
+
+dependencies {
+    // CORE
+    implementation 'androidx.core:core-ktx:1.12.0'
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.11.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+
+    // ARCHITECTURE
+    implementation "androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0"
+    implementation "org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3"
+    implementation "androidx.work:work-runtime-ktx:2.9.0"
+
+    // PREFERENCES
+    implementation "androidx.preference:preference-ktx:1.2.1"
+
+    // BLUETOOTH/OBD
+    implementation 'com.github.pires:obd-java-api:1.0-RC16'
+    implementation 'com.github.mik3y:usb-serial-for-android:3.7.0'
+
+    // DI
+    implementation "com.google.dagger:hilt-android:2.51.1"
+    // kapt "com.google.dagger:hilt-android-compiler:2.51.1"
+
+    // DATA
+    implementation "androidx.room:room-runtime:2.6.1"
+    implementation "androidx.room:room-ktx:2.6.1"
+    // kapt "androidx.room:room-compiler:2.6.1"
+    implementation 'androidx.security:security-crypto:1.1.0'
+
+    // NETWORKING
+    implementation "com.squareup.retrofit2:retrofit:2.9.0"
+    implementation "com.squareup.retrofit2:converter-gson:2.9.0"
+    implementation "com.squareup.okhttp3:okhttp:4.12.0"
+    implementation "com.squareup.okhttp3:logging-interceptor:4.12.0"
+
+    // REPORTING
+    implementation 'com.itextpdf:itextg:5.5.10'
+    implementation 'org.apache.poi:poi-ooxml:5.2.5'
+
+    // UTILITIES
+    implementation 'com.jakewharton.timber:timber:5.0.1'
+    implementation 'com.github.PhilJay:MPAndroidChart:v3.1.0'
+
+    // TESTING
+    testImplementation 'junit:junit:4.13.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.1.5'
+
+    // COMPOSE BOM
+    implementation platform('androidx.compose:compose-bom:2024.02.02')
+    androidTestImplementation platform('androidx.compose:compose-bom:2024.02.02')
+
+    // COMPOSE UI
+    implementation 'androidx.activity:activity-compose:1.8.2'
+    implementation 'androidx.compose.ui:ui'
+    implementation 'androidx.compose.ui:ui-tooling-preview'
+    debugImplementation 'androidx.compose.ui:ui-tooling'
+    implementation 'androidx.compose.material3:material3'
+    implementation 'androidx.compose.material:material-icons-extended'
+    implementation 'androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0'
+    implementation 'androidx.compose.runtime:runtime-livedata'
+}
+
+ktlint { android = true }

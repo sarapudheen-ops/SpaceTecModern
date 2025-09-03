@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<car language="en">AdvanceAutoParts</car>
+	<car language="cn">AdvanceAutoParts</car>
+	<address>https://prd.aapsso.com/openam/UI/Login?realm=/AAP&amp;spEntityID=CWS_PROD&amp;goto=https%3A%2F%2Fprd.aapsso.com%2Fopenam%2Fidpssoinit%3FNameIDFormat%3Durn%3Aoasis%3Anames%3Atc%3ASAML%3A2.0%3Anameid-format%3Atransient%26metaAlias%3D%252FAAP%252Fidp%26spEntityID%3DCWS_PROD%26binding%3Durn%3Aoasis%3Anames%3Atc%3ASAML%3A2.0%3Abindings%3AHTTP-POST%26redirected%3Dtrue</address>
+	<version>V2.00.13</version>
+	<date>2019.04.18</date>
+</root>

@@ -1,0 +1,60 @@
+{
+  "analysis": {
+    "automatic": {
+      "enabled": true,
+      "watchPaths": [
+        "app/src/main/java/**/*.java",
+        "app/src/main/java/**/*.kt",
+        "app/src/main/res/**/*.xml",
+        "app/src/main/AndroidManifest.xml"
+      ],
+      "triggers": {
+        "onFileChange": true,
+        "onCommit": true,
+        "onBuild": true
+      },
+      "checks": [
+        "syntax",
+        "lint",
+        "security",
+        "performance",
+        "memory-leaks",
+        "code-style"
+      ]
+    },
+    "onDemand": {
+      "commands": {
+        "fullScan": "npm run analyze:full",
+        "quickScan": "npm run analyze:quick",
+        "securityScan": "npm run analyze:security",
+        "performanceScan": "npm run analyze:performance",
+        "lintCheck": "npm run lint",
+        "testRun": "npm run test"
+      }
+    }
+  },
+  "debugging": {
+    "automatic": {
+      "crashReporting": true,
+      "performanceMonitoring": true,
+      "memoryTracking": true,
+      "networkLogging": true
+    },
+    "breakpoints": {
+      "exceptionBreakpoints": true,
+      "conditionalBreakpoints": true,
+      "logPoints": true
+    },
+    "remote": {
+      "enabled": true,
+      "port": 5005,
+      "host": "localhost"
+    }
+  },
+  "reporting": {
+    "outputFormat": "json",
+    "reportPath": "./analysis-reports",
+    "includeMetrics": true,
+    "includeSuggestions": true
+  }
+}

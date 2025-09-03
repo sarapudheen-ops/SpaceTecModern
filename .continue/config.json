@@ -1,0 +1,38 @@
+{
+  "models": [
+    {
+      "title": "Ollama",
+      "provider": "ollama",
+      "model": "codellama",
+      "apiBase": "http://localhost:11434"
+    },
+    {
+      "title": "Claude (via API)",
+      "provider": "anthropic",
+      "model": "claude-3-sonnet-20240229",
+      "apiKey": "YOUR_API_KEY_HERE"
+    }
+  ],
+  "customCommands": [
+    {
+      "name": "obd2_protocol",
+      "description": "Generate OBD2 protocol implementation",
+      "prompt": "Generate Android code for OBD2 protocol communication with the following requirements: {{{ input }}}"
+    },
+    {
+      "name": "vag_coding",
+      "description": "Generate VAG coding functions",
+      "prompt": "Create VAG (Volkswagen Auto Group) coding implementation for: {{{ input }}}"
+    }
+  ],
+  "contextProviders": [
+    {
+      "name": "codebase",
+      "params": {}
+    },
+    {
+      "name": "terminal",
+      "params": {}
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+package com.spacetec.diagnostic.activities
+
+import android.content.Context
+import android.content.Intent
+import android.os.Bundle
+import android.view.Menu
+import android.view.MenuItem
+import android.view.View
+import android.widget.AdapterView
+import android.widget.ArrayAdapter
+import androidx.appcompat.app.AlertDialog
+import androidx.appcompat.app.AppCompatActivity
+import androidx.lifecycle.lifecycleScope
+import androidx.recyclerview.widget.LinearLayoutManager
+import com.spacetec.diagnostic.R
+import com.spacetec.diagnostic.databinding.ActivityLogViewerBinding
+import com.spacetec.diagnostic.utils.LogManager
+import kotlinx.coroutines.flow.launchIn
+import kotlinx.coroutines.flow.onEach
+import kotlinx.coroutines.launch
+import java.io.File
+import java.text.SimpleDateFormat
+import java.util.*
+
+class LogViewerActivity : AppCompatActivity() {
+    
+    private lateinit var binding: ActivityLogViewerBinding
+    private lateinit var logAdapter: LogAdapter
+    private var currentLogFile: File? = null
+    private var isLiveMode = true
+    
+    companion object {
+        fun start(context: Context) {
+            context.startActivity(Intent(context, LogViewerActivity::class.java))
+        }
+    }
+    
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        binding = ActivityLogViewerBinding.inflate(layoutInflater)
+        setContentView(binding.root)
+        
+        setSupportActionBar(binding.toolbar)
+        supportActionBar?.apply {
+            setDisplayHomeAsUpEnabled(true)
+            title = "Diagnostic Logs"
+        }
+        
+        setupUI()
+        loadLiveLogs()
+    }
+    
+    private fun setupUI() {
+        // Setup log level filter spinner
+        val logLevels = listOf("All", "DEBUG", "INFO", "WARNING", "ERROR", "USB_DATA")
+        val levelAdapter = ArrayAdapter(this, android.R.layout.simple_spinner_item, logLevels)
+        levelAdapter.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item)
+        binding.spinnerLogLevel.adapter = levelAdapter
+        
+        binding.spinnerLogLevel.onItemSelectedListener = object : AdapterView.OnItemSelectedListener {
+            override fun onItemSelected(parent: AdapterView<*>?, view: View?, position: Int, id: Long) {
+                filterLogs()
+            }
+            override fun onNothingSelected(parent: AdapterView<*>?) {}
+        }
+        
+        // Setup RecyclerView
+        logAdapter = LogAdapter()
+        binding.recyclerViewLogs.apply {
+            adapter = logAdapter
+            layoutManager = LinearLayoutManager(this@LogViewerActivity).apply {
+                reverseLayout = true // Show newest logs first
+                stackFromEnd = true
+            }
+        }
+        
+        // Setup search
+        binding.searchView.setOnQueryTextListener(object : androidx.appcompat.widget.SearchView.OnQueryTextListener {
+            override fun onQueryTextSubmit(query: String?): Boolean = false
+            override fun onQueryTextChange(newText: String?): Boolean {
+                filterLogs()
+                return true
+            }
+        })
+        
+        // Setup buttons
+        binding.buttonLiveMode.setOnClickListener {
+            isLiveMode = true
+            updateModeButtons()
+            loadLiveLogs()
+        }
+        
+        binding.buttonFileMode.setOnClickListener {
+            isLiveMode = false
+            updateModeButtons()
+            showFileSelector()
+        }
+        
+        binding.fabScrollToBottom.setOnClickListener {
+            binding.recyclerViewLogs.smoothScrollToPosition(0)
+        }
+    }
+    
+    private fun updateModeButtons() {
+        binding.buttonLiveMode.isEnabled = !isLiveMode
+        binding.buttonFileMode.isEnabled = isLiveMode
+        binding.textStatus.text = if (isLiveMode) "Live Logs" else "File: ${currentLogFile?.name ?: "None"}"
+    }
+    
+    private fun loadLiveLogs() {
+        // Observe live logs
+        LogManager.logs
+            .onEach { logs ->
+                if (isLiveMode) {
+                    val filteredLogs = applyFilters(logs)
+                    logAdapter.submitList(filteredLogs)
+                    binding.textLogCount.text = "Showing ${filteredLogs.size} of ${logs.size} logs"
+                }
+            }
+            .launchIn(lifecycleScope)
+    }
+    
+    private fun filterLogs() {
+        if (isLiveMode) {
+            val filteredLogs = applyFilters(LogManager.logs.value)
+            logAdapter.submitList(filteredLogs)
+            binding.textLogCount.text = "Showing ${filteredLogs.size} of ${LogManager.logs.value.size} logs"
+        } else {
+            // For file mode, re-parse and filter
+            currentLogFile?.let { loadLogFile(it) }
+        }
+    }
+    
+    private fun applyFilters(logs: List<LogManager.LogEntry>): List<LogManager.LogEntry> {
+        val selectedLevel = binding.spinnerLogLevel.selectedItem as? String
+        val searchQuery = binding.searchView.query?.toString()?.lowercase() ?: ""
+        
+        return logs.filter { entry ->
+            val levelMatch = selectedLevel == "All" || entry.level.toString() == selectedLevel
+            val searchMatch = searchQuery.isEmpty() || 
+                entry.message.lowercase().contains(searchQuery) ||
+                entry.tag.lowercase().contains(searchQuery) ||
+                entry.data?.lowercase()?.contains(searchQuery) == true
+            
+            levelMatch && searchMatch
+        }
+    }
+    
+    private fun showFileSelector() {
+        lifecycleScope.launch {
+            val logFiles = LogManager.getLogFiles(this@LogViewerActivity)
+            
+            if (logFiles.isEmpty()) {
+                showMessage("No log files found")
+                return@launch
+            }
+            
+            val fileNames = logFiles.map { file ->
+                "${file.name} (${formatFileSize(file.length())})"
+            }.toTypedArray()
+            
+            AlertDialog.Builder(this@LogViewerActivity)
+                .setTitle("Select Log File")
+                .setItems(fileNames) { _, which ->
+                    loadLogFile(logFiles[which])
+                }
+                .setNegativeButton("Cancel", null)
+                .show()
+        }
+    }
+    
+    private fun loadLogFile(file: File) {
+        currentLogFile = file
+        binding.textStatus.text = "File: ${file.name}"
+        
+        lifecycleScope.launch {
+            binding.progressBar.visibility = View.VISIBLE
+            
+            val content = LogManager.readLogFile(file)
+            val logEntries = parseLogFile(content)
+            val filteredLogs = applyFilters(logEntries)
+            
+            logAdapter.submitList(filteredLogs)
+            binding.textLogCount.text = "Showing ${filteredLogs.size} of ${logEntries.size} logs"
+            binding.progressBar.visibility = View.GONE
+        }
+    }
+    
+    private fun parseLogFile(content: String): List<LogManager.LogEntry> {
+        val entries = mutableListOf<LogManager.LogEntry>()
+        val dateFormat = SimpleDateFormat("yyyy-MM-dd HH:mm:ss.SSS", Locale.getDefault())
+        
+        content.lines().forEach { line ->
+            if (line.startsWith("[") && line.contains("]")) {
+                try {
+                    // Parse log line format: [timestamp] [level] tag: message
+                    val timestampEnd = line.indexOf("]")
+                    val timestampStr = line.substring(1, timestampEnd)
+                    val timestamp = dateFormat.parse(timestampStr)?.time ?: 0L
+                    
+                    val levelStart = line.indexOf("[", timestampEnd) + 1
+                    val levelEnd = line.indexOf("]", levelStart)
+                    val levelStr = line.substring(levelStart, levelEnd)
+                    val level = LogManager.LogLevel.valueOf(levelStr)
+                    
+                    val tagStart = levelEnd + 2
+                    val tagEnd = line.indexOf(":", tagStart)
+                    val tag = line.substring(tagStart, tagEnd)
+                    
+                    val message = line.substring(tagEnd + 2)
+                    
+                    entries.add(LogManager.LogEntry(timestamp, level, tag, message))
+                } catch (e: Exception) {
+                    // Skip malformed lines
+                }
+            }
+        }
+        
+        return entries
+    }
+    
+    private fun formatFileSize(size: Long): String {
+        return when {
+            size < 1024 -> "$size B"
+            size < 1024 * 1024 -> "${size / 1024} KB"
+            else -> "${size / (1024 * 1024)} MB"
+        }
+    }
+    
+    private fun showMessage(message: String) {
+        com.google.android.material.snackbar.Snackbar.make(
+            binding.root,
+            message,
+            com.google.android.material.snackbar.Snackbar.LENGTH_SHORT
+        ).show()
+    }
+    
+    override fun onCreateOptionsMenu(menu: Menu): Boolean {
+        menuInflater.inflate(R.menu.menu_log_viewer, menu)
+        return true
+    }
+    
+    override fun onOptionsItemSelected(item: MenuItem): Boolean {
+        return when (item.itemId) {
+            android.R.id.home -> {
+                finish()
+                true
+            }
+            R.id.action_clear_logs -> {
+                clearLogs()
+                true
+            }
+            R.id.action_export_logs -> {
+                exportLogs()
+                true
+            }
+            R.id.action_delete_old_logs -> {
+                deleteOldLogs()
+                true
+            }
+            else -> super.onOptionsItemSelected(item)
+        }
+    }
+    
+    private fun clearLogs() {
+        if (isLiveMode) {
+            AlertDialog.Builder(this)
+                .setTitle("Clear Live Logs")
+                .setMessage("Are you sure you want to clear all live logs?")
+                .setPositiveButton("Clear") { _, _ ->
+                    LogManager.clear()
+                    showMessage("Live logs cleared")
+                }
+                .setNegativeButton("Cancel", null)
+                .show()
+        }
+    }
+    
+    private fun exportLogs() {
+        val logsText = if (isLiveMode) {
+            LogManager.exportLogs()
+        } else {
+            currentLogFile?.let { file ->
+                lifecycleScope.launch {
+                    LogManager.readLogFile(file)
+                }
+            }
+            return
+        }
+        
+        // Share logs via intent
+        val shareIntent = Intent(Intent.ACTION_SEND).apply {
+            type = "text/plain"
+            putExtra(Intent.EXTRA_SUBJECT, "SpaceTec Diagnostic Logs")
+            putExtra(Intent.EXTRA_TEXT, logsText)
+        }
+        startActivity(Intent.createChooser(shareIntent, "Export Logs"))
+    }
+    
+    private fun deleteOldLogs() {
+        AlertDialog.Builder(this)
+            .setTitle("Delete Old Logs")
+            .setMessage("Delete log files older than 7 days?")
+            .setPositiveButton("Delete") { _, _ ->
+                lifecycleScope.launch {
+                    LogManager.deleteOldLogs(this@LogViewerActivity, 7)
+                    showMessage("Old logs deleted")
+                }
+            }
+            .setNegativeButton("Cancel", null)
+            .show()
+    }
+}

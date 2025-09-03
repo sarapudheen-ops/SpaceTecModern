@@ -1,0 +1,1398 @@
+[
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_security_access.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_security_access.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_control_units.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_control_units.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_rounded_background.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/rounded_background.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_item_vag_brand.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/item_vag_brand.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_help_center.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_help_center.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_car_generic.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_car_generic.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_fragment_tpms_activation.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/fragment_tpms_activation.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_fragment_onboarding_step.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/fragment_onboarding_step.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_build_24.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_build_24.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_security_access.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_security_access.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_read_codes.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_read_codes.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_coding.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_coding.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_gauge_background.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/gauge_background.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_item_obd11_menu.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/item_obd11_menu.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_activate_sensor.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_activate_sensor.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_test_plan.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_test_plan.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_check_circle.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_check_circle.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_tpms_placeholder.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_tpms_placeholder.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_odis.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_odis.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/menu_menu_fault_codes.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/menu/menu_fault_codes.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_dialog_background.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/dialog_background.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_widget_number_display.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/widget_number_display.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_hyundai_logo.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_hyundai_logo.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_circle_gray.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/circle_gray.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_battery_efb.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_battery_efb.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_contact_support.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_contact_support.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/menu_menu_gauge.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/menu/menu_gauge.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/anim_slide_out_left.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/anim/slide_out_left.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_data_visualization_dashboard.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_data_visualization_dashboard.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_bg_status_disconnected.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/bg_status_disconnected.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_vci_on1_pressed.png.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/vci_on1_pressed.png"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_refresh.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_refresh.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_live_data.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_live_data.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_item_adaptation_option.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/item_adaptation_option.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_vci_on1.png.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/vci_on1.png"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_register.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_register.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/color_bottom_navigation_icon_tint.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/color/bottom_navigation_icon_tint.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_audi_a6.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_audi_a6.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_tune_24.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_tune_24.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_airbag.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_airbag.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_diagnostic_functions.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_diagnostic_functions.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_live_data.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_live_data.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_item_coding_option.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/item_coding_option.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_advanced_diagnostic.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_advanced_diagnostic.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_long_coding.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_long_coding.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_dashboard.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_dashboard.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_program_sensor.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_program_sensor.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_share.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_share.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_bg_rounded_corner.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/bg_rounded_corner.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_history.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_history.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_expand_more.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_expand_more.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_vehicle_info.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_vehicle_info.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_tire.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_tire.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_diagnostics.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_diagnostics.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_chart.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_chart.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_hvac.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_hvac.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_live_data_gauge.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_live_data_gauge.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_odis_home.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_odis_home.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_dtc_list_item.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/dtc_list_item.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_settings_24dp.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_settings_24dp.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_odis_platform.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_odis_platform.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_battery_agm.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_battery_agm.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_backup_24.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_backup_24.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_item_live_data.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/item_live_data.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_engine.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_engine.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_diag_selector_vci_on1.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/diag_selector_vci_on1.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_vw_logo.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_vw_logo.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_settings_24.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_settings_24.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_skoda_kodiaq.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_skoda_kodiaq.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_live_tv_24.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_live_tv_24.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_tpms.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_tpms.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_car_selection.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_car_selection.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_link.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_link.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_diagnostics_filled.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_diagnostics_filled.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_tpms_icon_aliases.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/tpms_icon_aliases.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_code.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_code.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_autel_connection.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_autel_connection.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_report.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_report.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/anim_fade_in_scale.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/anim/fade_in_scale.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_tire_repair.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_tire_repair.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_tooltip_layout.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/tooltip_layout.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_battery_test.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_battery_test.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_peugeot_logo.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_peugeot_logo.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_circular_progress.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/circular_progress.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_item_battery_function.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/item_battery_function.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_visibility.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_visibility.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_arrow_back.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_arrow_back.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_battery_low.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_battery_low.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_model_dashboard.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_model_dashboard.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_battery_medium.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_battery_medium.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_fragment_adas_diagnostics.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/fragment_adas_diagnostics.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_low_pressure.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_low_pressure.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_odis.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_odis.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_vw_tiguan.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_vw_tiguan.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_vci_off1.png.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/vci_off1.png"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_close.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_close.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_item_odis_feature.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/item_odis_feature.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_location.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_location.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_widget_status_indicator.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/widget_status_indicator.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_skoda_logo.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_skoda_logo.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_fragment_adas_calibration.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/fragment_adas_calibration.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_adas.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_adas.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_number_display.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_number_display.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_tire_rl.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_tire_rl.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/xml_device_filter.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/xml/device_filter.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_item_maxisys_model.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/item_maxisys_model.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_code_24.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_code_24.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_help_outline.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_help_outline.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_dialog_shop_configuration.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/dialog_shop_configuration.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_bluetooth_device.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_bluetooth_device.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/menu_dashboard_menu.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/menu/dashboard_menu.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_audi_q3.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_audi_q3.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_item_one_click_app.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/item_one_click_app.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_nfc.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_nfc.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_guided_fault_finding.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_guided_fault_finding.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_skoda_octavia.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_skoda_octavia.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_bg_status_connected.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/bg_status_connected.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_disconnected.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_disconnected.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_fragment_adas_systems.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/fragment_adas_systems.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_item_tpms_sensor.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/item_tpms_sensor.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_settings.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_email.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_email.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_control_unit.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_control_unit.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_integration_settings.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_integration_settings.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_engine_start.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_engine_start.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/menu_menu_model_dashboard.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/menu/menu_model_dashboard.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_channel_list.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_channel_list.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/anim_slide_in_from_top.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/anim/slide_in_from_top.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_system_scan.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_system_scan.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_connection.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_connection.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/xml_dashboard_preferences.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/xml/dashboard_preferences.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_status_badge_background.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/status_badge_background.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_item_control_unit.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/item_control_unit.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_tire_rr.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_tire_rr.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_placeholder.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_placeholder.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_car_default.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_car_default.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_send.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_send.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_battery_lead_acid.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_battery_lead_acid.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_dialog_add_gauge.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/dialog_add_gauge.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_chevron_right.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_chevron_right.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_dashboard_settings.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_dashboard_settings.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_fragment_tpms_programming.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/fragment_tpms_programming.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_status_indicator.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_status_indicator.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_obd_connection_test.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_obd_connection_test.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_phone.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_phone.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_adaptation.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_adaptation.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_timer.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_timer.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_audi_logo.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_audi_logo.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_bg_gradient_primary.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/bg_gradient_primary.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_play_arrow_24.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_play_arrow_24.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_chevrolet_logo.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_chevrolet_logo.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_item_vag_ecu.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/item_vag_ecu.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_fullscreen_24dp.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_fullscreen_24dp.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_charging.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_charging.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_info.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_info.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_diagnostic_test.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_diagnostic_test.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_warning.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_warning.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_mock_off.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_mock_off.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_maxisys_brand_picker.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_maxisys_brand_picker.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_mazda_logo.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_mazda_logo.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_item_log_entry.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/item_log_entry.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_item_basic_setting.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/item_basic_setting.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_login.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_login.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_battery_report.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_battery_report.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/anim_slide_out_to_top.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/anim/slide_out_to_top.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_security_24.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_security_24.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_fragment_adas_measurement.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/fragment_adas_measurement.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_circle.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_circle.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_item_device.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/item_device.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_actuator_test.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_actuator_test.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_sensors.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_sensors.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_vehicle_browser.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_vehicle_browser.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_spacetec_logo.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_spacetec_logo.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_fragment_tpms_sensor_status.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/fragment_tpms_sensor_status.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_widget_background.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/widget_background.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_dialog_api_configuration.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/dialog_api_configuration.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_label.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_label.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/anim_slide_in_right.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/anim/slide_in_right.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_dialog_tpms_sensor_details.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/dialog_tpms_sensor_details.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_chat.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_chat.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_baseline_arrow_back_24.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_baseline_arrow_back_24.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_build.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_build.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_search.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_item_ecu_function.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/item_ecu_function.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-merged_res-74:/layout_fragment_tpms_diagnostics.xml.flat",
+        "source": "com.spacetec.diagnostic.app-main-76:/layout/fragment_tpms_diagnostics.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_baseline_visibility_24.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_baseline_visibility_24.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_apps.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_apps.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_high_pressure.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_high_pressure.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_refresh_24dp.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_refresh_24dp.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_battery_gel.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_battery_gel.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_vw_golf.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_vw_golf.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_service_functions.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_service_functions.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_trending_down.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_trending_down.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_item_tpms_function.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/item_tpms_function.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_freeze_frame.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_freeze_frame.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_adaptations.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_adaptations.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_item_live_data_obd11.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/item_live_data_obd11.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_bg_button_tpms.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/bg_button_tpms.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_relearn.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_relearn.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_widget_configuration.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_widget_configuration.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_vag_logo.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_vag_logo.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_battery_lithium.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_battery_lithium.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_bmw_logo.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_bmw_logo.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_battery_test.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_battery_test.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_obd11_logo.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_obd11_logo.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_one_click.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_one_click.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_audi_q5.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_audi_q5.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_flash_programming.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_flash_programming.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_error_24.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_error_24.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_item_symptom.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/item_symptom.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_skoda_superb.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_skoda_superb.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_diagnostic.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_diagnostic.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_brand_picker.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_brand_picker.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_add_24dp.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_add_24dp.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_model_picker.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_model_picker.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_help_support.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_help_support.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_faq.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_faq.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_item_actuator_test.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/item_actuator_test.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_onboarding.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_onboarding.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_baseline_delete_forever_24.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_baseline_delete_forever_24.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_backup.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_backup.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_item_flowchart.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/item_flowchart.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_widget_line_chart.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/widget_line_chart.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_shop_filled.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_shop_filled.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_car_top_view.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_car_top_view.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_battery_full.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_battery_full.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_services_filled.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_services_filled.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_vehicle_info.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_vehicle_info.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_item_diagnostic_feature.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/item_diagnostic_feature.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_trending_up.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_trending_up.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_error.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_error.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_predictive_maintenance.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_predictive_maintenance.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_seat_ateca.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_seat_ateca.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_abs.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_abs.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_launcher_background.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_save.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_save.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_mock_on.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_mock_on.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_item_faq.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/item_faq.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_stop.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_stop.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_filter_list.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_filter_list.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_item_fault_code.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/item_fault_code.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_baseline_bluetooth_24.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_baseline_bluetooth_24.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_list.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_list.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_widget_gauge.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/widget_gauge.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_honda_logo.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_honda_logo.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_car_brand.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_car_brand.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/menu_bottom_navigation_menu.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/menu/bottom_navigation_menu.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_toyota_logo.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_toyota_logo.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_circle_green.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/circle_green.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_central_electronics.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_central_electronics.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_car3d_visualization.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_car3d_visualization.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/anim_pulse.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/anim/pulse.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_connecting.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_connecting.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_play.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_play.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_item_vag_model.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/item_vag_model.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_seat_logo.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_seat_logo.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_baseline_search_24.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_baseline_search_24.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_tire_fl.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_tire_fl.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/menu_main_menu.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/menu/main_menu.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_item_maxisys_brand.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/item_maxisys_brand.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_vehicle_configuration.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_vehicle_configuration.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_fault_codes.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_fault_codes.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_tire_fr.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_tire_fr.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_calendar.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_calendar.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_vw_passat.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_vw_passat.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_store.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_store.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_tpms.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_tpms.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_mercedes_logo.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_mercedes_logo.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_rotate_right.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_rotate_right.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_kia_logo.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_kia_logo.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_help.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_help.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_test_24.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_test_24.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_temperature.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_temperature.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_bg_rounded_light.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/bg_rounded_light.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_audi_a3.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_audi_a3.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_maxisys_model_picker.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_maxisys_model_picker.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_info_24.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_info_24.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/anim_fade_in.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/anim/fade_in.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_climate.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_climate.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/color_bottom_navigation_text_color.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/color/bottom_navigation_text_color.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_item_recommendation.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/item_recommendation.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_seat_leon.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_seat_leon.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_diag_selector_vci_off1.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/diag_selector_vci_off1.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_visibility_off.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_visibility_off.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_fragment_tpms_relearn.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/fragment_tpms_relearn.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_basic_placeholder.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_basic_placeholder.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_basic_settings.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_basic_settings.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_item_long_coding_byte.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/item_long_coding_byte.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_gauge.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_gauge.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_item_widget_type.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/item_widget_type.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_tire_spare.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_tire_spare.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-merged_res-74:/layout_item_dtc.xml.flat",
+        "source": "com.spacetec.diagnostic.app-main-76:/layout/item_dtc.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_menu_item.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_menu_item.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_output_test.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_output_test.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/menu_drawer_menu_main.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/menu/drawer_menu_main.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_obd11.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_obd11.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_main.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_network_check.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_network_check.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_connected.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_connected.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_dashboard.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_dashboard.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_control_units.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_control_units.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_security.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_security.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_battery.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_battery.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_transmission.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_transmission.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_arrow_forward.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_arrow_forward.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_freeze.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_freeze.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_circle_background.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/circle_background.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_remote_start.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_remote_start.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_guided_fault.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_guided_fault.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_item_brand.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/item_brand.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_line_chart.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_line_chart.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_home_filled.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_home_filled.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_diagnostic.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_diagnostic.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_vw_touareg.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_vw_touareg.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_vci_off1_pressed.png.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/vci_off1_pressed.png"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_add_circle.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_add_circle.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_ford_logo.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_ford_logo.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_trending_flat.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_trending_flat.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_settings.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_settings.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_bg_splash_screen.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/bg_splash_screen.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_diagnostics.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_diagnostics.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_nav_header.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/nav_header.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_rotate_left.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_rotate_left.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/menu_menu_tpms.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/menu/menu_tpms.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/anim_slide_in_from_bottom.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/anim/slide_in_from_bottom.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_custom_progress_drawable.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/custom_progress_drawable.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_seat_alhambra.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_seat_alhambra.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_item_service_function.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/item_service_function.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_battery_unknown.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_battery_unknown.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_autorenew.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_autorenew.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_auto_scan.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_auto_scan.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_bg_button_primary.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/bg_button_primary.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_sync.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_sync.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_flowchart_diagnosis.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_flowchart_diagnosis.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_test_plans.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_test_plans.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_item_freeze_frame.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/item_freeze_frame.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_item_vehicle_info.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/item_vehicle_info.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_activity_detailed_repair_info.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/activity_detailed_repair_info.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_audi_a4.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_audi_a4.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_dialog_component_details.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/dialog_component_details.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_arrow_down.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_arrow_down.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/anim_fade_out.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/anim/fade_out.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_key_24.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_key_24.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_nissan_logo.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_nissan_logo.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_measurements.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/drawable/ic_measurements.xml"
+    },
+    {
+        "merged": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-merged_res-74:/layout_item_ecu.xml.flat",
+        "source": "/home/default/.gradle/daemon/8.5/com.spacetec.diagnostic.app-main-76:/layout/item_ecu.xml"
+    }
+]

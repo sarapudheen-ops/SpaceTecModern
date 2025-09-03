@@ -1,0 +1,89 @@
+{
+    "files.watcherExclude": {
+        "**/node_modules/**": true,
+        "**/.git/objects/**": true,
+        "**/dist/**": true,
+        "**/build/**": true,
+        "**/coverage/**": true,
+        "**/.next/**": true,
+        "**/.gradle/**": true,
+        "**/app/build/**": true
+    },
+    "search.followSymlinks": false,
+    "files.exclude": {
+        "**/node_modules": true,
+        "**/.git": true,
+        "**/.gradle": true,
+        "**/.idea": true,
+        "**/build": true,
+        "**/*.iml": true,
+        "**/local.properties": true
+    },
+    "typescript.disableAutomaticTypeAcquisition": true,
+    "extensions.autoUpdate": false,
+    "extensions.autoCheckUpdates": false,
+    "telemetry.telemetryLevel": "off",
+    "update.mode": "manual",
+    "editor.minimap.enabled": false,
+    "editor.renderWhitespace": "none",
+    "workbench.enableExperiments": false,
+    
+    // Language Server Protocol (LSP) configurations
+    "languageServers": {
+        "java": {
+            "enabled": true,
+            "command": "java",
+            "args": [
+                "-Declipse.application=org.eclipse.jdt.ls.core.id1",
+                "-Dosgi.bundles.defaultStartLevel=4",
+                "-Declipse.product=org.eclipse.jdt.ls.core.product",
+                "-Dlog.level=ALL",
+                "-Xmx1G",
+                "--add-modules=ALL-SYSTEM",
+                "--add-opens", "java.base/java.util=ALL-UNNAMED",
+                "--add-opens", "java.base/java.lang=ALL-UNNAMED",
+                "-jar", "${extensionPath}/server/plugins/org.eclipse.equinox.launcher.jar",
+                "-configuration", "${extensionPath}/server/config_linux",
+                "-data", "${workspaceFolder}/.windsurf/jdt_ws"
+            ]
+        },
+        "gradle": {
+            "enabled": true,
+            "wrapper": {
+                "enabled": true
+            }
+        },
+        "xml": {
+            "enabled": true,
+            "catalogs": [
+                "${workspaceFolder}/app/src/main/res"
+            ]
+        }
+    },
+    
+    // NCP (Node Codeium Protocol) settings
+    "ncp.servers": {
+        "java-lsp": {
+            "command": "jdtls",
+            "filetypes": ["java"],
+            "rootPatterns": ["gradlew", "build.gradle", "pom.xml", ".git"]
+        },
+        "gradle-lsp": {
+            "command": "gradle-language-server",
+            "filetypes": ["gradle", "gradle.kts"],
+            "rootPatterns": ["settings.gradle", "settings.gradle.kts"]
+        },
+        "xml-lsp": {
+            "command": "lemminx",
+            "filetypes": ["xml", "xsd", "xsl", "xslt", "svg"],
+            "rootPatterns": [".git"]
+        }
+    },
+    
+    // Android specific settings
+    "android.sdkPath": "${env:HOME}/Android/Sdk",
+    "java.import.gradle.enabled": true,
+    "java.import.gradle.wrapper.enabled": true,
+    "java.import.gradle.version": "7.5",
+    "java.import.gradle.home": "${workspaceFolder}/gradle/wrapper"
+}

@@ -1,0 +1,231 @@
+﻿{
+    "MILStatus": "0",
+    "VIN": "LVSAAAAAAAA999999",
+    "Protocol": "ISO15765-4",
+    "FaultNum": "10",
+    "FaultCodes": [
+        {
+            "EcuAddr": "$7E8",
+            "FaultName": "P011B",
+            "FaultDesc": "故障码描述1",
+            "FaultStatus": "当前码"
+        },
+        {
+            "EcuAddr": "$7E8",
+            "FaultName": "P011C",
+            "FaultDesc": "故障码描述2",
+            "FaultStatus": "未决码"
+        },
+        {
+            "EcuAddr": "$7E8",
+            "FaultName": "P011D",
+            "FaultDesc": "故障码描述3",
+            "FaultStatus": "永久码"
+        }
+    ],
+    "IMStatusSummary": [
+        {
+            "Ready": "6",
+            "NotReady": "2",
+            "NotSupported": "2"
+        }
+    ],
+    "IMStatus": [
+        [
+            {
+                "EcuAddr": "$7E8",
+                "EcuName": "发动机",
+                "Type": "失火监控",
+                "Status": "完成",
+                "StatusCode": "4"
+            },
+            {
+                "EcuAddr": "$7E8",
+                "EcuName": "发动机",
+                "Type": "燃油系统监控",
+                "Status": "完成",
+                "StatusCode": "4"
+            },
+            {
+                "EcuAddr": "$7E8",
+                "EcuName": "发动机",
+                "Type": "综合成份监控",
+                "Status": "完成",
+                "StatusCode": "4"
+            },
+            {
+                "EcuAddr": "$7E8",
+                "EcuName": "发动机",
+                "Type": "催化转化器监控",
+                "Status": "完成",
+                "StatusCode": "4"
+            },
+            {
+                "EcuAddr": "$7E8",
+                "EcuName": "发动机",
+                "Type": "加热催化转化器监控",
+                "Status": "完成",
+                "StatusCode": "4"
+            },
+            {
+                "EcuAddr": "$7E8",
+                "EcuName": "发动机",
+                "Type": "蒸发系统监控",
+                "Status": "完成",
+                "StatusCode": "4"
+            },
+            {
+                "EcuAddr": "$7E8",
+                "EcuName": "发动机",
+                "Type": "二次空气系统监控",
+                "Status": "未完成",
+                "StatusCode": "3"
+            },
+            {
+                "EcuAddr": "$7E8",
+                "EcuName": "发动机",
+                "Type": "氧传感器监控",
+                "Status": "未完成",
+                "StatusCode": "3"
+            },
+            {
+                "EcuAddr": "$7E8",
+                "EcuName": "发动机",
+                "Type": "氧传感器加热器监控",
+                "Status": "不支持",
+                "StatusCode": "2"
+            },
+            {
+                "EcuAddr": "$7E8",
+                "EcuName": "发动机",
+                "Type": "EGR系统和VVT监控",
+                "Status": "不支持",
+                "StatusCode": "2"
+            }
+        ],
+        [
+            {
+                "EcuAddr": "$7E9",
+                "EcuName": "变速箱",
+                "Type": "失火监控",
+                "Status": "完成",
+                "StatusCode": "4"
+            },
+            {
+                "EcuAddr": "$7E9",
+                "EcuName": "变速箱",
+                "Type": "燃油系统监控",
+                "Status": "完成",
+                "StatusCode": "4"
+            },
+            {
+                "EcuAddr": "$7E9",
+                "EcuName": "变速箱",
+                "Type": "综合成份监控",
+                "Status": "完成",
+                "StatusCode": "4"
+            },
+            {
+                "EcuAddr": "$7E9",
+                "EcuName": "变速箱",
+                "Type": "催化转化器监控",
+                "Status": "完成",
+                "StatusCode": "4"
+            },
+            {
+                "EcuAddr": "$7E9",
+                "EcuName": "变速箱",
+                "Type": "加热催化转化器监控",
+                "Status": "完成",
+                "StatusCode": "4"
+            },
+            {
+                "EcuAddr": "$7E9",
+                "EcuName": "变速箱",
+                "Type": "蒸发系统监控",
+                "Status": "完成",
+                "StatusCode": "4"
+            },
+            {
+                "EcuAddr": "$7E9",
+                "EcuName": "变速箱",
+                "Type": "二次空气系统监控",
+                "Status": "未完成",
+                "StatusCode": "3"
+            },
+            {
+                "EcuAddr": "$7E9",
+                "EcuName": "变速箱",
+                "Type": "氧传感器监控",
+                "Status": "未完成",
+                "StatusCode": "3"
+            },
+            {
+                "EcuAddr": "$7E9",
+                "EcuName": "变速箱",
+                "Type": "氧传感器加热器监控",
+                "Status": "不支持",
+                "StatusCode": "2"
+            },
+            {
+                "EcuAddr": "$7E9",
+                "EcuName": "变速箱",
+                "Type": "EGR系统和VVT监控",
+                "Status": "不支持",
+                "StatusCode": "2"
+            }
+        ]
+    ],
+    "FreezeData": [
+        {
+            "EcuAddr": "$7E8",
+            "DataName": "指令废气再循环系统A占空比/位置",
+            "Value": "50",
+            "Unit": "%"
+        },
+        {
+            "EcuAddr": "$7E8",
+            "DataName": "指令废气再循环系统B占空比/位置",
+            "Value": "50",
+            "Unit": "%"
+        }
+    ],
+    "Information": [
+        {
+            "EcuAddr": "$7E8",
+            "VIN": "AAAAAAAAAAAAAA",
+            "EcuName": "ECM-EngineControl",
+            "CalID": "11VX0B,252F00",
+            "CVN": "0A544ABB,0000D471"
+        },
+        {
+            "EcuAddr": "$7E9",
+            "VIN": "AAAAAAAAAAAAAA",
+            "EcuName": "TCM-TransmissionControl",
+            "CalID": "11VX0B,252F00",
+            "CVN": "0A544ABB,0000D471"
+        }
+    ],
+    "IUPR": [
+        {
+            "EcuAddr": "$7E8",
+            "DataName": "OBD监控条件满足计数",
+            "Value": "1"
+        },
+        {
+            "EcuAddr": "$7E8",
+            "DataName": "点火周期计数器",
+            "Value": "3"
+        },
+        {
+            "EcuAddr": "$7E8",
+            "DataName": "催化器 组1 监控完成计数",
+            "Value": "10"
+        },
+        {
+            "EcuAddr": "$7E8",
+            "DataName": "催化器 组1 监控条件满足计数",
+            "Value": "20"
+        }
+    ]
+}

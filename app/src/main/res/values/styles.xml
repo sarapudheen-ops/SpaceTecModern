@@ -1,0 +1,74 @@
+<resources>
+    <!-- Base Professional Theme -->
+    <style name="Theme.SpaceTec" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <!-- Primary Colors -->
+        <item name="colorPrimary">@color/spacetec_primary</item>
+        <item name="colorPrimaryVariant">@color/spacetec_primary_variant</item>
+        <item name="colorOnPrimary">@color/text_on_primary</item>
+        
+        <!-- Secondary Colors -->
+        <item name="colorSecondary">@color/spacetec_secondary</item>
+        <item name="colorSecondaryVariant">@color/spacetec_secondary_variant</item>
+        <item name="colorOnSecondary">@color/text_on_secondary</item>
+        
+        <!-- Surface Colors -->
+        <item name="colorSurface">@color/background_surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        
+        <!-- Background Colors -->
+        <item name="android:colorBackground">@color/background_primary</item>
+        <item name="colorOnBackground">@color/text_primary</item>
+        
+        <!-- Professional Typography -->
+        <item name="textAppearanceHeadline1">@style/TextAppearance.SpaceTec.Headline1</item>
+        <item name="textAppearanceHeadline2">@style/TextAppearance.SpaceTec.Headline2</item>
+        <item name="textAppearanceSubtitle1">@style/TextAppearance.SpaceTec.Subtitle1</item>
+        <item name="textAppearanceBody1">@style/TextAppearance.SpaceTec.Body1</item>
+        
+        <!-- Material Components -->
+        <!-- Custom styles applied individually in layouts -->
+        
+        <!-- Status bar -->
+        <item name="android:statusBarColor">@color/spacetec_primary</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    
+    <!-- Professional Typography Styles -->
+    <style name="TextAppearance.SpaceTec.Headline1" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">32sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+    
+    <style name="TextAppearance.SpaceTec.Headline2" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    
+    <style name="TextAppearance.SpaceTec.Subtitle1" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:letterSpacing">0.01</item>
+    </style>
+    
+    <style name="TextAppearance.SpaceTec.Body1" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:letterSpacing">0.01</item>
+    </style>
+    
+    <!-- Custom styles temporarily removed for build success -->
+    
+    <!-- AppBar Overlay Style -->
+    <style name="Theme.SpaceTecModern.AppBarOverlay" parent="ThemeOverlay.Material3.ActionBar" />
+    <style name="Theme.SpaceTec.AppBarOverlay" parent="ThemeOverlay.Material3.ActionBar" />
+    
+    <!-- Popup Overlay Style -->
+    <style name="Theme.SpaceTecModern.PopupOverlay" parent="ThemeOverlay.Material3.Light" />
+    <style name="Theme.SpaceTec.PopupOverlay" parent="ThemeOverlay.Material3.Light" />
+</resources>

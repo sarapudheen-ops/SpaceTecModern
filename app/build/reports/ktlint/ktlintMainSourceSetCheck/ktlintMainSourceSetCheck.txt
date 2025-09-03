@@ -1,0 +1,4 @@
+[90m/home/default/Documents/SpaceTecModern/app/src/main/java/com/spacetec/diagnostic/fragments/tpms/[0mTpmsProgrammingFragment.kt[90m:[0m15[90m:1:[0m Unused import [90m(no-unused-imports)[0m
+[90m/home/default/Documents/SpaceTecModern/app/src/main/java/com/spacetec/diagnostic/fragments/tpms/[0mTpmsSensorStatusFragment.kt[90m:[0m3[90m:1:[0m Imports must be ordered in lexicographic order without any empty lines in-between [90m(import-ordering)[0m
+[90m/home/default/Documents/SpaceTecModern/app/src/main/java/com/spacetec/diagnostic/fragments/tpms/[0mTpmsSensorStatusFragment.kt[90m:[0m11[90m:1:[0m Unused import [90m(no-unused-imports)[0m
+[90m/home/default/Documents/SpaceTecModern/app/src/main/java/com/spacetec/spacetecmodernui/ui/diagnostics/[0mDiagnosticsActivity.kt[90m:[0m3[90m:1:[0m Imports must be ordered in lexicographic order without any empty lines in-between [90m(import-ordering)[0m

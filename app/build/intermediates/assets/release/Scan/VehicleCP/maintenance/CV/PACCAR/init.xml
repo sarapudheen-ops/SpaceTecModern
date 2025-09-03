@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<car language="en">PACCAR</car>
+	<car language="cn">PACCAR</car>
+	<address>https://www.paccarengines.com/serviceinfo/login.aspx</address>
+	<version>V2.00.13</version>
+	<date>2019.04.18</date>
+</root>

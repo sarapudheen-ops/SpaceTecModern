@@ -1,0 +1,454 @@
+[
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/dialog_add_gauge.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/dialog_add_gauge.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_flash_programming.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_flash_programming.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_obd11_menu.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/item_obd11_menu.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_security_access.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_security_access.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_control_unit.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/item_control_unit.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_tpms_function.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/item_tpms_function.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_brand.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/item_brand.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/dialog_tpms_sensor_details.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/dialog_tpms_sensor_details.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/widget_status_indicator.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/widget_status_indicator.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_vag_ecu.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/item_vag_ecu.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_main.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_faq.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_faq.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_widget_configuration.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_widget_configuration.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_battery_report.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_battery_report.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_autel_connection.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_autel_connection.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_ecu_function.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/item_ecu_function.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/fragment_tpms_programming.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/fragment_tpms_programming.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_live_data_obd11.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/item_live_data_obd11.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_test_plan.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_test_plan.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/dialog_component_details.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/dialog_component_details.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_predictive_maintenance.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_predictive_maintenance.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_long_coding_byte.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/item_long_coding_byte.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_service_functions.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_service_functions.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_dashboard_settings.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_dashboard_settings.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_obd_connection_test.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_obd_connection_test.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_tpms_sensor.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/item_tpms_sensor.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_adaptation_option.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/item_adaptation_option.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/fragment_tpms_activation.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/fragment_tpms_activation.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_diagnostic_functions.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_diagnostic_functions.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_dashboard.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_dashboard.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_diagnostic.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_diagnostic.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_faq.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/item_faq.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_contact_support.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_contact_support.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/fragment_adas_measurement.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/fragment_adas_measurement.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_freeze_frame.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_freeze_frame.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_dtc.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/item_dtc.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_one_click_app.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/item_one_click_app.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_odis_feature.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/item_odis_feature.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_odis_home.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_odis_home.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_odis.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_odis.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/fragment_onboarding_step.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/fragment_onboarding_step.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_tpms.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_tpms.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_maxisys_model.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/item_maxisys_model.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_vehicle_info.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/item_vehicle_info.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_data_visualization_dashboard.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_data_visualization_dashboard.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_ecu.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/item_ecu.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_adas.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_adas.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/fragment_tpms_sensor_status.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/fragment_tpms_sensor_status.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_vehicle_info.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_vehicle_info.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_login.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_diagnostics.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_diagnostics.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_fault_code.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/item_fault_code.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/fragment_adas_systems.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/fragment_adas_systems.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_help_center.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_help_center.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_basic_placeholder.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_basic_placeholder.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/widget_line_chart.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/widget_line_chart.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_freeze_frame.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/item_freeze_frame.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/dialog_api_configuration.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/dialog_api_configuration.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_actuator_test.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/item_actuator_test.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_device.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/item_device.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_model_dashboard.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_model_dashboard.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_maxisys_brand_picker.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_maxisys_brand_picker.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_settings.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_test_plans.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_test_plans.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_onboarding.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_onboarding.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_live_data_gauge.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_live_data_gauge.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_control_units.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_control_units.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_widget_type.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/item_widget_type.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_maxisys_model_picker.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_maxisys_model_picker.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_maxisys_brand.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/item_maxisys_brand.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/nav_header.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/nav_header.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_service_function.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/item_service_function.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_guided_fault_finding.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_guided_fault_finding.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_integration_settings.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_integration_settings.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_brand_picker.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_brand_picker.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_flowchart_diagnosis.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_flowchart_diagnosis.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/tooltip_layout.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/tooltip_layout.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_diagnostic_test.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_diagnostic_test.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_detailed_repair_info.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_detailed_repair_info.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/widget_gauge.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/widget_gauge.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_vehicle_configuration.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_vehicle_configuration.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/fragment_tpms_relearn.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/fragment_tpms_relearn.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/fragment_adas_diagnostics.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/fragment_adas_diagnostics.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_actuator_test.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_actuator_test.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_basic_setting.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/item_basic_setting.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_model_picker.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_model_picker.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_adaptation.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_adaptation.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_car3d_visualization.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_car3d_visualization.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_coding_option.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/item_coding_option.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_register.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_placeholder.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_placeholder.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_battery_function.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/item_battery_function.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/fragment_adas_calibration.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/fragment_adas_calibration.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_flowchart.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/item_flowchart.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_log_entry.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/item_log_entry.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_battery_test.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_battery_test.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/widget_number_display.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/widget_number_display.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_vag_brand.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/item_vag_brand.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_recommendation.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/item_recommendation.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_diagnostic_feature.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/item_diagnostic_feature.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_live_data.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/item_live_data.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/fragment_tpms_diagnostics.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/fragment_tpms_diagnostics.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_auto_scan.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_auto_scan.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_read_codes.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_read_codes.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_symptom.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/item_symptom.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_remote_start.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_remote_start.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_connection.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_connection.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_advanced_diagnostic.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_advanced_diagnostic.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_odis_platform.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_odis_platform.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_vag_model.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/item_vag_model.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/dialog_shop_configuration.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/dialog_shop_configuration.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/dtc_list_item.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/dtc_list_item.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_live_data.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_live_data.xml"
+    }
+]

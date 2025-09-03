@@ -1,0 +1,160 @@
+{
+  "manufacturer": "VOLKSWAGEN_GROUP",
+  "platforms": [
+    {
+      "code": "AU21X",
+      "description": "Audi A1 2011; Audi Q3 2012; Audi Q3 USA/CAN 2012",
+      "vehicles": ["A1", "Q3"],
+      "years": [2011, 2012],
+      "regions": ["EU", "USA", "CAN"],
+      "diagnostic_services": [
+        {
+          "name": "Engine Control Unit",
+          "id": "01",
+          "protocols": ["KWP2000", "UDS"]
+        },
+        {
+          "name": "Transmission Control Unit",
+          "id": "02",
+          "protocols": ["KWP2000", "UDS"]
+        },
+        {
+          "name": "ABS/ESP Control Unit",
+          "id": "03",
+          "protocols": ["KWP2000", "UDS"]
+        }
+      ]
+    },
+    {
+      "code": "AU35X",
+      "description": "Audi A3 2004; Audi A3 USA/CAN 2006; Audi TT 2007; Audi TT USA/CAN 2008; Audi R8 2007; Audi R8 USA/CAN 2008",
+      "vehicles": ["A3", "TT", "R8"],
+      "years": [2004, 2006, 2007, 2008],
+      "regions": ["EU", "USA", "CAN"],
+      "diagnostic_services": [
+        {
+          "name": "Engine Control Unit",
+          "id": "01",
+          "protocols": ["KWP2000", "UDS"]
+        },
+        {
+          "name": "Transmission Control Unit",
+          "id": "02",
+          "protocols": ["KWP2000", "UDS"]
+        },
+        {
+          "name": "ABS/ESP Control Unit",
+          "id": "03",
+          "protocols": ["KWP2000", "UDS"]
+        },
+        {
+          "name": "Airbag Control Unit",
+          "id": "15",
+          "protocols": ["KWP2000", "UDS"]
+        }
+      ]
+    },
+    {
+      "code": "AU48X",
+      "description": "Audi A4 2008; Audi A5 2008; Audi Q5 2009; Audi A4 USA/CAN 2009; Audi A5 USA/CAN 2008; Audi Q5 USA/CAN 2009",
+      "vehicles": ["A4", "A5", "Q5"],
+      "years": [2008, 2009],
+      "regions": ["EU", "USA", "CAN"],
+      "diagnostic_services": [
+        {
+          "name": "Engine Control Unit",
+          "id": "01",
+          "protocols": ["UDS"]
+        },
+        {
+          "name": "Transmission Control Unit",
+          "id": "02",
+          "protocols": ["UDS"]
+        },
+        {
+          "name": "ABS/ESP Control Unit",
+          "id": "03",
+          "protocols": ["UDS"]
+        },
+        {
+          "name": "Airbag Control Unit",
+          "id": "15",
+          "protocols": ["UDS"]
+        },
+        {
+          "name": "Comfort Control Unit",
+          "id": "46",
+          "protocols": ["UDS"]
+        }
+      ]
+    },
+    {
+      "code": "AU58X",
+      "description": "Audi Q8 2018; Audi A6 2018; Audi A7 2018; Audi A6 USA/CAN 2018; Audi A7 USA/CAN 2018; Audi Q8 USA 2019; Audi e-tron USA/CAN 2019; Audi e-tron 2019; Audi e-tron GT 2021; Audi e-tron GT USA/CAN 2021",
+      "vehicles": ["Q8", "A6", "A7", "e-tron", "e-tron GT"],
+      "years": [2018, 2019, 2021],
+      "regions": ["EU", "USA", "CAN"],
+      "diagnostic_services": [
+        {
+          "name": "Engine Control Unit",
+          "id": "01",
+          "protocols": ["UDS"]
+        },
+        {
+          "name": "Transmission Control Unit",
+          "id": "02",
+          "protocols": ["UDS"]
+        },
+        {
+          "name": "ABS/ESP Control Unit",
+          "id": "03",
+          "protocols": ["UDS"]
+        },
+        {
+          "name": "Airbag Control Unit",
+          "id": "15",
+          "protocols": ["UDS"]
+        },
+        {
+          "name": "Battery Management System",
+          "id": "8C",
+          "protocols": ["UDS"]
+        },
+        {
+          "name": "Charging System",
+          "id": "8D",
+          "protocols": ["UDS"]
+        }
+      ]
+    },
+    {
+      "code": "AUE31",
+      "description": "Audi Q4 2022; Audi Q4 USA/CAN 2022; Audi Q5 e-tron 2022",
+      "vehicles": ["Q4", "Q5 e-tron"],
+      "years": [2022],
+      "regions": ["EU", "USA", "CAN"],
+      "diagnostic_services": [
+        {
+          "name": "Electric Drive Control Unit",
+          "id": "01",
+          "protocols": ["UDS"]
+        },
+        {
+          "name": "Battery Management System",
+          "id": "8C",
+          "protocols": ["UDS"]
+        },
+        {
+          "name": "Charging System",
+          "id": "8D",
+          "protocols": ["UDS"]
+        },
+        {
+          "name": "Thermal Management",
+          "id": "8E",
+          "protocols": ["UDS"]
+        }
+      ]
+    }
+  ]
+}

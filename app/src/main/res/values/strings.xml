@@ -1,0 +1,103 @@
+<resources>
+    <string name="app_name">SpaceTec Diagnostic</string>
+    <string name="vehicle_model_image">Vehicle Model Image</string>
+    <string name="supported_ecus">Supported ECUs</string>
+    <string name="supported_features">Supported Features</string>
+    <string name="select_model">Select Model</string>
+    
+    <!-- Autel Connection Activity -->
+    <string name="scan_for_devices">Scan for Autel Devices</string>
+    <string name="select_device">Select a device</string>
+    <string name="connect">Connect</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="read_dtcs">Read DTCs</string>
+    <string name="clear_dtcs">Clear DTCs</string>
+    <string name="status_ready">Ready to connect</string>
+    
+    <!-- Messages -->
+    <string name="bluetooth_not_supported">Bluetooth is not supported on this device</string>
+    <string name="no_devices_found">No Autel devices found. Please pair your device first.</string>
+    <string name="connected_to">Connected to %1$s</string>
+    <string name="connection_failed">Failed to connect to device</string>
+    <string name="connection_error">Connection error: %1$s</string>
+    <string name="dtcs_cleared">DTCs cleared successfully</string>
+    <string name="clear_dtcs_failed">Failed to clear DTCs</string>
+    <string name="no_dtcs_found">No DTCs found</string>
+    <string name="dtcs_found">Found %1$d DTC(s)</string>
+    
+    <!-- Permissions -->
+    <string name="bluetooth_permission_required">Bluetooth permission is required to connect to devices</string>
+    <string name="location_permission_required">Location permission is required for Bluetooth scanning</string>
+    
+    <!-- Errors -->
+    <string name="error_unknown">An unknown error occurred</string>
+    <string name="error_not_connected">Not connected to a device</string>
+    
+    <!-- Onboarding -->
+    <string name="onboarding_welcome_title">Welcome to SpaceTec</string>
+    <string name="onboarding_welcome_description">Professional automotive diagnostics</string>
+    <string name="onboarding_device_connection_title">Connect Your Device</string>
+    <string name="onboarding_device_connection_description">Pair your diagnostic adapter via Bluetooth</string>
+    <string name="onboarding_vehicle_selection_title">Select Your Vehicle</string>
+    <string name="onboarding_vehicle_selection_description">Choose from supported manufacturers</string>
+    <string name="onboarding_diagnostic_features_title">Diagnostic Features</string>
+    <string name="onboarding_diagnostic_features_description">Access comprehensive vehicle diagnostics</string>
+    <string name="onboarding_maintenance_title">Maintenance Tools</string>
+    <string name="onboarding_maintenance_description">Service resets and adaptations</string>
+    <string name="onboarding_help_support_title">Help &amp; Support</string>
+    <string name="onboarding_help_support_description">Access documentation and guides</string>
+    <string name="get_started">Get Started</string>
+    <string name="next">Next</string>
+    
+    <!-- Widget Strings -->
+    <string name="widget_title">Widget Title</string>
+    <string name="trend_indicator">Trend Indicator</string>
+    
+    <!-- Help Center -->
+    <string name="help_center">Help Center</string>
+    <string name="search_results">Search Results</string>
+    
+    <!-- Dashboard -->
+    <string name="dashboard_menu">Dashboard Menu</string>
+    <string name="action_fullscreen">Fullscreen</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="dashboard_display">Dashboard Display</string>
+    <string name="show_grid">Show Grid</string>
+    <string name="show_grid_summary">Display data in grid layout</string>
+    <string name="grid_columns">Grid Columns</string>
+    <string name="grid_columns_summary">Number of columns in grid view</string>
+    <string name="data_refresh">Data Refresh</string>
+    <string name="refresh_interval">Refresh Interval</string>
+    <string name="refresh_interval_summary">How often to update dashboard data</string>
+    
+    <!-- Dashboard Settings -->
+    <string name="dashboard_settings">Dashboard Settings</string>
+    <string name="add_widget">Add Widget</string>
+    
+    <!-- Widget Types -->
+    <string name="widget_line_chart">Line Chart</string>
+    <string name="widget_gauge">Gauge</string>
+    <string name="widget_number">Number</string>
+    
+    <!-- Widget Titles -->
+    <string name="widget_title_rpm">Engine RPM</string>
+    <string name="widget_title_speed">Vehicle Speed</string>
+    <string name="widget_title_coolant_temp">Coolant Temp</string>
+    <string name="widget_title_throttle">Throttle Position</string>
+    <string name="widget_title_maf">MAF Rate</string>
+    <string name="widget_title_fuel_level">Fuel Level</string>
+    
+    <!-- Units -->
+    <string name="unit_rpm">RPM</string>
+    <string name="unit_kph">km/h</string>
+    <string name="unit_celsius">°C</string>
+    <string name="unit_percent">%</string>
+    <string name="unit_grams_sec">g/s</string>
+    
+    <!-- Icons -->
+    <string name="app_icon">App Icon</string>
+    
+    <!-- Navigation Drawer -->
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+</resources>

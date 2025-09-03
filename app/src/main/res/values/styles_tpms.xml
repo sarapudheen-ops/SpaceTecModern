@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    
+    <!-- TPMS Activity Theme -->
+    <style name="Theme.SpaceTec.TPMS" parent="Theme.SpaceTec">
+        <item name="colorPrimary">@color/tpms_primary</item>
+        <item name="colorPrimaryDark">@color/tpms_primary_dark</item>
+        <item name="colorAccent">@color/tpms_accent</item>
+    </style>
+    
+    <!-- TPMS Card Style -->
+    <style name="Widget.SpaceTec.TPMS.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">12dp</item>
+        <item name="cardElevation">6dp</item>
+        <item name="cardBackgroundColor">@color/background_card</item>
+        <item name="strokeColor">@color/tpms_primary</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="android:layout_margin">8dp</item>
+    </style>
+    
+    <!-- TPMS Sensor Status Card -->
+    <style name="Widget.SpaceTec.TPMS.SensorCard" parent="Widget.SpaceTec.TPMS.Card">
+        <item name="android:minHeight">120dp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:foreground">?android:attr/selectableItemBackground</item>
+    </style>
+    
+    <!-- TPMS Pressure Text -->
+    <style name="TextAppearance.SpaceTec.TPMS.Pressure" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="android:textColor">@color/tpms_primary</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">32sp</item>
+    </style>
+    
+    <!-- TPMS Sensor Position Text -->
+    <style name="TextAppearance.SpaceTec.TPMS.Position" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    
+    <!-- TPMS Status Text -->
+    <style name="TextAppearance.SpaceTec.TPMS.Status" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+    
+    <!-- TPMS Function Button -->
+    <style name="Widget.SpaceTec.TPMS.FunctionButton" parent="Widget.Material3.Button.ElevatedButton">
+        <item name="android:minHeight">80dp</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:gravity">center</item>
+        <item name="backgroundTint">@color/tpms_primary</item>
+        <item name="android:textColor">@android:color/white</item>
+        <item name="cornerRadius">8dp</item>
+    </style>
+    
+    <!-- TPMS Alert Dialog -->
+    <style name="ThemeOverlay.SpaceTec.TPMS.AlertDialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorPrimary">@color/tpms_primary</item>
+        <item name="colorSurface">@color/background_card</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+    </style>
+    
+</resources>

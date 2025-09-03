@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/ic_home_filled"
+            android:title="Home" />
+        
+        <item
+            android:id="@+id/nav_diagnostics"
+            android:icon="@drawable/ic_diagnostics"
+            android:title="Diagnostics" />
+        
+        <item
+            android:id="@+id/nav_tpms"
+            android:icon="@drawable/ic_tpms"
+            android:title="TPMS Service" />
+            
+        <item
+            android:id="@+id/nav_adas"
+        android:icon="@drawable/ic_sensors"
+            android:title="ADAS Calibration" />
+            
+        <item
+            android:id="@+id/nav_service"
+            android:icon="@drawable/ic_services_filled"
+            android:title="Service Functions" />
+    </group>
+
+    <item android:title="Tools">
+        <menu>
+            <item
+                android:id="@+id/nav_3d_visualization"
+                android:icon="@drawable/ic_car_top_view"
+                android:title="3D Visualization" />
+                
+            <item
+                android:id="@+id/nav_vehicle_info"
+                android:icon="@drawable/ic_info"
+                android:title="Vehicle Info" />
+                
+            <item
+                android:id="@+id/nav_reports"
+        android:icon="@drawable/ic_report"
+                android:title="Reports" />
+        </menu>
+    </item>
+    
+    <item android:title="Settings">
+        <menu>
+            <item
+                android:id="@+id/nav_settings"
+                android:icon="@drawable/ic_settings"
+                android:title="Settings" />
+                
+            <item
+                android:id="@+id/nav_about"
+                android:icon="@drawable/ic_info"
+                android:title="About" />
+        </menu>
+    </item>
+
+</menu>

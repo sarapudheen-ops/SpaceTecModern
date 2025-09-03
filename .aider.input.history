@@ -1,0 +1,15 @@
+
+# 2025-08-17 19:58:40.120916
++no
+
+# 2025-08-17 19:59:08.168329
++can you build the project to see the errors?
+
+# 2025-08-17 20:01:27.189875
++docker stop ollama
+
+# 2025-08-17 20:07:00.296244
++yes
+
+# 2025-08-17 20:07:50.784752
++build the project to see what causing the build to fail

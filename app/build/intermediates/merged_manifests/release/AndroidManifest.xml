@@ -1,0 +1,378 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.spacetec.diagnostic"
+    android:versionCode="1"
+    android:versionName="1.1.0" >
+
+    <uses-sdk
+        android:minSdkVersion="26"
+        android:targetSdkVersion="34" />
+
+    <!-- Hardware Features -->
+    <uses-feature
+        android:name="android.hardware.usb.host"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.bluetooth"
+        android:required="true" />
+    <uses-feature
+        android:name="android.hardware.bluetooth_le"
+        android:required="true" />
+
+    <!-- Permissions -->
+    <uses-permission android:name="android.permission.BLUETOOTH" />
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
+
+    <!-- Android 12+ -->
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+    <uses-permission android:name="android.permission.BLUETOOTH_ADVERTISE" />
+    <uses-permission
+        android:name="android.permission.BLUETOOTH_SCAN"
+        android:usesPermissionFlags="neverForLocation" />
+    <uses-permission
+        android:name="android.permission.ACCESS_FINE_LOCATION"
+        android:maxSdkVersion="30" />
+    <uses-permission
+        android:name="android.permission.ACCESS_COARSE_LOCATION"
+        android:maxSdkVersion="30" />
+
+    <!-- Network permissions -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+
+    <permission
+        android:name="com.spacetec.diagnostic.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        android:protectionLevel="signature" />
+
+    <uses-permission android:name="com.spacetec.diagnostic.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+
+    <application
+        android:name="com.spacetec.diagnostic.SpaceTecApplication"
+        android:allowBackup="false"
+        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+        android:enableOnBackInvokedCallback="true"
+        android:extractNativeLibs="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SpaceTec" >
+
+        <!-- Compose Diagnostics Activity (plural) -->
+        <activity
+            android:name="com.spacetec.diagnostic.ui.diagnostics.DiagnosticsActivity"
+            android:exported="false"
+            android:label="Diagnostics"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.spacetec.diagnostic.MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize" >
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Autel Connection Activity -->
+        <activity
+            android:name="com.spacetec.diagnostic.ui.connection.AutelConnectionActivity"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.SpaceTec" />
+        <activity
+            android:name="com.spacetec.diagnostic.ui.ConnectionActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.spacetec.diagnostic.ui.diagnostic.DiagnosticActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.spacetec.diagnostic.activities.DiagnosticActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.spacetec.diagnostic.activities.ReadCodesActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.spacetec.diagnostic.activities.LiveDataActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.spacetec.diagnostic.activities.FreezeFrameActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.spacetec.diagnostic.activities.ActuatorTestActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.spacetec.diagnostic.activities.AutoScanActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.spacetec.diagnostic.activities.VehicleInfoActivity"
+            android:screenOrientation="portrait" />
+
+        <!-- Diagnostic Test Activity -->
+        <activity
+            android:name="com.spacetec.diagnostic.DiagnosticTestActivity"
+            android:label="Diagnostic Test"
+            android:screenOrientation="portrait" />
+
+        <!-- Remote Start / Key Programming Activity -->
+        <activity
+            android:name="com.spacetec.diagnostic.RemoteStartActivity"
+            android:label="Key Programming"
+            android:screenOrientation="portrait" />
+
+        <!-- Settings Activity -->
+        <activity
+            android:name="com.spacetec.diagnostic.activities.SettingsActivity"
+            android:label="Settings"
+            android:parentActivityName="com.spacetec.diagnostic.MainActivity" />
+        <activity
+            android:name="com.spacetec.diagnostic.activities.IntegrationSettingsActivity"
+            android:label="Integration Settings"
+            android:parentActivityName="com.spacetec.diagnostic.activities.SettingsActivity" />
+
+        <!-- Log Viewer Activity temporarily removed -->
+
+
+        <!-- Security Access Activity -->
+        <activity
+            android:name="com.spacetec.diagnostic.activities.SecurityAccessActivity"
+            android:label="Security Access"
+            android:screenOrientation="portrait" />
+
+        <service
+            android:name="com.spacetec.diagnostic.service.VCIService"
+            android:enabled="true"
+            android:exported="false"
+            android:foregroundServiceType="connectedDevice" />
+
+        <activity android:name="com.spacetec.odis.ODISHomeActivity" />
+        <activity android:name="com.spacetec.odis.BrandPickerActivity" />
+        <activity android:name="com.spacetec.odis.ModelPickerActivity" />
+        <activity android:name="com.spacetec.odis.ModelDashboardActivity" />
+
+        <!-- Advanced Diagnostic Activities -->
+        <activity
+            android:name="com.spacetec.diagnostic.advanced.AdvancedDiagnosticActivity"
+            android:label="Advanced Diagnostics"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.spacetec.diagnostic.advanced.FlowchartDiagnosisActivity"
+            android:label="Flowchart Diagnosis"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.spacetec.diagnostic.advanced.DetailedRepairInfoActivity"
+            android:label="Repair Information"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.spacetec.diagnostic.advanced.PredictiveMaintenanceActivity"
+            android:label="Predictive Maintenance"
+            android:screenOrientation="portrait" />
+
+        <!-- Authentication Activities -->
+        <activity
+            android:name="com.spacetec.diagnostic.auth.LoginActivity"
+            android:label="Login"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- OBD Connection Test Activity -->
+        <activity
+            android:name="com.spacetec.diagnostic.debug.OBDConnectionTestActivity"
+            android:exported="false"
+            android:label="OBD Connection Test"
+            android:screenOrientation="portrait" />
+
+        <!-- TPMS Activities -->
+        <activity
+            android:name="com.spacetec.diagnostic.activities.TpmsActivity"
+            android:label="TPMS Functions"
+            android:parentActivityName="com.spacetec.diagnostic.MainActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.SpaceTec.TPMS" />
+        <activity
+            android:name="com.spacetec.diagnostic.activities.TpmsActivateActivity"
+            android:label="Activate TPMS Sensors"
+            android:parentActivityName="com.spacetec.diagnostic.activities.TpmsActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.spacetec.diagnostic.activities.TpmsProgramActivity"
+            android:label="Program TPMS Sensor"
+            android:parentActivityName="com.spacetec.diagnostic.activities.TpmsActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.spacetec.diagnostic.activities.TpmsDiagnosticsActivity"
+            android:label="TPMS Diagnostics"
+            android:parentActivityName="com.spacetec.diagnostic.activities.TpmsActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.spacetec.diagnostic.activities.TpmsHistoryActivity"
+            android:label="Pressure History"
+            android:parentActivityName="com.spacetec.diagnostic.activities.TpmsActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.spacetec.diagnostic.activities.TpmsSettingsActivity"
+            android:label="TPMS Alert Settings"
+            android:parentActivityName="com.spacetec.diagnostic.activities.TpmsActivity"
+            android:screenOrientation="portrait" />
+
+        <!-- Battery Report Activity -->
+        <activity
+            android:name="com.spacetec.diagnostic.activities.BatteryReportActivity"
+            android:exported="false"
+            android:label="Battery Report"
+            android:screenOrientation="portrait" />
+
+        <provider
+            android:name="androidx.startup.InitializationProvider"
+            android:authorities="com.spacetec.diagnostic.androidx-startup"
+            android:exported="false" >
+            <meta-data
+                android:name="androidx.work.WorkManagerInitializer"
+                android:value="androidx.startup" />
+            <meta-data
+                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+                android:value="androidx.startup" />
+            <meta-data
+                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+                android:value="androidx.startup" />
+            <meta-data
+                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+                android:value="androidx.startup" />
+        </provider>
+
+        <service
+            android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"
+            android:directBootAware="false"
+            android:enabled="@bool/enable_system_alarm_service_default"
+            android:exported="false" />
+        <service
+            android:name="androidx.work.impl.background.systemjob.SystemJobService"
+            android:directBootAware="false"
+            android:enabled="@bool/enable_system_job_service_default"
+            android:exported="true"
+            android:permission="android.permission.BIND_JOB_SERVICE" />
+        <service
+            android:name="androidx.work.impl.foreground.SystemForegroundService"
+            android:directBootAware="false"
+            android:enabled="@bool/enable_system_foreground_service_default"
+            android:exported="false" />
+
+        <receiver
+            android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+            android:directBootAware="false"
+            android:enabled="true"
+            android:exported="false" />
+        <receiver
+            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy"
+            android:directBootAware="false"
+            android:enabled="false"
+            android:exported="false" >
+            <intent-filter>
+                <action android:name="android.intent.action.ACTION_POWER_CONNECTED" />
+                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED" />
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy"
+            android:directBootAware="false"
+            android:enabled="false"
+            android:exported="false" >
+            <intent-filter>
+                <action android:name="android.intent.action.BATTERY_OKAY" />
+                <action android:name="android.intent.action.BATTERY_LOW" />
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy"
+            android:directBootAware="false"
+            android:enabled="false"
+            android:exported="false" >
+            <intent-filter>
+                <action android:name="android.intent.action.DEVICE_STORAGE_LOW" />
+                <action android:name="android.intent.action.DEVICE_STORAGE_OK" />
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy"
+            android:directBootAware="false"
+            android:enabled="false"
+            android:exported="false" >
+            <intent-filter>
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+            android:directBootAware="false"
+            android:enabled="false"
+            android:exported="false" >
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver"
+            android:directBootAware="false"
+            android:enabled="@bool/enable_system_alarm_service_default"
+            android:exported="false" >
+            <intent-filter>
+                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies" />
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+            android:directBootAware="false"
+            android:enabled="true"
+            android:exported="true"
+            android:permission="android.permission.DUMP" >
+            <intent-filter>
+                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
+            </intent-filter>
+        </receiver>
+
+        <uses-library
+            android:name="androidx.window.extensions"
+            android:required="false" />
+        <uses-library
+            android:name="androidx.window.sidecar"
+            android:required="false" />
+
+        <service
+            android:name="androidx.room.MultiInstanceInvalidationService"
+            android:directBootAware="true"
+            android:exported="false" />
+
+        <receiver
+            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+            android:directBootAware="false"
+            android:enabled="true"
+            android:exported="true"
+            android:permission="android.permission.DUMP" >
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+            </intent-filter>
+        </receiver>
+    </application>
+
+</manifest>

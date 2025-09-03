@@ -1,0 +1,15 @@
+{
+  "timestamp": "2025-07-15T20:50:45.700Z",
+  "file": "app/src/main/AndroidManifest.xml",
+  "results": [
+    {
+      "file": "app/src/main/AndroidManifest.xml",
+      "issues": [],
+      "metrics": {}
+    }
+  ],
+  "summary": {
+    "totalIssues": 0,
+    "criticalIssues": 0
+  }
+}

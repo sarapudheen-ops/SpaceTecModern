@@ -1,0 +1,175 @@
+{
+  "mcpServers": {
+    "memory-bank": {
+      "command": "memory-bank-mcp",
+      "args": [],
+      "env": {
+        "MEMORY_BANK_PATH": "./knowledge-memory",
+        "PROJECT_NAME": "SpaceTecModern",
+        "VALIDATION_MODE": "strict",
+        "REJECT_SIMULATED_DATA": "true"
+      }
+    },
+    "permamind": {
+      "command": "permamind",
+      "args": ["--port", "3001"],
+      "env": {
+        "NODE_ENV": "development",
+        "ARWEAVE_NETWORK": "local",
+        "ENFORCE_AUTHENTICITY": "true",
+        "BLOCK_MOCK_DATA": "true"
+      }
+    },
+    "filesystem": {
+      "command": "npx",
+      "args": ["@modelcontextprotocol/server-filesystem", "./app/src", "./assets", "./docs"],
+      "env": {
+        "ALLOWED_DIRECTORIES": "./app/src,./assets,./docs"
+      }
+    },
+    "sqlite": {
+      "command": "mcp-sqlite",
+      "args": ["--db-path", "./automotive-diagnostics.db"],
+      "env": {
+        "DATABASE_NAME": "automotive_diagnostics"
+      }
+    },
+    "knowledge-graph": {
+      "command": "knowledgegraph-mcp",
+      "args": ["--port", "3002"],
+      "env": {
+        "GRAPH_DB_PATH": "./knowledge-graph.db",
+        "DOMAIN": "automotive"
+      }
+    },
+    "git": {
+      "command": "npx",
+      "args": ["@cyanheads/git-mcp-server"],
+      "env": {
+        "REPO_PATH": "./"
+      }
+    },
+    "code-analysis": {
+      "command": "npx",
+      "args": [
+        "@modelcontextprotocol/server-code-analysis",
+        "--project-root", "./",
+        "--include-patterns", "**/*.java,**/*.kt,**/*.xml",
+        "--exclude-patterns", "**/build/**,**/generated/**"
+      ],
+      "env": {
+        "ANALYSIS_MODE": "deep",
+        "LANGUAGE": "java,kotlin",
+        "ERROR_DETECTION_LEVEL": "exhaustive",
+        "SCAN_INCOMPLETE_FEATURES": "true",
+        "MINUTE_ERROR_CHECK": "true",
+        "TIME_LIMIT": "unlimited",
+        "RECURSIVE_ANALYSIS": "true",
+        "BUILD_ERROR_ANALYSIS": "true",
+        "SYNTAX_ERROR_DETECTION": "true",
+        "AUTO_SUGGEST_FIXES": "true"
+      }
+    },
+    "debugger-bridge": {
+      "command": "npx",
+      "args": [
+        "@modelcontextprotocol/server-debugger",
+        "--port", "5005",
+        "--mode", "jdwp"
+      ],
+      "env": {
+        "DEBUG_MODE": "remote",
+        "TARGET_PROCESS": "com.spacetec.diagnostic"
+      }
+    },
+    "build-fixer": {
+      "command": "npx",
+      "args": [
+        "@modelcontextprotocol/server-build-fixer",
+        "--project-root", "./",
+        "--build-system", "gradle",
+        "--fix-mode", "aggressive"
+      ],
+      "env": {
+        "FIX_ALL_ERRORS": "true",
+        "SYNTAX_CHECK_FIRST": "true",
+        "VERIFY_FIXES": "true",
+        "MULTI_PASS_FIX": "true",
+        "MAX_FIX_ATTEMPTS": "10",
+        "GRADLE_HOME": "/opt/gradle",
+        "ANDROID_HOME": "/home/natta/Android/Sdk",
+        "JAVA_HOME": "/usr/lib/jvm/java-11-openjdk-amd64"
+      }
+    },
+    "debugger": {
+      "command": "npx",
+      "args": [
+        "@bloopai/debugger-mcp",
+        "--project-root", "./",
+        "--language", "java,kotlin",
+        "--debug-port", "5005"
+      ],
+      "env": {
+        "ANDROID_HOME": "/home/natta/Android/Sdk",
+        "JAVA_HOME": "/usr/lib/jvm/java-11-openjdk-amd64",
+        "DEBUG_MODE": "remote",
+        "BREAKPOINT_MANAGEMENT": "true",
+        "VARIABLE_INSPECTION": "true",
+        "STACK_TRACE_ANALYSIS": "true",
+        "MEMORY_DUMP": "true",
+        "THREAD_ANALYSIS": "true",
+        "EXCEPTION_BREAKPOINTS": "true",
+        "CONDITIONAL_BREAKPOINTS": "true",
+        "LOG_POINTS": "true",
+        "AUTO_ATTACH_ON_CRASH": "true",
+        "CRASH_DUMP_ANALYSIS": "true"
+      }
+    },
+    "postgres": {
+      "command": "npx",
+      "args": ["@modelcontextprotocol/server-postgres"],
+      "env": {
+        "PGHOST": "localhost",
+        "PGPORT": "5432",
+        "PGDATABASE": "spacetec_diagnostics",
+        "PGUSER": "spacetec",
+        "PGPASSWORD": "{{POSTGRES_PASSWORD}}",
+        "AUTOMOTIVE_SCHEMA": "true",
+        "DIAGNOSTIC_TABLES": "true"
+      }
+    },
+    "fetch-api": {
+      "command": "fetch-mcp",
+      "args": [],
+      "env": {
+        "TIMEOUT": "30000",
+        "MAX_REDIRECTS": "5",
+        "USER_AGENT": "SpaceTecModern/1.0",
+        "ACCEPT_LANGUAGE": "en-US,en;q=0.9",
+        "ENABLE_COOKIES": "true",
+        "ENABLE_CACHE": "true"
+      }
+    },
+    "ai-instructions": {
+      "command": "npx",
+      "args": [
+        "@modelcontextprotocol/server-instructions",
+        "--instructions-path", "./ai-instructions",
+        "--context", "automotive-diagnostics",
+        "--strict-mode", "true"
+      ],
+      "env": {
+        "PROJECT_NAME": "SpaceTecModern",
+        "DOMAIN": "automotive",
+        "INSTRUCTIONS_TYPE": "development",
+        "AI_RULES": "NO_SIMULATION,NO_FAKE_FEATURES,REAL_FIXES_ONLY,AUTHENTIC_IMPLEMENTATION,DEEP_ERROR_SCAN,COMPLETE_FEATURE_CHECK,FIX_ALL_BUILD_ERRORS,SYNTAX_CHECK_REQUIRED,VERIFY_FIX_CORRECTNESS",
+        "STRICT_VALIDATION": "true",
+        "FORBID_MOCKING": "true",
+        "SCAN_MODE": "EXHAUSTIVE",
+        "ERROR_DETECTION": "FULL_DEPTH",
+        "TIME_CONSTRAINT": "NONE",
+        "THOROUGHNESS": "MAXIMUM"
+      }
+    }
+  }
+}

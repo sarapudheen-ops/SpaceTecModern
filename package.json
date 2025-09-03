@@ -1,0 +1,43 @@
+{
+  "name": "spacetec-modern-mcp",
+  "version": "1.0.0",
+  "description": "MCP servers for SpaceTec Modern automotive diagnostics project",
+  "private": true,
+  "scripts": {
+    "setup": "npm install",
+    "start-memory-bank": "memory-bank-mcp",
+    "start-filesystem": "npx @modelcontextprotocol/server-filesystem ./app/src ./assets ./docs",
+    "start-git": "npx @cyanheads/git-mcp-server",
+    "start-github": "npx @coretext-ai/github-mcp-server",
+    "start-playwright": "npx @playwright/mcp",
+    "start-debugger": "npx @bloopai/debugger-mcp",
+    "start-postgres": "npx @modelcontextprotocol/server-postgres",
+    "start-puppeteer": "npx puppeteer-mcp-server",
+    "start-brave-search": "npx brave-search-mcp",
+    "start-fetch": "npx fetch-mcp",
+    "start-cloudflare": "npx @cloudflare/mcp-server-cloudflare",
+    "start-all": "npm-run-all --parallel start-*"
+  },
+  "dependencies": {
+    "@bloopai/debugger-mcp": "^0.0.16",
+    "@coretext-ai/github-mcp-server": "^1.0.0",
+    "@cyanheads/git-mcp-server": "latest",
+    "@modelcontextprotocol/sdk": "^1.16.0",
+    "@modelcontextprotocol/server-filesystem": "^2025.7.1",
+    "@modelcontextprotocol/server-memory": "^2025.4.25",
+    "@modelcontextprotocol/server-sequential-thinking": "^2025.7.1",
+    "@playwright/mcp": "^0.0.31",
+    "chokidar": "^4.0.3",
+    "mcp-sqlite": "latest",
+    "memory-bank-mcp": "latest",
+    "rdw-mcp-server": "^2.2.0"
+  },
+  "devDependencies": {
+    "@cloudflare/mcp-server-cloudflare": "^0.2.0",
+    "@modelcontextprotocol/server-postgres": "^0.6.2",
+    "brave-search-mcp": "^0.8.0",
+    "fetch-mcp": "^0.0.5",
+    "npm-run-all": "^4.1.5",
+    "puppeteer-mcp-server": "^0.7.2"
+  }
+}

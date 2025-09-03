@@ -1,0 +1,60 @@
+---
+name: SpaceTecModern Code Analysis
+commands:
+  - name: "🔍 Check All Code"
+    command: "./code-analysis.sh check"
+    description: "Run all code analysis tools (Detekt, ktlint, Android Lint)"
+    
+  - name: "🔧 Auto-fix Code Issues"
+    command: "./code-analysis.sh fix"
+    description: "Auto-fix all fixable code style and quality issues"
+    
+  - name: "📊 Run Detekt Analysis"
+    command: "./code-analysis.sh detekt"
+    description: "Run Detekt static code analysis"
+    
+  - name: "✨ Format Code with ktlint"
+    command: "./code-analysis.sh ktlint-format"
+    description: "Format all Kotlin code according to ktlint rules"
+    
+  - name: "📋 Generate Detekt Baseline"
+    command: "./code-analysis.sh baseline"
+    description: "Generate a baseline file to suppress existing Detekt issues"
+
+---
+name: SpaceTecModern Build & Test
+commands:
+  - name: "🏗️ Build Debug APK"
+    command: "./gradlew assembleDebug"
+    description: "Build debug version of the app"
+    
+  - name: "🚀 Build Release APK"
+    command: "./gradlew assembleRelease"
+    description: "Build release version of the app"
+    
+  - name: "🧪 Run Unit Tests"
+    command: "./gradlew test"
+    description: "Run all unit tests"
+    
+  - name: "🧹 Clean Build"
+    command: "./gradlew clean"
+    description: "Clean build directories"
+    
+  - name: "📦 Build & Install Debug"
+    command: "./gradlew installDebug"
+    description: "Build and install debug APK on connected device"
+
+---
+name: SpaceTecModern Quick Actions
+commands:
+  - name: "📝 Open Detekt Report"
+    command: "xdg-open app/build/reports/detekt/detekt.html 2>/dev/null || open app/build/reports/detekt/detekt.html"
+    description: "Open Detekt HTML report in browser"
+    
+  - name: "📄 Open Lint Report"
+    command: "xdg-open app/build/reports/lint-results.html 2>/dev/null || open app/build/reports/lint-results.html"
+    description: "Open Android Lint HTML report in browser"
+    
+  - name: "🔄 Sync Gradle"
+    command: "./gradlew --refresh-dependencies"
+    description: "Sync project with Gradle files"

@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<car language="en">CumminsQuickserve</car>
+	<car language="cn">CumminsQuickserve</car>
+	<address>https://quickserve.cummins.com/cola2/login/index.html</address>
+	<version>V2.00.13</version>
+	<date>2019.04.18</date>
+</root>

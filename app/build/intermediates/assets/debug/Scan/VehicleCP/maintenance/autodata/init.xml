@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<car language="en">autodata</car>
+	<car language="cn">autodata</car>
+	<address>https://www.jdpower.com/business/automotive</address>
+	<version>V2.00.14</version>
+	<date>2023.03.25</date>
+</root>

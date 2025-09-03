@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+<!-- 文件必须存为UTF-8格式 -->
+	<All language="en">All</All>
+	<All language="cn">全部</All>
+  	<All language="hk">全部</All>
+	<All language="es">Todo</All>
+	<All language="fr">Tout</All>
+	<All language="de">Alle</All>
+	<All language="ru">Все марки</All>
+	<All language="it">Tutti</All>
+	<All language="jp">すべて</All>
+	<All language="kr">전체</All>
+	<All language="nl">Alles</All>
+	<All language="pl">Wszystkie</All>
+	<All language="pt">Tudo</All>
+	<All language="se">Alla</All>
+	<All language="tr">Tümü</All>
+    <All language="vi">Tất cả</All>
+	<History language="en">History</History>
+	<History language="cn">历史</History>
+	<History language="hk">歷史</History>
+	<History language="es">Historia</History>
+	<History language="fr">Histor.</History>
+	<History language="de">Historie</History>
+	<History language="ru">Storico</History>
+	<History language="it">Storia</History>
+	<History language="jp">履歴</History>
+	<History language="kr">이력</History>
+	<History language="nl">Historie</History>
+	<History language="pl">Historia</History>
+	<History language="pt">História</History>
+	<History language="se">Historik</History>
+	<History language="tr">Geçmiş</History>
+    <History language="vi">Lịch sử</History>
+	<!-- 配置要显示的周系及显示的顺序 -->
+	<AllArea>USA,Europe,Asia,Domestic</AllArea>
+</root>

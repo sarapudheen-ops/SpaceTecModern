@@ -1,0 +1,200 @@
+> Task :app:runKtlintCheckOverAndroidTestDebugSourceSet NO-SOURCE
+Skipping task ':app:runKtlintCheckOverAndroidTestDebugSourceSet' as it has no source files and no previous output files.
+Resolve mutations for :app:ktlintAndroidTestDebugSourceSetCheck (Thread[included builds,5,main]) started.
+:app:ktlintAndroidTestDebugSourceSetCheck (Thread[included builds,5,main]) started.
+
+> Task :app:ktlintAndroidTestDebugSourceSetCheck SKIPPED
+Skipping task ':app:ktlintAndroidTestDebugSourceSetCheck' as task onlyIf 'Task satisfies onlyIf spec' is false.
+Resolve mutations for :app:runKtlintCheckOverAndroidTestReleaseSourceSet (Thread[included builds,5,main]) started.
+:app:runKtlintCheckOverAndroidTestReleaseSourceSet (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :app:runKtlintCheckOverAndroidTestReleaseSourceSet NO-SOURCE
+Skipping task ':app:runKtlintCheckOverAndroidTestReleaseSourceSet' as it has no source files and no previous output files.
+Resolve mutations for :app:ktlintAndroidTestReleaseSourceSetCheck (Thread[included builds,5,main]) started.
+:app:ktlintAndroidTestReleaseSourceSetCheck (Thread[included builds,5,main]) started.
+
+> Task :app:ktlintAndroidTestReleaseSourceSetCheck SKIPPED
+Skipping task ':app:ktlintAndroidTestReleaseSourceSetCheck' as task onlyIf 'Task satisfies onlyIf spec' is false.
+Resolve mutations for :app:runKtlintCheckOverAndroidTestSourceSet (Thread[included builds,5,main]) started.
+:app:runKtlintCheckOverAndroidTestSourceSet (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :app:runKtlintCheckOverAndroidTestSourceSet FROM-CACHE
+Build cache key for task ':app:runKtlintCheckOverAndroidTestSourceSet' is b36735c5bb318483787f8bb6b47a03d8
+Task ':app:runKtlintCheckOverAndroidTestSourceSet' is not up-to-date because:
+  Output property 'discoveredErrors$ktlint_gradle' file /home/default/Documents/SpaceTecModern/app/build/intermediates/ktLint/runKtlintCheckOverAndroidTestSourceSet_errors.bin has been removed.
+Loaded cache entry for task ':app:runKtlintCheckOverAndroidTestSourceSet' with cache key b36735c5bb318483787f8bb6b47a03d8
+Resolve mutations for :app:ktlintAndroidTestSourceSetCheck (Thread[Execution worker Thread 3,5,main]) started.
+:app:ktlintAndroidTestSourceSetCheck (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :app:ktlintAndroidTestSourceSetCheck FROM-CACHE
+Build cache key for task ':app:ktlintAndroidTestSourceSetCheck' is 7f0484c9946b7fc9d5f728956181abed
+Task ':app:ktlintAndroidTestSourceSetCheck' is not up-to-date because:
+  Output property 'reportsOutputDirectory' file /home/default/Documents/SpaceTecModern/app/build/reports/ktlint/ktlintAndroidTestSourceSetCheck has been removed.
+  Output property 'reportsOutputDirectory' file /home/default/Documents/SpaceTecModern/app/build/reports/ktlint/ktlintAndroidTestSourceSetCheck/ktlintAndroidTestSourceSetCheck.txt has been removed.
+Loaded cache entry for task ':app:ktlintAndroidTestSourceSetCheck' with cache key 7f0484c9946b7fc9d5f728956181abed
+Resolve mutations for :app:runKtlintCheckOverDebugSourceSet (Thread[included builds,5,main]) started.
+:app:runKtlintCheckOverDebugSourceSet (Thread[included builds,5,main]) started.
+
+> Task :app:runKtlintCheckOverDebugSourceSet NO-SOURCE
+Skipping task ':app:runKtlintCheckOverDebugSourceSet' as it has no source files and no previous output files.
+Resolve mutations for :app:ktlintDebugSourceSetCheck (Thread[Execution worker Thread 3,5,main]) started.
+:app:ktlintDebugSourceSetCheck (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :app:ktlintDebugSourceSetCheck SKIPPED
+Skipping task ':app:ktlintDebugSourceSetCheck' as task onlyIf 'Task satisfies onlyIf spec' is false.
+Resolve mutations for :app:runKtlintCheckOverKotlinScripts (Thread[Execution worker Thread 3,5,main]) started.
+:app:runKtlintCheckOverKotlinScripts (Thread[included builds,5,main]) started.
+
+> Task :app:runKtlintCheckOverKotlinScripts NO-SOURCE
+Skipping task ':app:runKtlintCheckOverKotlinScripts' as it has no source files and no previous output files.
+Resolve mutations for :app:ktlintKotlinScriptCheck (Thread[Execution worker Thread 3,5,main]) started.
+:app:ktlintKotlinScriptCheck (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :app:ktlintKotlinScriptCheck SKIPPED
+Skipping task ':app:ktlintKotlinScriptCheck' as task onlyIf 'Task satisfies onlyIf spec' is false.
+Resolve mutations for :app:runKtlintCheckOverMainSourceSet (Thread[included builds,5,main]) started.
+:app:runKtlintCheckOverMainSourceSet (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :app:runKtlintCheckOverMainSourceSet FROM-CACHE
+Build cache key for task ':app:runKtlintCheckOverMainSourceSet' is f8a262ea1136526d9ed6f55652ff4f6c
+Task ':app:runKtlintCheckOverMainSourceSet' is not up-to-date because:
+  Output property 'discoveredErrors$ktlint_gradle' file /home/default/Documents/SpaceTecModern/app/build/intermediates/ktLint/runKtlintCheckOverMainSourceSet_errors.bin has been removed.
+Loaded cache entry for task ':app:runKtlintCheckOverMainSourceSet' with cache key f8a262ea1136526d9ed6f55652ff4f6c
+Resolve mutations for :app:ktlintMainSourceSetCheck (Thread[Execution worker Thread 3,5,main]) started.
+:app:ktlintMainSourceSetCheck (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :app:ktlintMainSourceSetCheck FROM-CACHE
+Build cache key for task ':app:ktlintMainSourceSetCheck' is 4c6ba2e5c24d1ee170e0532423f8f236
+Task ':app:ktlintMainSourceSetCheck' is not up-to-date because:
+  Output property 'reportsOutputDirectory' file /home/default/Documents/SpaceTecModern/app/build/reports/ktlint/ktlintMainSourceSetCheck has been removed.
+  Output property 'reportsOutputDirectory' file /home/default/Documents/SpaceTecModern/app/build/reports/ktlint/ktlintMainSourceSetCheck/ktlintMainSourceSetCheck.txt has been removed.
+Loaded cache entry for task ':app:ktlintMainSourceSetCheck' with cache key 4c6ba2e5c24d1ee170e0532423f8f236
+Resolve mutations for :app:runKtlintCheckOverReleaseSourceSet (Thread[included builds,5,main]) started.
+:app:runKtlintCheckOverReleaseSourceSet (Thread[included builds,5,main]) started.
+
+> Task :app:runKtlintCheckOverReleaseSourceSet NO-SOURCE
+Skipping task ':app:runKtlintCheckOverReleaseSourceSet' as it has no source files and no previous output files.
+Resolve mutations for :app:ktlintReleaseSourceSetCheck (Thread[included builds,5,main]) started.
+:app:ktlintReleaseSourceSetCheck (Thread[included builds,5,main]) started.
+
+> Task :app:ktlintReleaseSourceSetCheck SKIPPED
+Skipping task ':app:ktlintReleaseSourceSetCheck' as task onlyIf 'Task satisfies onlyIf spec' is false.
+Resolve mutations for :app:runKtlintCheckOverTestDebugSourceSet (Thread[included builds,5,main]) started.
+:app:runKtlintCheckOverTestDebugSourceSet (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :app:runKtlintCheckOverTestDebugSourceSet NO-SOURCE
+Skipping task ':app:runKtlintCheckOverTestDebugSourceSet' as it has no source files and no previous output files.
+Resolve mutations for :app:ktlintTestDebugSourceSetCheck (Thread[Execution worker Thread 3,5,main]) started.
+:app:ktlintTestDebugSourceSetCheck (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :app:ktlintTestDebugSourceSetCheck SKIPPED
+Skipping task ':app:ktlintTestDebugSourceSetCheck' as task onlyIf 'Task satisfies onlyIf spec' is false.
+Resolve mutations for :app:runKtlintCheckOverTestFixturesDebugSourceSet (Thread[Execution worker Thread 3,5,main]) started.
+:app:runKtlintCheckOverTestFixturesDebugSourceSet (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :app:runKtlintCheckOverTestFixturesDebugSourceSet NO-SOURCE
+Skipping task ':app:runKtlintCheckOverTestFixturesDebugSourceSet' as it has no source files and no previous output files.
+Resolve mutations for :app:ktlintTestFixturesDebugSourceSetCheck (Thread[included builds,5,main]) started.
+:app:ktlintTestFixturesDebugSourceSetCheck (Thread[included builds,5,main]) started.
+
+> Task :app:ktlintTestFixturesDebugSourceSetCheck SKIPPED
+Skipping task ':app:ktlintTestFixturesDebugSourceSetCheck' as task onlyIf 'Task satisfies onlyIf spec' is false.
+Resolve mutations for :app:runKtlintCheckOverTestFixturesReleaseSourceSet (Thread[included builds,5,main]) started.
+:app:runKtlintCheckOverTestFixturesReleaseSourceSet (Thread[included builds,5,main]) started.
+
+> Task :app:runKtlintCheckOverTestFixturesReleaseSourceSet NO-SOURCE
+Skipping task ':app:runKtlintCheckOverTestFixturesReleaseSourceSet' as it has no source files and no previous output files.
+Resolve mutations for :app:ktlintTestFixturesReleaseSourceSetCheck (Thread[included builds,5,main]) started.
+:app:ktlintTestFixturesReleaseSourceSetCheck (Thread[included builds,5,main]) started.
+
+> Task :app:ktlintTestFixturesReleaseSourceSetCheck SKIPPED
+Skipping task ':app:ktlintTestFixturesReleaseSourceSetCheck' as task onlyIf 'Task satisfies onlyIf spec' is false.
+Resolve mutations for :app:runKtlintCheckOverTestFixturesSourceSet (Thread[included builds,5,main]) started.
+:app:runKtlintCheckOverTestFixturesSourceSet (Thread[included builds,5,main]) started.
+
+> Task :app:runKtlintCheckOverTestFixturesSourceSet NO-SOURCE
+Skipping task ':app:runKtlintCheckOverTestFixturesSourceSet' as it has no source files and no previous output files.
+Resolve mutations for :app:ktlintTestFixturesSourceSetCheck (Thread[included builds,5,main]) started.
+:app:ktlintTestFixturesSourceSetCheck (Thread[included builds,5,main]) started.
+
+> Task :app:ktlintTestFixturesSourceSetCheck SKIPPED
+Skipping task ':app:ktlintTestFixturesSourceSetCheck' as task onlyIf 'Task satisfies onlyIf spec' is false.
+Resolve mutations for :app:runKtlintCheckOverTestReleaseSourceSet (Thread[included builds,5,main]) started.
+:app:runKtlintCheckOverTestReleaseSourceSet (Thread[included builds,5,main]) started.
+
+> Task :app:runKtlintCheckOverTestReleaseSourceSet NO-SOURCE
+Skipping task ':app:runKtlintCheckOverTestReleaseSourceSet' as it has no source files and no previous output files.
+Resolve mutations for :app:ktlintTestReleaseSourceSetCheck (Thread[included builds,5,main]) started.
+:app:ktlintTestReleaseSourceSetCheck (Thread[included builds,5,main]) started.
+
+> Task :app:ktlintTestReleaseSourceSetCheck SKIPPED
+Skipping task ':app:ktlintTestReleaseSourceSetCheck' as task onlyIf 'Task satisfies onlyIf spec' is false.
+Resolve mutations for :app:runKtlintCheckOverTestSourceSet (Thread[included builds,5,main]) started.
+:app:runKtlintCheckOverTestSourceSet (Thread[included builds,5,main]) started.
+
+> Task :app:runKtlintCheckOverTestSourceSet FROM-CACHE
+Build cache key for task ':app:runKtlintCheckOverTestSourceSet' is 1360c8fd949b006238194da3ffece301
+Task ':app:runKtlintCheckOverTestSourceSet' is not up-to-date because:
+  Output property 'discoveredErrors$ktlint_gradle' file /home/default/Documents/SpaceTecModern/app/build/intermediates/ktLint/runKtlintCheckOverTestSourceSet_errors.bin has been removed.
+Loaded cache entry for task ':app:runKtlintCheckOverTestSourceSet' with cache key 1360c8fd949b006238194da3ffece301
+Resolve mutations for :app:ktlintTestSourceSetCheck (Thread[included builds,5,main]) started.
+:app:ktlintTestSourceSetCheck (Thread[included builds,5,main]) started.
+
+> Task :app:ktlintTestSourceSetCheck FROM-CACHE
+Build cache key for task ':app:ktlintTestSourceSetCheck' is 894a46e3e66393d54c461d132396d193
+Task ':app:ktlintTestSourceSetCheck' is not up-to-date because:
+  Output property 'reportsOutputDirectory' file /home/default/Documents/SpaceTecModern/app/build/reports/ktlint/ktlintTestSourceSetCheck has been removed.
+  Output property 'reportsOutputDirectory' file /home/default/Documents/SpaceTecModern/app/build/reports/ktlint/ktlintTestSourceSetCheck/ktlintTestSourceSetCheck.txt has been removed.
+Loaded cache entry for task ':app:ktlintTestSourceSetCheck' with cache key 894a46e3e66393d54c461d132396d193
+Resolve mutations for :app:preDebugAndroidTestBuild (Thread[Execution worker Thread 3,5,main]) started.
+:app:preDebugAndroidTestBuild (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :app:preDebugAndroidTestBuild SKIPPED
+Skipping task ':app:preDebugAndroidTestBuild' as task onlyIf 'Task is enabled' is false.
+Resolve mutations for :app:generateDebugAndroidTestResValues (Thread[Execution worker Thread 3,5,main]) started.
+:app:generateDebugAndroidTestResValues (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :app:generateDebugAndroidTestResValues FROM-CACHE
+Build cache key for task ':app:generateDebugAndroidTestResValues' is 9378b7705712f51df3c19705e734b889
+Task ':app:generateDebugAndroidTestResValues' is not up-to-date because:
+  Output property 'outputDirectory' file /home/default/Documents/SpaceTecModern/app/build/generated/res/resValues/androidTest/debug has been removed.
+Loaded cache entry for task ':app:generateDebugAndroidTestResValues' with cache key 9378b7705712f51df3c19705e734b889
+Resolve mutations for :app:preDebugUnitTestBuild (Thread[Execution worker Thread 3,5,main]) started.
+:app:preDebugUnitTestBuild (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+Skipping task ':app:preDebugUnitTestBuild' as it has no actions.
+Resolve mutations for :app:javaPreCompileDebugUnitTest (Thread[Execution worker Thread 3,5,main]) started.
+:app:javaPreCompileDebugUnitTest (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :app:javaPreCompileDebugUnitTest FROM-CACHE
+Build cache key for task ':app:javaPreCompileDebugUnitTest' is 96d8732e4fd67573814cdc40bf62caef
+Task ':app:javaPreCompileDebugUnitTest' is not up-to-date because:
+  Output property 'annotationProcessorListFile' file /home/default/Documents/SpaceTecModern/app/build/intermediates/annotation_processor_list/debugUnitTest/annotationProcessors.json has been removed.
+Loaded cache entry for task ':app:javaPreCompileDebugUnitTest' with cache key 96d8732e4fd67573814cdc40bf62caef
+Resolve mutations for :app:preReleaseUnitTestBuild (Thread[included builds,5,main]) started.
+:app:preReleaseUnitTestBuild (Thread[included builds,5,main]) started.
+
+> Task :app:preReleaseUnitTestBuild UP-TO-DATE
+Skipping task ':app:preReleaseUnitTestBuild' as it has no actions.
+Resolve mutations for :app:javaPreCompileReleaseUnitTest (Thread[included builds,5,main]) started.
+:app:javaPreCompileReleaseUnitTest (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :app:javaPreCompileReleaseUnitTest FROM-CACHE
+Build cache key for task ':app:javaPreCompileReleaseUnitTest' is 96d8732e4fd67573814cdc40bf62caef
+Task ':app:javaPreCompileReleaseUnitTest' is not up-to-date because:
+  Output property 'annotationProcessorListFile' file /home/default/Documents/SpaceTecModern/app/build/intermediates/annotation_processor_list/releaseUnitTest/annotationProcessors.json has been removed.
+Loaded cache entry for task ':app:javaPreCompileReleaseUnitTest' with cache key 96d8732e4fd67573814cdc40bf62caef
+
+> Task :app:kaptGenerateStubsDebugKotlin
+
+> Task :app:kaptGenerateStubsDebugKotlin FAILED
+
+> Task :app:kaptGenerateStubsReleaseKotlin FAILED
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.5/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+78 actionable tasks: 31 executed, 47 from cache

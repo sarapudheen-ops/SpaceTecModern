@@ -1,0 +1,318 @@
+{
+  "mcpServers": {
+    "memory-bank": {
+      "command": "memory-bank-mcp",
+      "args": [],
+      "env": {
+        "MEMORY_BANK_PATH": "./knowledge-memory",
+        "PROJECT_NAME": "SpaceTecModern",
+        "VALIDATION_MODE": "strict",
+        "REJECT_SIMULATED_DATA": "true"
+      }
+    },
+    "permamind": {
+      "command": "permamind",
+      "args": ["--port", "3001"],
+      "env": {
+        "NODE_ENV": "development",
+        "ARWEAVE_NETWORK": "local",
+        "ENFORCE_AUTHENTICITY": "true",
+        "BLOCK_MOCK_DATA": "true"
+      }
+    },
+    "filesystem": {
+      "command": "@modelcontextprotocol/server-filesystem",
+      "args": [],
+      "env": {
+        "ALLOWED_DIRECTORIES": "./app/src,./assets,./docs"
+      }
+    },
+    "sqlite": {
+      "command": "mcp-sqlite",
+      "args": ["--db-path", "./automotive-diagnostics.db"],
+      "env": {
+        "DATABASE_NAME": "automotive_diagnostics"
+      }
+    },
+    "knowledge-graph": {
+      "command": "knowledgegraph-mcp",
+      "args": ["--port", "3002"],
+      "env": {
+        "GRAPH_DB_PATH": "./knowledge-graph.db",
+        "DOMAIN": "automotive"
+      }
+    },
+    "git": {
+      "command": "@cyanheads/git-mcp-server",
+      "args": [],
+      "env": {
+        "REPO_PATH": "./"
+      }
+    },
+    "code-analysis": {
+      "command": "@modelcontextprotocol/server-code-analysis",
+      "args": [
+        "--project-root", "./",
+        "--include-patterns", "**/*.java,**/*.kt,**/*.xml",
+        "--exclude-patterns", "**/build/**,**/generated/**"
+      ],
+      "env": {
+        "ANALYSIS_MODE": "deep",
+        "LANGUAGE": "java,kotlin",
+        "ERROR_DETECTION_LEVEL": "exhaustive",
+        "SCAN_INCOMPLETE_FEATURES": "true",
+        "MINUTE_ERROR_CHECK": "true",
+        "TIME_LIMIT": "unlimited",
+        "RECURSIVE_ANALYSIS": "true",
+        "BUILD_ERROR_ANALYSIS": "true",
+        "SYNTAX_ERROR_DETECTION": "true",
+        "AUTO_SUGGEST_FIXES": "true"
+      }
+    },
+    "android-lint": {
+      "command": "android-lint-mcp",
+      "args": [
+        "--project-path", "./app",
+        "--lint-checks", "all"
+      ],
+      "env": {
+        "ANDROID_HOME": "/home/natta/Android/Sdk",
+        "GRADLE_HOME": "/opt/gradle",
+        "LINT_SEVERITY": "warning",
+        "CHECK_ALL_WARNINGS": "true",
+        "ABORT_ON_ERROR": "false",
+        "FULL_ANALYSIS": "true"
+      }
+    },
+    "debugger-bridge": {
+      "command": "@modelcontextprotocol/server-debugger",
+      "args": [
+        "--port", "5005",
+        "--mode", "jdwp"
+      ],
+      "env": {
+        "DEBUG_MODE": "remote",
+        "TARGET_PROCESS": "com.spacetec.diagnostic"
+      }
+    },
+    "sonarqube": {
+      "command": "sonarqube-mcp",
+      "args": [
+        "--project-key", "spacetec-modern",
+        "--sources", "./app/src"
+      ],
+      "env": {
+        "SONAR_HOST_URL": "http://localhost:9000",
+        "SONAR_TOKEN": "{{SONAR_TOKEN}}"
+      }
+    },
+    "dependency-analyzer": {
+      "command": "dependency-check-mcp",
+      "args": [
+        "--project", "SpaceTecModern",
+        "--scan", "./"
+      ],
+      "env": {
+        "CHECK_VULNERABILITIES": "true",
+        "OUTPUT_FORMAT": "json"
+      }
+    },
+    "logcat-analyzer": {
+      "command": "android-logcat-mcp",
+      "args": [
+        "--package", "com.spacetec.diagnostic",
+        "--log-level", "DEBUG"
+      ],
+      "env": {
+        "ADB_PATH": "/home/natta/Android/Sdk/platform-tools/adb",
+      "FILTER_TAGS": "SpaceTec,OBD,ADAS,J2534"
+      }
+    },
+    "ai-instructions": {
+      "command": "@modelcontextprotocol/server-instructions",
+      "args": [
+        "--instructions-path", "./ai-instructions",
+        "--context", "automotive-diagnostics",
+        "--strict-mode", "true"
+      ],
+      "env": {
+        "PROJECT_NAME": "SpaceTecModern",
+        "DOMAIN": "automotive",
+        "INSTRUCTIONS_TYPE": "development",
+        "GUIDELINES_PATH": "./ai-instructions/guidelines.json",
+        "CONSTRAINTS_PATH": "./ai-instructions/constraints.json",
+        "BEST_PRACTICES_PATH": "./ai-instructions/best-practices.json",
+        "AI_RULES": "NO_SIMULATION,NO_FAKE_FEATURES,REAL_FIXES_ONLY,AUTHENTIC_IMPLEMENTATION,DEEP_ERROR_SCAN,COMPLETE_FEATURE_CHECK,FIX_ALL_BUILD_ERRORS,SYNTAX_CHECK_REQUIRED,VERIFY_FIX_CORRECTNESS",
+        "STRICT_VALIDATION": "true",
+        "FORBID_MOCKING": "true",
+        "SCAN_MODE": "EXHAUSTIVE",
+        "ERROR_DETECTION": "FULL_DEPTH",
+        "TIME_CONSTRAINT": "NONE",
+        "THOROUGHNESS": "MAXIMUM",
+        "INCOMPLETE_FEATURE_CHECK": "true",
+        "MINUTE_ERROR_DETECTION": "true",
+        "BUILD_ERROR_FIX_MODE": "COMPLETE",
+        "SYNTAX_VALIDATION": "STRICT",
+        "FIX_VERIFICATION": "MULTI_PASS",
+        "AUTO_FIX_BUILD_ERRORS": "true",
+        "RECHECK_AFTER_FIX": "true",
+        "COMPILATION_ERROR_PRIORITY": "HIGHEST"
+      }
+    },
+    "build-fixer": {
+      "command": "@modelcontextprotocol/server-build-fixer",
+      "args": [
+        "--project-root", "./",
+        "--build-system", "gradle",
+        "--fix-mode", "aggressive"
+      ],
+      "env": {
+        "FIX_ALL_ERRORS": "true",
+        "SYNTAX_CHECK_FIRST": "true",
+        "VERIFY_FIXES": "true",
+        "MULTI_PASS_FIX": "true",
+        "MAX_FIX_ATTEMPTS": "10",
+        "GRADLE_HOME": "/opt/gradle",
+        "ANDROID_HOME": "/home/natta/Android/Sdk",
+        "JAVA_HOME": "/usr/lib/jvm/java-11-openjdk-amd64"
+      }
+    },
+    "github": {
+      "command": "@coretext-ai/github-mcp-server",
+      "args": [
+        "--repo", "SpaceTecModern",
+        "--owner", "spacetec"
+      ],
+      "env": {
+        "GITHUB_TOKEN": "{{GITHUB_TOKEN}}",
+        "TRACK_ISSUES": "true",
+        "TRACK_PULL_REQUESTS": "true",
+        "CODE_REVIEW_INTEGRATION": "true",
+        "ERROR_TRACKING": "true",
+        "AUTO_CREATE_ISSUES_FOR_ERRORS": "true"
+      }
+    },
+    "playwright-testing": {
+      "command": "@playwright/mcp",
+      "args": [
+        "--project-root", "./app",
+        "--test-dir", "./app/src/androidTest",
+        "--config", "./playwright.config.js"
+      ],
+      "env": {
+        "ANDROID_HOME": "/home/natta/Android/Sdk",
+        "TEST_MODE": "android",
+        "DEVICE_TYPE": "emulator",
+        "ERROR_SCREENSHOT": "true",
+        "VIDEO_ON_FAILURE": "true",
+        "TRACE_ON_FAILURE": "true",
+        "MAX_RETRIES": "3",
+        "PARALLEL_TESTS": "4"
+      }
+    },
+    "debugger": {
+      "command": "@bloopai/debugger-mcp",
+      "args": [
+        "--project-root", "./",
+        "--language", "java,kotlin",
+        "--debug-port", "5005"
+      ],
+      "env": {
+        "ANDROID_HOME": "/home/natta/Android/Sdk",
+        "JAVA_HOME": "/usr/lib/jvm/java-11-openjdk-amd64",
+        "DEBUG_MODE": "remote",
+        "BREAKPOINT_MANAGEMENT": "true",
+        "VARIABLE_INSPECTION": "true",
+        "STACK_TRACE_ANALYSIS": "true",
+        "MEMORY_DUMP": "true",
+        "THREAD_ANALYSIS": "true",
+        "EXCEPTION_BREAKPOINTS": "true",
+        "CONDITIONAL_BREAKPOINTS": "true",
+        "LOG_POINTS": "true",
+        "AUTO_ATTACH_ON_CRASH": "true",
+        "CRASH_DUMP_ANALYSIS": "true"
+      }
+    },
+    "postgres": {
+      "command": "@modelcontextprotocol/server-postgres",
+      "args": [],
+      "env": {
+        "PGHOST": "localhost",
+        "PGPORT": "5432",
+        "PGDATABASE": "spacetec_diagnostics",
+        "PGUSER": "spacetec",
+        "PGPASSWORD": "{{POSTGRES_PASSWORD}}",
+        "AUTOMOTIVE_SCHEMA": "true",
+        "DIAGNOSTIC_TABLES": "true"
+      }
+    },
+    "puppeteer-web-scraper": {
+      "command": "puppeteer-mcp-server",
+      "args": [],
+      "env": {
+        "HEADLESS": "true",
+        "VIEWPORT_WIDTH": "1920",
+        "VIEWPORT_HEIGHT": "1080",
+        "USER_AGENT": "SpaceTecModern/1.0",
+        "TIMEOUT": "30000",
+        "SCREENSHOT_PATH": "./screenshots",
+        "ENABLE_STEALTH": "true"
+      }
+    },
+    "brave-search": {
+      "command": "brave-search-mcp",
+      "args": [],
+      "env": {
+        "BRAVE_API_KEY": "{{BRAVE_API_KEY}}",
+        "SEARCH_COUNTRY": "US",
+        "SAFE_SEARCH": "moderate",
+        "RESULT_COUNT": "10",
+        "FRESHNESS": "month"
+      }
+    },
+    "fetch-api": {
+      "command": "fetch-mcp",
+      "args": [],
+      "env": {
+        "TIMEOUT": "30000",
+        "MAX_REDIRECTS": "5",
+        "USER_AGENT": "SpaceTecModern/1.0",
+        "ACCEPT_LANGUAGE": "en-US,en;q=0.9",
+        "ENABLE_COOKIES": "true",
+        "ENABLE_CACHE": "true"
+      }
+    },
+    "cloudflare": {
+      "command": "@cloudflare/mcp-server-cloudflare",
+      "args": [],
+      "env": {
+        "CLOUDFLARE_API_TOKEN": "{{CLOUDFLARE_API_TOKEN}}",
+        "CLOUDFLARE_ACCOUNT_ID": "{{CLOUDFLARE_ACCOUNT_ID}}",
+        "ENABLE_WORKERS": "true",
+        "ENABLE_KV": "true",
+        "ENABLE_D1": "true",
+        "ENABLE_R2": "true",
+        "ENABLE_ANALYTICS": "true"
+      }
+    }
+  },
+  "knowledgeConfig": {
+    "domains": [
+      "automotive_diagnostics",
+      "obd_protocols",
+      "j2534_communication",
+      "adas_systems",
+      "vehicle_networks",
+      "diagnostic_trouble_codes",
+      "odis_integration"
+    ],
+    "dataSourcePaths": [
+      "app/src/main/assets/diagnostic_features.json",
+      "app/src/main/assets/diagnostic_session_manager.json",
+      "app/src/main/assets/odi_configurations/",
+      "app/src/main/assets/Scan/Config/",
+      "OBD11_Integration_Documentation.md",
+      "ODIS_Engineering_Integration_Guide.md"
+    ]
+  }
+}

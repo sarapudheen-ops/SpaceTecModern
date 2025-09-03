@@ -1,0 +1,32 @@
+# Build directories
+app/build/
+build/
+.gradle/
+app/.cxx/
+
+# Dependencies (can be reinstalled)
+node_modules/
+
+# IDE files (will be regenerated)
+.idea/
+*.iml
+
+# Large archive file
+ODIS Engineering 14.1 - PostSetup 140100.401.110.7z
+
+# Temporary files
+*.log
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# Android Studio cache
+.android/
+captures/
+
+# Gradle cache
+gradle/wrapper/dists/
+
+# Local configuration (will be regenerated)
+local.properties

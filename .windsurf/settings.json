@@ -1,0 +1,94 @@
+{
+    "java.home": "/usr/lib/jvm/java-21-openjdk-amd64",
+    "java.configuration.runtimes": [
+        {
+            "name": "JavaSE-21",
+            "path": "/usr/lib/jvm/java-21-openjdk-amd64",
+            "default": true
+        }
+    ],
+    "java.project.sourcePaths": [
+        "app/src/main/java",
+        "app/src/test/java",
+        "app/src/androidTest/java"
+    ],
+    "java.compile.nullAnalysis.mode": "automatic",
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "java.server.launchMode": "Standard",
+    "java.completion.enabled": true,
+    "java.completion.guessMethodArguments": true,
+    "java.signatureHelp.enabled": true,
+    "java.format.enabled": true,
+    "java.saveActions.organizeImports": true,
+    "java.references.includeDecompiledSources": true,
+    "java.implementationsCodeLens.enabled": true,
+    "java.referencesCodeLens.enabled": true,
+    "java.inlayHints.parameterNames.enabled": "all",
+    
+    "gradle.nestedProjects": true,
+    "gradle.autoDetect": true,
+    "gradle.javaDebug.enabled": true,
+    
+    "xml.server.workDir": "~/.windsurf/XML",
+    "xml.validation.enabled": true,
+    "xml.format.enabled": true,
+    
+    "json.schemaDownload.enable": true,
+    "json.validate.enable": true,
+    
+    "files.associations": {
+        "*.gradle": "groovy",
+        "*.xml": "xml",
+        "*.json": "json"
+    },
+    
+    "editor.tabSize": 4,
+    "editor.insertSpaces": true,
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+        "source.organizeImports": true
+    },
+    
+    "terminal.integrated.env.linux": {
+        "JAVA_HOME": "/usr/lib/jvm/java-21-openjdk-amd64",
+        "ANDROID_HOME": "${env:HOME}/Android/Sdk",
+        "ANDROID_SDK_ROOT": "${env:HOME}/Android/Sdk"
+    },
+    
+    "codeium.enableCodeLens": true,
+    "codeium.enableSearch": true,
+    "codeium.enable": true,
+    "codeium.aggressiveShortcut": true,
+    
+    "extensions.ignoreRecommendations": false,
+    "workbench.iconTheme": "material-icon-theme",
+    "workbench.colorTheme": "Kimbie Dark",
+    
+    // MCP (Model Context Protocol) Configuration
+    "mcp.enabled": true,
+    "mcp.autoStart": true,
+    "mcp.configPath": ".windsurf/mcp-config.json",
+    "mcp.timeout": 30000,
+    "mcp.retryAttempts": 3,
+    "mcp.logLevel": "info",
+    
+    // Claude/AI Integration with MCP
+    "claude.mcp.enabled": true,
+    "claude.mcp.autoConnect": true,
+    "claude.mcp.servers": [
+        "memory-bank",
+        "filesystem", 
+        "git",
+        "sqlite",
+        "code-analysis",
+        "debugger",
+        "permamind",
+        "knowledge-graph"
+    ],
+    
+    // AI Assistant Configuration
+    "ai.enabled": true,
+    "ai.contextAware": true,
+    "ai.useProjectContext": true,
+    "ai.mcp.integration": true
+}
