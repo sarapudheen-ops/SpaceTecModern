@@ -4,7 +4,7 @@
             "outputFile": "com.spacetec.diagnostic.app-mergeReleaseResources-69:/values-ldrtl-v17/values-ldrtl-v17.xml",
             "map": [
                 {
-                    "source": "/home/default/.gradle/caches/transforms-3/d169786bdfc97aa2daec1b84b1d1d358/transformed/material-1.11.0/res/values-ldrtl-v17/values-ldrtl-v17.xml",
+                    "source": "/home/asguard/.gradle/caches/transforms-3/d169786bdfc97aa2daec1b84b1d1d358/transformed/material-1.11.0/res/values-ldrtl-v17/values-ldrtl-v17.xml",
                     "from": {
                         "startLines": "2,3",
                         "startColumns": "4,4",

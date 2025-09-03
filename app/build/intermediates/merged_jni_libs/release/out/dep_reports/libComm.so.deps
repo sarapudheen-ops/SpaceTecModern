@@ -1,0 +1,13 @@
+
+Dynamic section at offset 0x6b5e8 contains 10 entries:
+  Tag        Type                         Name/Value
+ 0x00000001 (NEEDED)                     0x181c9
+ 0x00000001 (NEEDED)                     0x181de
+ 0x00000001 (NEEDED)                     0x181ed
+ 0x00000001 (NEEDED)                     0x18201
+ 0x00000001 (NEEDED)                     0x1820b
+ 0x00000001 (NEEDED)                     0x18213
+ 0x00000001 (NEEDED)                     0x18220
+ 0x00000001 (NEEDED)                     0x18228
+ 0x0000000e (SONAME)                     0x18231
+ 0x00000000 (NULL)                       0x0

@@ -1,0 +1,2109 @@
+57	10S	South Coast Technology Inc	USA	Ford	USA	Ford	USA	Ford
+45	119UUA	Honda	Asia	Acura	Asia	Acura	Asia	Acura
+61	12H	Holden Industries Inc	Asia	Holden	Asia	Holden	Asia	Holden
+71	145	Hyundai Steel Industries Inc	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+63	163	Volvo Road Machinery	Europe	Volvo	Europe	Volvo	Europe	Volvo
+64	19U	American Honda Motor Co Inc	Asia	Acura	Asia	Acura	Asia	Acura
+71	19V	Honda Manufacturing of Indiana LLC	Asia	Acura	Asia	Acura	Asia	Acura
+71	19X	Honda Manufacturing of Indiana LLC	Asia	Honda	Asia	Honda	Asia	Honda
+53	1A2	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1A3	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1A4	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1A5	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1A6	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1A7	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1A8	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+56	1A9562	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+88	1A9754	American Eagle Trailers Inc	Europe	Benz_Sprinter	Europe	Benz	Europe	Benz_Sprinter
+53	1AC	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1AD	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1AE	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1AH	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1AM	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+62	1AS	Arctic Enterprises Inc	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+53	1AT	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1B2	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+44	1B3	FCA US LLC	USA	Dodge	USA	Dodge	USA	Dodge
+53	1B4	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+41	1B4	FCA US LLC	USA	JEEP	USA	Jeep	USA	JEEP
+53	1B5	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1B6	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1B7	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+41	1B7	FCA US LLC	USA	JEEP	USA	Jeep	USA	JEEP
+53	1B8	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+68	1B9775	Beck Motorsports	Europe	Porsche	Europe	Porsche	Europe	Porsche
+71	1B9908	Bentley Welding Inc	Europe	Bentley	Europe	Bentley	Europe	Bentley
+86	1B9983	Brown and Meyer Enterprises LLC	Europe	Maserati	Europe	Maserati	Europe	Maserati
+53	1C2	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1C3	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1C4	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+50	1C4	FCA US LLC	Europe	Fiat	Europe	Fiat	Europe	Fiat
+41	1C4	FCA US LLC	USA	JEEP	USA	Jeep	USA	JEEP
+53	1C5	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1C6	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1C7	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1C8	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+51	1C9297	Cunningham Co Inc	USA	Ford	USA	Ford	USA	Ford
+31	1CU	Omc-Lincoln			USA	Lincoln		
+53	1D2	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1D3	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+44	1D4	FCA US LLC	USA	Dodge	USA	Dodge	USA	Dodge
+53	1D5	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+44	1D6	FCA US LLC	USA	Dodge	USA	Dodge	USA	Dodge
+44	1D7	FCA US LLC	USA	Dodge	USA	Dodge	USA	Dodge
+53	1D8	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+66	1D9143	Donna Ford Manufacturing Company	USA	Ford	USA	Ford	USA	Ford
+78	1D9259	Dodger Trailer Manufacturing Inc	USA	Chrysler	USA	Chrysler	USA	Chrysler
+72	1D9315	D & B Enterprises	Europe	Maserati	Europe	Maserati	Europe	Maserati
+53	1E2	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1E3	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1E4	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1E5	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1E6	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1E7	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1E8	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+65	1E9521	Eagle Ford Tanks & Trailers LLC	USA	Ford	USA	Ford	USA	Ford
+49	1F0	Ford Motor Company	USA	Ford	USA	Ford	USA	Ford
+49	1F1	Ford Motor Company	USA	Ford	USA	Ford	USA	Ford
+49	1F2	Ford Motor Company	USA	Ford	USA	Ford	USA	Ford
+49	1F3	Ford Motor Company	USA	Ford	USA	Ford	USA	Ford
+49	1F4	Ford Motor Company	USA	Ford	USA	Ford	USA	Ford
+49	1F5	Ford Motor Company	USA	Ford	USA	Ford	USA	Ford
+50	1F6	Detroit Chassis LLC	USA	Ford	USA	Ford	USA	Ford
+66	1F8	American Transportation Corporation	USA	Ford	USA	Ford	USA	Ford
+54	1F9368	Fords Trailers Sales	USA	Ford	USA	Ford	USA	Ford
+48	1F9407	Ford Steel LLC	USA	Ford	USA	Ford	USA	Ford
+49	1FA	Ford Motor Company	USA	Ford	USA	Ford	USA	Ford
+59	1FA	Ford Motor Company	Europe	FordEU	USA	Ford	Europe	FordEU
+49	1FB	Ford Motor Company	USA	Ford	USA	Ford	USA	Ford
+49	1FC	Ford Motor Company	USA	Ford	USA	Ford	USA	Ford
+49	1FD	Ford Motor Company	USA	Ford	USA	Ford	USA	Ford
+49	1FF	Ford Motor Company	USA	Ford	USA	Ford	USA	Ford
+49	1FJ	Ford Motor Company	USA	Ford	USA	Ford	USA	Ford
+49	1FL	Ford Motor Company	USA	Ford	USA	Ford	USA	Ford
+49	1FM	Ford Motor Company	USA	Ford	USA	Ford	USA	Ford
+59	1FM	Ford Motor Company	Europe	FordEU	USA	Ford	Europe	FordEU
+49	1FR	Ford Motor Company	USA	Ford	USA	Ford	USA	Ford
+49	1FT	Ford Motor Company	USA	Ford	USA	Ford	USA	Ford
+55	1FT	Ford Motor Company	Asia	FordAU	USA	Ford	Asia	FordAU
+59	1FT	Ford Motor Company	Europe	FordEU	USA	Ford	Europe	FordEU
+54	1G0	General Motors	Europe	Opel	Europe	Opel	Europe	Opel
+46	1G1	General Motors	USA	GM	USA	Chevrolet	USA	GM
+44	1G2	General Motors	USA	GM	USA	Pontiac	USA	GM
+47	1G3	General Motors	USA	GM	USA	Oldsmobile	USA	GM
+42	1G4	General Motors	USA	GM	USA	Buick	USA	GM
+44	1G5	General Motors	USA	GM	USA	Pontiac	USA	GM
+45	1G6	General Motors	USA	GM	USA	Cadillac	USA	GM
+34	1G7	General Motors	USA	GM			USA	GM
+43	1G8	General Motors	USA	GM	USA	Saturn	USA	GM
+33	1G9489	GM Welding	USA	GM			USA	GM
+46	1GA	General Motors	USA	GM	USA	Chevrolet	USA	GM
+34	1GB	General Motors	USA	GM			USA	GM
+46	1GC	General Motors	USA	GM	USA	Chevrolet	USA	GM
+34	1GD	General Motors	USA	GM			USA	GM
+45	1GE	General Motors	USA	GM	USA	Cadillac	USA	GM
+42	1GG	General Motors	Asia	Isuzu	Asia	Isuzu		
+54	1GH	General Motors	Asia	Holden	Asia	Holden	Asia	Holden
+34	1GK	General Motors	USA	GM			USA	GM
+56	1GL	Gladiator Incorporated	USA	Dodge	USA	Dodge	USA	Dodge
+53	1GL	Gladiator Incorporated	USA	Ford	USA	Ford	USA	Ford
+48	1GL	Gladiator Incorporated	USA	GM	USA	GMC	USA	GM
+44	1GM	General Motors	USA	GM	USA	Pontiac	USA	GM
+46	1GN	General Motors	USA	GM	USA	Chevrolet	USA	GM
+40	1GT	General Motors	USA	GM	USA	GMC	USA	GM
+45	1GY	General Motors	USA	GM	USA	Cadillac	USA	GM
+31	1H9	Omc-Lincoln			USA	Lincoln		
+35	1H9060	Hino Motor USA	Asia	Hino				
+63	1H9406	Heritage Chrysler	USA	Chrysler	USA	Chrysler	USA	Chrysler
+62	1H9506	Holdens Cycle Works	Asia	Holden	Asia	Holden	Asia	Holden
+39	1H9714	HBC Group LLC	Domestic	HIGER				
+64	1HF	American Honda Motor Co Inc	Asia	Honda	Asia	Honda	Asia	Honda
+61	1HG	Honda of America Mfg Inc	Asia	Honda	Asia	Honda	Asia	Honda
+53	1J3	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+41	1J4	FCA US LLC	USA	JEEP	USA	Jeep	USA	JEEP
+53	1J5	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1J6	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+41	1J7	FCA US LLC	USA	JEEP	USA	Jeep	USA	JEEP
+53	1J8	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+41	1J8	FCA US LLC	USA	JEEP	USA	Jeep	USA	JEEP
+31	1J9	Omc-Lincoln			USA	Lincoln		
+59	1J9151	Joe's Garage and Autobody	USA	Ford	USA	Ford	USA	Ford
+53	1JC	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1JD	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1JE	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1JF	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1JH	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1JM	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1JT	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+49	1L1	Ford Motor Company	USA	Ford	USA	Ford	USA	Ford
+31	1L9	Omc-Lincoln			USA	Lincoln		
+49	1LJ	Ford Motor Company	USA	Ford	USA	Ford	USA	Ford
+49	1LN	Ford Motor Company	USA	Ford	USA	Ford	USA	Ford
+59	1LN	Ford Motor Company	Europe	FordEU	USA	Ford	Europe	FordEU
+55	1M9190	Isuzu Motors America LLC	Asia	Isuzu	Asia	Isuzu		
+50	1M9568	Mustang Trailers	USA	Ford	USA	Ford	USA	Ford
+70	1MB	Mercedes-Benz Of North America	Europe	Benz	Europe	Benz	Europe	Benz
+49	1ME	Ford Motor Company	USA	Ford	USA	Ford	USA	Ford
+49	1MH	Ford Motor Company	USA	Ford	USA	Ford	USA	Ford
+49	1MR	Ford Motor Company	USA	Ford	USA	Ford	USA	Ford
+65	1N4	Nissan Motor Mfg Corp USA	Asia	Nissan	Asia	Nissan	Asia	Nissan
+65	1N6	Nissan Motor Mfg Corp USA	Asia	Nissan	Asia	Nissan	Asia	Nissan
+49	1NJ	Ford Motor Company	USA	Ford	USA	Ford	USA	Ford
+71	1NX	New United Motor Manufacturing Inc	Asia	Scion	Asia	Scion	Asia	Scion
+74	1NX	New United Motor Manufacturing Inc	Asia	Toyota	Asia	Toyota	Asia	Toyota
+53	1P2	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1P3	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1P4	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1P5	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1P6	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1P7	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1P8	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+59	1P9760	Premier Motorcoach Company LLC	USA	GM	USA	GMC	USA	GM
+92	1P9770	Prestige Motorcoach Corporation	Europe	Benz_Sprinter	Europe	Benz	Europe	Benz_Sprinter
+65	1PJ	Nissan Motor Mfg Corp USA	Asia	Nissan	Asia	Nissan	Asia	Nissan
+31	1R9	Omc-Lincoln			USA	Lincoln		
+47	1R9571	Rig Works Inc	USA	Ford	USA	Ford	USA	Ford
+44	1SM	Fiat	Europe	Fiat	Europe	Fiat	Europe	Fiat
+28	1T9	Tesla Inc.			USA	Tesla		
+39	1TH	International	USA	International				
+65	1V1	Volkswagen Group of America Inc	Europe	VW	Europe	VW	Europe	VW
+65	1V2	Volkswagen Group of America Inc	Europe	VW	Europe	VW	Europe	VW
+65	1V3	Volkswagen Group of America Inc	Europe	VW	Europe	VW	Europe	VW
+74	1V9222	Volvo Car US Operations Inc.	Europe	Volvo	Europe	Volvo	Europe	Volvo
+65	1VW	Volkswagen Group of America Inc	Europe	VW	Europe	VW	Europe	VW
+53	1XE	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1XF	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1XH	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1XM	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+66	1Y1	New United Motor Manufacturing Inc	USA	GM	USA	Chevrolet	USA	GM
+62	1YV	Auto Alliance International Inc	USA	Ford	USA	Ford	USA	Ford
+68	1YV	Auto Alliance International Inc	Asia	Mazda	Asia	Mazda	Asia	Mazda
+62	1YW	Auto Alliance International Inc	USA	Ford	USA	Ford	USA	Ford
+68	1YW	Auto Alliance International Inc	Asia	Mazda	Asia	Mazda	Asia	Mazda
+62	1YX	Auto Alliance International Inc	USA	Ford	USA	Ford	USA	Ford
+68	1YX	Auto Alliance International Inc	Asia	Mazda	Asia	Mazda	Asia	Mazda
+62	1YY	Auto Alliance International Inc	USA	Ford	USA	Ford	USA	Ford
+68	1YY	Auto Alliance International Inc	Asia	Mazda	Asia	Mazda	Asia	Mazda
+68	1YZ	Mazda North American Operations	Asia	Mazda	Asia	Mazda	Asia	Mazda
+53	1Z2	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1Z3	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1Z4	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1Z5	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	1Z6	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+62	1Z7	FCA US LLC	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+53	1Z8	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+51	1Z9346	Isuzu Diesel Midwest	Asia	Isuzu	Asia	Isuzu		
+62	1ZV	Auto Alliance International Inc	USA	Ford	USA	Ford	USA	Ford
+62	1ZW	Auto Alliance International Inc	USA	Ford	USA	Ford	USA	Ford
+62	1ZX	Auto Alliance International Inc	USA	Ford	USA	Ford	USA	Ford
+68	1ZX	Auto Alliance International Inc	Asia	Mazda	Asia	Mazda	Asia	Mazda
+62	1ZY	Auto Alliance International Inc	USA	Ford	USA	Ford	USA	Ford
+68	1ZY	Auto Alliance International Inc	Asia	Mazda	Asia	Mazda	Asia	Mazda
+62	1ZZ	Auto Alliance International Inc	USA	Ford	USA	Ford	USA	Ford
+68	1ZZ	Auto Alliance International Inc	Asia	Mazda	Asia	Mazda	Asia	Mazda
+57	2A2	FCA Canada Inc	USA	Chrysler	USA	Chrysler	USA	Chrysler
+57	2A3	FCA Canada Inc	USA	Chrysler	USA	Chrysler	USA	Chrysler
+57	2A4	FCA Canada Inc	USA	Chrysler	USA	Chrysler	USA	Chrysler
+45	2A4	FCA Canada Inc	USA	JEEP	USA	Jeep	USA	JEEP
+57	2A5	FCA Canada Inc	USA	Chrysler	USA	Chrysler	USA	Chrysler
+57	2A6	FCA Canada Inc	USA	Chrysler	USA	Chrysler	USA	Chrysler
+57	2A7	FCA Canada Inc	USA	Chrysler	USA	Chrysler	USA	Chrysler
+57	2A8	FCA Canada Inc	USA	Chrysler	USA	Chrysler	USA	Chrysler
+40	2AY	Hino Motors Canada Ltd	Asia	Hino				
+40	2AZ	Hino Motors Canada Ltd	Asia	Hino				
+57	2B2	FCA Canada Inc	USA	Chrysler	USA	Chrysler	USA	Chrysler
+48	2B3	FCA Canada Inc	USA	Dodge	USA	Dodge	USA	Dodge
+48	2B4	FCA Canada Inc	USA	Dodge	USA	Dodge	USA	Dodge
+48	2B5	FCA Canada Inc	USA	Dodge	USA	Dodge	USA	Dodge
+48	2B6	FCA Canada Inc	USA	Dodge	USA	Dodge	USA	Dodge
+48	2B7	FCA Canada Inc	USA	Dodge	USA	Dodge	USA	Dodge
+57	2B8	FCA Canada Inc	USA	Chrysler	USA	Chrysler	USA	Chrysler
+40	2C0	Cami Automotive Inc.	USA	GM			USA	GM
+47	2C1	CAMI Automotive	USA	GM	USA	Chevrolet	USA	GM
+45	2C2	CAMI Automotive	USA	GM	USA	Pontiac	USA	GM
+57	2C3	FCA Canada Inc	USA	Chrysler	USA	Chrysler	USA	Chrysler
+63	2C3	Alfa Romeo S.p.A.	Europe	Lancia	Europe	Lancia	Europe	Lancia
+39	2C3	Dodge	USA	Dodge	USA	Dodge	USA	Dodge
+57	2C4	FCA Canada Inc	USA	Chrysler	USA	Chrysler	USA	Chrysler
+45	2C4	FCA Canada Inc	USA	JEEP	USA	Jeep	USA	JEEP
+35	2C5	CAMI Automotive	USA	GM			USA	GM
+57	2C6	FCA Canada Inc	USA	Chrysler	USA	Chrysler	USA	Chrysler
+57	2C7	FCA Canada Inc	USA	Chrysler	USA	Chrysler	USA	Chrysler
+58	2C8	CAMI Automotive	USA	Chrysler	USA	Chrysler	USA	Chrysler
+35	2C8	CAMI Automotive	USA	GM			USA	GM
+47	2CC	CAMI Automotive	USA	GM	USA	Chevrolet	USA	GM
+45	2CG	CAMI Automotive	USA	GM	USA	Pontiac	USA	GM
+41	2CK	CAMI Automotive	USA	GM	USA	GMC	USA	GM
+35	2CN	CAMI Automotive	USA	GM			USA	GM
+35	2CT	CAMI Automotive	USA	GM			USA	GM
+57	2D2	FCA Canada Inc	USA	Chrysler	USA	Chrysler	USA	Chrysler
+57	2D3	FCA Canada Inc	USA	Chrysler	USA	Chrysler	USA	Chrysler
+57	2D4	FCA Canada Inc	USA	Chrysler	USA	Chrysler	USA	Chrysler
+45	2D4	FCA Canada Inc	USA	JEEP	USA	Jeep	USA	JEEP
+57	2D5	FCA Canada Inc	USA	Chrysler	USA	Chrysler	USA	Chrysler
+57	2D6	FCA Canada Inc	USA	Chrysler	USA	Chrysler	USA	Chrysler
+57	2D7	FCA Canada Inc	USA	Chrysler	USA	Chrysler	USA	Chrysler
+57	2D8	FCA Canada Inc	USA	Chrysler	USA	Chrysler	USA	Chrysler
+57	2E2	FCA Canada Inc	USA	Chrysler	USA	Chrysler	USA	Chrysler
+57	2E3	FCA Canada Inc	USA	Chrysler	USA	Chrysler	USA	Chrysler
+57	2E4	FCA Canada Inc	USA	Chrysler	USA	Chrysler	USA	Chrysler
+57	2E5	FCA Canada Inc	USA	Chrysler	USA	Chrysler	USA	Chrysler
+57	2E6	FCA Canada Inc	USA	Chrysler	USA	Chrysler	USA	Chrysler
+57	2E7	FCA Canada Inc	USA	Chrysler	USA	Chrysler	USA	Chrysler
+57	2E8	FCA Canada Inc	USA	Chrysler	USA	Chrysler	USA	Chrysler
+67	2F0	Ford Motor Company of Canada Limited	USA	Ford	USA	Ford	USA	Ford
+67	2FA	Ford Motor Company of Canada Limited	USA	Ford	USA	Ford	USA	Ford
+67	2FB	Ford Motor Company of Canada Limited	USA	Ford	USA	Ford	USA	Ford
+67	2FC	Ford Motor Company of Canada Limited	USA	Ford	USA	Ford	USA	Ford
+67	2FD	Ford Motor Company of Canada Limited	USA	Ford	USA	Ford	USA	Ford
+67	2FF	Ford Motor Company of Canada Limited	USA	Ford	USA	Ford	USA	Ford
+67	2FL	Ford Motor Company of Canada Limited	USA	Ford	USA	Ford	USA	Ford
+67	2FM	Ford Motor Company of Canada Limited	USA	Ford	USA	Ford	USA	Ford
+77	2FM	Ford Motor Company of Canada Limited	Europe	FordEU	USA	Ford	Europe	FordEU
+67	2FR	Ford Motor Company of Canada Limited	USA	Ford	USA	Ford	USA	Ford
+67	2FT	Ford Motor Company of Canada Limited	USA	Ford	USA	Ford	USA	Ford
+52	2G0	General Motors of Canada Limited	USA	GM			USA	GM
+64	2G1	General Motors of Canada Limited	USA	GM	USA	Chevrolet	USA	GM
+62	2G2	General Motors of Canada Limited	USA	GM	USA	Pontiac	USA	GM
+65	2G3	General Motors of Canada Limited	USA	GM	USA	Oldsmobile	USA	GM
+60	2G4	General Motors of Canada Limited	USA	GM	USA	Buick	USA	GM
+52	2G5	General Motors of Canada Limited	USA	GM			USA	GM
+63	2G6	General Motors of Canada Limited	USA	GM	USA	Cadillac	USA	GM
+52	2G7	General Motors of Canada Limited	USA	GM			USA	GM
+52	2G8	General Motors of Canada Limited	USA	GM			USA	GM
+52	2GA	General Motors of Canada Limited	USA	GM			USA	GM
+64	2GB	General Motors of Canada Limited	USA	GM	USA	Chevrolet	USA	GM
+64	2GC	General Motors of Canada Limited	USA	GM	USA	Chevrolet	USA	GM
+58	2GD	General Motors of Canada Limited	USA	GM	USA	GMC	USA	GM
+52	2GE	General Motors of Canada Limited	USA	GM			USA	GM
+52	2GF	General Motors of Canada Limited	USA	GM			USA	GM
+52	2GG	General Motors of Canada Limited	USA	GM			USA	GM
+58	2GH	General Motors of Canada Limited	USA	GM	USA	GMC	USA	GM
+58	2GJ	General Motors of Canada Limited	USA	GM	USA	GMC	USA	GM
+58	2GK	General Motors of Canada Limited	USA	GM	USA	GMC	USA	GM
+52	2GM	General Motors of Canada Limited	USA	GM			USA	GM
+64	2GN	General Motors of Canada Limited	USA	GM	USA	Chevrolet	USA	GM
+58	2GT	General Motors of Canada Limited	USA	GM	USA	GMC	USA	GM
+62	2GY	General Motors of Canada Limited	USA	GM	USA	Pontiac	USA	GM
+53	2HG	Honda Canada Inc	Asia	Honda	Asia	Honda	Asia	Honda
+53	2HH	Honda Canada Inc	Asia	Acura	Asia	Acura	Asia	Acura
+53	2HJ	Honda Canada Inc	Asia	Honda	Asia	Honda	Asia	Honda
+53	2HK	Honda Canada Inc	Asia	Honda	Asia	Honda	Asia	Honda
+59	2HM	Hyundai Motor Co	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+53	2HN	Honda Canada Inc	Asia	Acura	Asia	Acura	Asia	Acura
+53	2HN	Honda Canada Inc	Asia	Honda	Asia	Honda	Asia	Honda
+53	2HU	Honda Canada Inc	Asia	Honda	Asia	Honda	Asia	Honda
+57	2J4	FCA Canada Inc	USA	Chrysler	USA	Chrysler	USA	Chrysler
+67	2L1	Ford Motor Company of Canada Limited	USA	Ford	USA	Ford	USA	Ford
+67	2LJ	Ford Motor Company of Canada Limited	USA	Ford	USA	Ford	USA	Ford
+67	2LM	Ford Motor Company of Canada Limited	USA	Ford	USA	Ford	USA	Ford
+67	2LN	Ford Motor Company of Canada Limited	USA	Ford	USA	Ford	USA	Ford
+67	2ME	Ford Motor Company of Canada Limited	USA	Ford	USA	Ford	USA	Ford
+67	2MH	Ford Motor Company of Canada Limited	USA	Ford	USA	Ford	USA	Ford
+67	2MR	Ford Motor Company of Canada Limited	USA	Ford	USA	Ford	USA	Ford
+57	2P2	FCA Canada Inc	USA	Chrysler	USA	Chrysler	USA	Chrysler
+57	2P3	FCA Canada Inc	USA	Chrysler	USA	Chrysler	USA	Chrysler
+57	2P4	FCA Canada Inc	USA	Chrysler	USA	Chrysler	USA	Chrysler
+57	2P5	FCA Canada Inc	USA	Chrysler	USA	Chrysler	USA	Chrysler
+57	2P6	FCA Canada Inc	USA	Chrysler	USA	Chrysler	USA	Chrysler
+57	2P7	FCA Canada Inc	USA	Chrysler	USA	Chrysler	USA	Chrysler
+57	2P8	FCA Canada Inc	USA	Chrysler	USA	Chrysler	USA	Chrysler
+69	2P9001	Volvo Group Canada Inc.	Europe	Volvo	Europe	Volvo	Europe	Volvo
+35	2S2	CAMI Automotive	USA	GM			USA	GM
+55	2S2	CAMI Automotive	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+35	2S3	CAMI Automotive	USA	GM			USA	GM
+76	2S3	Suzuki Manufacturing of America Corp	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+35	2S4	CAMI Automotive	USA	GM			USA	GM
+53	2S9010	Saturn Industries Ltd	USA	GM	USA	Saturn	USA	GM
+64	2T1	Toyota Motor Mfg Canada Inc	Asia	Scion	Asia	Scion	Asia	Scion
+67	2T1	Toyota Motor Mfg Canada Inc	Asia	Toyota	Asia	Toyota	Asia	Toyota
+64	2T2	Toyota Motor Mfg Canada Inc	Asia	Lexus	Asia	Lexus	Asia	Lexus
+64	2T3	Toyota Motor Mfg Canada Inc	Asia	Scion	Asia	Scion	Asia	Scion
+67	2T3	Toyota Motor Mfg Canada Inc	Asia	Toyota	Asia	Toyota	Asia	Toyota
+57	2V4	FCA Canada Inc	USA	Chrysler	USA	Chrysler	USA	Chrysler
+57	2V8	FCA Canada Inc	USA	Chrysler	USA	Chrysler	USA	Chrysler
+59	2VC	Volvo Canada Ltd	Europe	Volvo	Europe	Volvo	Europe	Volvo
+59	2VL	Volvo Canada Ltd	Europe	Volvo	Europe	Volvo	Europe	Volvo
+66	3A2	FCA Mexico S.A. de C.V.	USA	Chrysler	USA	Chrysler	USA	Chrysler
+66	3A3	FCA Mexico S.A. de C.V.	USA	Chrysler	USA	Chrysler	USA	Chrysler
+66	3A4	FCA Mexico S.A. de C.V.	USA	Chrysler	USA	Chrysler	USA	Chrysler
+66	3A5	FCA Mexico S.A. de C.V.	USA	Chrysler	USA	Chrysler	USA	Chrysler
+66	3A6	FCA Mexico S.A. de C.V.	USA	Chrysler	USA	Chrysler	USA	Chrysler
+66	3A7	FCA Mexico S.A. de C.V.	USA	Chrysler	USA	Chrysler	USA	Chrysler
+66	3A8	FCA Mexico S.A. de C.V.	USA	Chrysler	USA	Chrysler	USA	Chrysler
+59	3AV	BMW de Mexico SA de CV	Europe	BMW	Europe	Bmw	Europe	Bmw
+66	3B2	FCA Mexico S.A. de C.V.	USA	Chrysler	USA	Chrysler	USA	Chrysler
+66	3B3	FCA Mexico S.A. de C.V.	USA	Chrysler	USA	Chrysler	USA	Chrysler
+66	3B4	FCA Mexico S.A. de C.V.	USA	Chrysler	USA	Chrysler	USA	Chrysler
+66	3B5	FCA Mexico S.A. de C.V.	USA	Chrysler	USA	Chrysler	USA	Chrysler
+57	3B6	FCA Mexico S.A. de C.V.	USA	Dodge	USA	Dodge	USA	Dodge
+57	3B7	FCA Mexico S.A. de C.V.	USA	Dodge	USA	Dodge	USA	Dodge
+66	3B8	FCA Mexico S.A. de C.V.	USA	Chrysler	USA	Chrysler	USA	Chrysler
+72	3BN	Renault Mexico Sa De Cv	Europe	Renault	Europe	Renault	Europe	Renault
+72	3BR	Renault Mexico Sa De Cv	Europe	Renault	Europe	Renault	Europe	Renault
+72	3BS	Renault Mexico Sa De Cv	Europe	Renault	Europe	Renault	Europe	Renault
+66	3C2	FCA Mexico S.A. de C.V.	USA	Chrysler	USA	Chrysler	USA	Chrysler
+66	3C3	FCA Mexico S.A. de C.V.	USA	Chrysler	USA	Chrysler	USA	Chrysler
+63	3C3	FCA Mexico S.A. de C.V.	Europe	Fiat	Europe	Fiat	Europe	Fiat
+66	3C4	FCA Mexico S.A. de C.V.	USA	Chrysler	USA	Chrysler	USA	Chrysler
+63	3C4	FCA Mexico S.A. de C.V.	Europe	Fiat	Europe	Fiat	Europe	Fiat
+54	3C4	FCA Mexico S.A. de C.V.	USA	JEEP	USA	Jeep	USA	JEEP
+66	3C5	FCA Mexico S.A. de C.V.	USA	Chrysler	USA	Chrysler	USA	Chrysler
+66	3C6	FCA Mexico S.A. de C.V.	USA	Chrysler	USA	Chrysler	USA	Chrysler
+57	3C6	FCA Mexico S.A. de C.V.	USA	Dodge	USA	Dodge	USA	Dodge
+66	3C7	FCA Mexico S.A. de C.V.	USA	Chrysler	USA	Chrysler	USA	Chrysler
+66	3C8	FCA Mexico S.A. de C.V.	USA	Chrysler	USA	Chrysler	USA	Chrysler
+61	3CZ	Honda de Mexico SA de CV	Asia	Honda	Asia	Honda	Asia	Honda
+66	3D2	FCA Mexico S.A. de C.V.	USA	Chrysler	USA	Chrysler	USA	Chrysler
+66	3D3	FCA Mexico S.A. de C.V.	USA	Chrysler	USA	Chrysler	USA	Chrysler
+66	3D4	FCA Mexico S.A. de C.V.	USA	Chrysler	USA	Chrysler	USA	Chrysler
+57	3D4	FCA Mexico S.A. de C.V.	USA	Dodge	USA	Dodge	USA	Dodge
+66	3D5	FCA Mexico S.A. de C.V.	USA	Chrysler	USA	Chrysler	USA	Chrysler
+66	3D6	FCA Mexico S.A. de C.V.	USA	Chrysler	USA	Chrysler	USA	Chrysler
+66	3D7	FCA Mexico S.A. de C.V.	USA	Chrysler	USA	Chrysler	USA	Chrysler
+54	3D7	FCA Mexico S.A. de C.V.	USA	JEEP	USA	Jeep	USA	JEEP
+66	3D8	FCA Mexico S.A. de C.V.	USA	Chrysler	USA	Chrysler	USA	Chrysler
+72	3DG	Carrocerias Gallegos SA de CV	Europe	Skoda	Europe	SKODA	Europe	Skoda
+66	3E2	FCA Mexico S.A. de C.V.	USA	Chrysler	USA	Chrysler	USA	Chrysler
+66	3E3	FCA Mexico S.A. de C.V.	USA	Chrysler	USA	Chrysler	USA	Chrysler
+66	3E4	FCA Mexico S.A. de C.V.	USA	Chrysler	USA	Chrysler	USA	Chrysler
+66	3E5	FCA Mexico S.A. de C.V.	USA	Chrysler	USA	Chrysler	USA	Chrysler
+66	3E6	FCA Mexico S.A. de C.V.	USA	Chrysler	USA	Chrysler	USA	Chrysler
+66	3E7	FCA Mexico S.A. de C.V.	USA	Chrysler	USA	Chrysler	USA	Chrysler
+66	3E8	FCA Mexico S.A. de C.V.	USA	Chrysler	USA	Chrysler	USA	Chrysler
+53	3FA	Ford Motor Co SA de CV	USA	Ford	USA	Ford	USA	Ford
+63	3FA	Ford Motor Co SA de CV	Europe	FordEU	USA	Ford	Europe	FordEU
+53	3FB	Ford Motor Co SA de CV	USA	Ford	USA	Ford	USA	Ford
+53	3FC	Ford Motor Co SA de CV	USA	Ford	USA	Ford	USA	Ford
+53	3FD	Ford Motor Co SA de CV	USA	Ford	USA	Ford	USA	Ford
+53	3FE	Ford Motor Co SA de CV	USA	Ford	USA	Ford	USA	Ford
+53	3FM	Ford Motor Co SA de CV	USA	Ford	USA	Ford	USA	Ford
+60	3FN	Navistar Mexico S DE RL DE CV	USA	Ford	USA	Ford	USA	Ford
+60	3FP	Navistar Mexico S DE RL DE CV	USA	Ford	USA	Ford	USA	Ford
+60	3FR	Navistar Mexico S DE RL DE CV	USA	Ford	USA	Ford	USA	Ford
+60	3FS	Navistar Mexico S DE RL DE CV	USA	Ford	USA	Ford	USA	Ford
+53	3FT	Ford Motor Co SA de CV	USA	Ford	USA	Ford	USA	Ford
+78	3G0	General Motors de Mexico S de RL de CV	Asia	Holden	Asia	Holden	Asia	Holden
+70	3G1	General Motors de Mexico S de RL de CV	USA	GM	USA	Chevrolet	USA	GM
+68	3G2	General Motors de Mexico S de RL de CV	USA	GM	USA	Pontiac	USA	GM
+71	3G3	General Motors de Mexico S de RL de CV	USA	GM	USA	Oldsmobile	USA	GM
+66	3G4	General Motors de Mexico S de RL de CV	USA	GM	USA	Buick	USA	GM
+66	3G5	General Motors de Mexico S de RL de CV	USA	GM	USA	Buick	USA	GM
+68	3G7	General Motors de Mexico S de RL de CV	USA	GM	USA	Pontiac	USA	GM
+67	3G8	General Motors de Mexico S de RL de CV	USA	GM	USA	Saturn	USA	GM
+70	3GB	General Motors de Mexico S de RL de CV	USA	GM	USA	Chevrolet	USA	GM
+70	3GC	General Motors de Mexico S de RL de CV	USA	GM	USA	Chevrolet	USA	GM
+64	3GD	General Motors de Mexico S de RL de CV	USA	GM	USA	GMC	USA	GM
+69	3GG	General Motors de Mexico S de RL de CV	USA	GM	USA	Cadillac	USA	GM
+58	3GK	General Motors de Mexico S de RL de CV	USA	GM			USA	GM
+78	3GM	General Motors de Mexico S de RL de CV	Asia	Holden	Asia	Holden	Asia	Holden
+70	3GN	General Motors de Mexico S de RL de CV	USA	GM	USA	Chevrolet	USA	GM
+64	3GT	General Motors de Mexico S de RL de CV	USA	GM	USA	GMC	USA	GM
+69	3GY	General Motors de Mexico S de RL de CV	USA	GM	USA	Cadillac	USA	GM
+69	3H3	Hyundai de Mexico SA de CV	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+61	3HG	Honda de Mexico SA de CV	Asia	Honda	Asia	Honda	Asia	Honda
+61	3KM	Kia Motors Mexico S.A. De C.V.	Asia	Kia	Asia	Kia	Asia	Kia
+61	3KP	Kia Motors Mexico S.A. De C.V.	Asia	Kia	Asia	Kia	Asia	Kia
+53	3LN	Ford Motor Co SA de CV	USA	Ford	USA	Ford	USA	Ford
+53	3MA	Ford Motor Co SA de CV	USA	Ford	USA	Ford	USA	Ford
+72	3MD	Mazda Motor Manufacturing de Mexico	Asia	Mazda	Asia	Mazda	Asia	Mazda
+53	3ME	Ford Motor Co SA de CV	USA	Ford	USA	Ford	USA	Ford
+75	3MM	Renault De Mexico SA de CV	Europe	Renault	Europe	Renault	Europe	Renault
+42	3MY	Scion	Asia	Scion	Asia	Scion	Asia	Scion
+46	3MY	Toyota	Asia	Toyota	Asia	Toyota	Asia	Toyota
+72	3MZ	Mazda Motor Manufacturing de Mexico	Asia	Mazda	Asia	Mazda	Asia	Mazda
+64	3N1	Nissan Mexicana SA de CV	Asia	Nissan	Asia	Nissan	Asia	Nissan
+64	3N2	Nissan Mexicana SA de CV	Asia	Nissan	Asia	Nissan	Asia	Nissan
+64	3N3	Nissan Mexicana SA de CV	Asia	Nissan	Asia	Nissan	Asia	Nissan
+64	3N4	Nissan Mexicana SA de CV	Asia	Nissan	Asia	Nissan	Asia	Nissan
+64	3N5	Nissan Mexicana SA de CV	Asia	Nissan	Asia	Nissan	Asia	Nissan
+44	3N6	Nissan Mexicana SA de CV	USA	GM			USA	GM
+46	3N6	Nissan	Asia	Nissan	Asia	Nissan	Asia	Nissan
+64	3N7	Nissan Mexicana SA de CV	Asia	Nissan	Asia	Nissan	Asia	Nissan
+64	3N8	Nissan Mexicana SA de CV	Asia	Nissan	Asia	Nissan	Asia	Nissan
+64	3NP	Nissan Mexicana SA de CV	Asia	Nissan	Asia	Nissan	Asia	Nissan
+66	3P2	FCA Mexico S.A. de C.V.	USA	Chrysler	USA	Chrysler	USA	Chrysler
+66	3P3	FCA Mexico S.A. de C.V.	USA	Chrysler	USA	Chrysler	USA	Chrysler
+66	3P4	FCA Mexico S.A. de C.V.	USA	Chrysler	USA	Chrysler	USA	Chrysler
+66	3P5	FCA Mexico S.A. de C.V.	USA	Chrysler	USA	Chrysler	USA	Chrysler
+66	3P6	FCA Mexico S.A. de C.V.	USA	Chrysler	USA	Chrysler	USA	Chrysler
+66	3P7	FCA Mexico S.A. de C.V.	USA	Chrysler	USA	Chrysler	USA	Chrysler
+66	3P8	FCA Mexico S.A. de C.V.	USA	Chrysler	USA	Chrysler	USA	Chrysler
+65	3PC	Nissan North America Inc.	Asia	Nissan	Asia	Nissan	Asia	Nissan
+67	3T3	Nissan Mexicana SA de CV	USA	Chrysler	USA	Chrysler	USA	Chrysler
+80	3TM	Toyota Motor Mfg De Baja California S De	Asia	Toyota	Asia	Toyota	Asia	Toyota
+63	3VV	Volkswagen de Mexico SA de CV	Europe	VW	Europe	VW	Europe	VW
+63	3VW	Volkswagen de Mexico SA de CV	Europe	VW	Europe	VW	Europe	VW
+69	3VW	Volkswagen de Mexico SA de CV	Europe	VW_CV	Europe	VW	Europe	VW_CV
+42	43M	Monarch-Mclaren Ltd			Europe	McLaren		
+55	453	Suburu Isuzu Automotive Inc	Asia	Isuzu	Asia	Isuzu		
+67	453	Suburu Isuzu Automotive Inc	Asia	Subaru	Asia	Subaru	Asia	Subaru
+55	454	Suburu Isuzu Automotive Inc	Asia	Isuzu	Asia	Isuzu		
+67	454	Suburu Isuzu Automotive Inc	Asia	Subaru	Asia	Subaru	Asia	Subaru
+61	478	Honda of America Mfg Inc	Asia	Honda	Asia	Honda	Asia	Honda
+87	4A3	Mitsubishi Motors North America Inc	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+87	4A4	Mitsubishi Motors North America Inc	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+87	4B3	Mitsubishi Motors North America Inc	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+87	4B4	Mitsubishi Motors North America Inc	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+72	4B9128	Bentley Welding Inc.	Europe	Bentley	Europe	Bentley	Europe	Bentley
+53	4C3	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+87	4E3	Mitsubishi Motors North America Inc	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+87	4E4	Mitsubishi Motors North America Inc	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+55	4F2	Ford Motor Company	Asia	Mazda	Asia	Mazda	Asia	Mazda
+55	4F3	Ford Motor Company	Asia	Mazda	Asia	Mazda	Asia	Mazda
+55	4F4	Ford Motor Company	Asia	Mazda	Asia	Mazda	Asia	Mazda
+46	4G1	General Motors	USA	GM	USA	Chevrolet	USA	GM
+44	4G2	General Motors	USA	GM	USA	Pontiac	USA	GM
+54	4G3	General Motors	Asia	Toyota	Asia	Toyota	Asia	Toyota
+34	4G5	General Motors	USA	GM			USA	GM
+54	4GD	General Motors	Europe	Opel	Europe	Opel	Europe	Opel
+42	4GL	General Motors	USA	GM	USA	Buick	USA	GM
+42	4GT	General Motors	Asia	Isuzu	Asia	Isuzu		
+41	4J4	FCA US LLC	USA	JEEP	USA	Jeep	USA	JEEP
+74	4JG	Mercedes-Benz US International Inc	Europe	Benz	Europe	Benz	Europe	Benz
+46	4KB	General Motors	USA	GM	USA	Chevrolet	USA	GM
+40	4KD	General Motors	USA	GM	USA	GMC	USA	GM
+42	4KL	General Motors	Asia	Isuzu	Asia	Isuzu		
+49	4L0	Ford Motor Company	USA	Ford	USA	Ford	USA	Ford
+49	4M2	Ford Motor Company	USA	Ford	USA	Ford	USA	Ford
+49	4M3	Ford Motor Company	USA	Ford	USA	Ford	USA	Ford
+49	4M4	Ford Motor Company	USA	Ford	USA	Ford	USA	Ford
+87	4MB	Mitsubishi Motors North America Inc	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+58	4N2	Ford Motor Company	Asia	Nissan	Asia	Nissan	Asia	Nissan
+58	4N3	Ford Motor Company	Asia	Nissan	Asia	Nissan	Asia	Nissan
+58	4N4	Ford Motor Company	Asia	Nissan	Asia	Nissan	Asia	Nissan
+47	4NS	General Motors	USA	GM	USA	Oldsmobile	USA	GM
+43	4NT	General Motors	USA	GM	USA	Saturn	USA	GM
+42	4NU	General Motors	Asia	Isuzu	Asia	Isuzu		
+34	4NV	General Motors	USA	GM			USA	GM
+34	4NW	General Motors	USA	GM			USA	GM
+87	4P3	Mitsubishi Motors North America Inc	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+87	4P4	Mitsubishi Motors North America Inc	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+52	4S1	Isuzu Motors America LLC	Asia	Isuzu	Asia	Isuzu		
+52	4S2	Isuzu Motors America LLC	Asia	Isuzu	Asia	Isuzu		
+73	4S3	Subaru of Indiana Automotive Inc.	Asia	Subaru	Asia	Subaru	Asia	Subaru
+73	4S4	Subaru of Indiana Automotive Inc.	Asia	Subaru	Asia	Subaru	Asia	Subaru
+52	4S5	Isuzu Motors America LLC	Asia	Isuzu	Asia	Isuzu		
+74	4S6	Isuzu Technical Center of America Inc	Asia	Honda	Asia	Honda	Asia	Honda
+76	4T1	Toyota Motor Manufacturing Kentucky Inc	Asia	Lexus	Asia	Lexus	Asia	Lexus
+76	4T1	Toyota Motor Manufacturing Kentucky Inc	Asia	Scion	Asia	Scion	Asia	Scion
+79	4T1	Toyota Motor Manufacturing Kentucky Inc	Asia	Toyota	Asia	Toyota	Asia	Toyota
+94	4T1	China First Automobile Group Company	Domestic	ToyotaChina	Asia	Toyota	Domestic	ToyotaChina
+76	4T2	Toyota Motor Manufacturing Kentucky Inc	Asia	Scion	Asia	Scion	Asia	Scion
+79	4T2	Toyota Motor Manufacturing Kentucky Inc	Asia	Toyota	Asia	Toyota	Asia	Toyota
+76	4T3	Toyota Motor Manufacturing Kentucky Inc	Asia	Scion	Asia	Scion	Asia	Scion
+79	4T3	Toyota Motor Manufacturing Kentucky Inc	Asia	Toyota	Asia	Toyota	Asia	Toyota
+78	4T4	Toyota Motor Mfg Northern Kentucky Inc	Asia	Toyota	Asia	Toyota	Asia	Toyota
+63	4TA	Toyota Auto Body Co Inc	Asia	Toyota	Asia	Toyota	Asia	Toyota
+56	4TJ	Texan Truck Body	Asia	Toyota	Asia	Toyota	Asia	Toyota
+28	4TX	Tesla Inc.			USA	Tesla		
+61	4US	BMW Manufacturing Co LLC	Europe	BMW	Europe	Bmw	Europe	Bmw
+69	4V1	Volvo Trucks North America	Europe	Volvo	Europe	Volvo	Europe	Volvo
+69	4V2	Volvo Trucks North America	Europe	Volvo	Europe	Volvo	Europe	Volvo
+69	4V3	Volvo Trucks North America	Europe	Volvo	Europe	Volvo	Europe	Volvo
+69	4V4	Volvo Trucks North America	Europe	Volvo	Europe	Volvo	Europe	Volvo
+69	4V5	Volvo Trucks North America	Europe	Volvo	Europe	Volvo	Europe	Volvo
+69	4V6	Volvo Trucks North America	Europe	Volvo	Europe	Volvo	Europe	Volvo
+69	4V7	Volvo Trucks North America	Europe	Volvo	Europe	Volvo	Europe	Volvo
+69	4V8	Volvo Trucks North America	Europe	Volvo	Europe	Volvo	Europe	Volvo
+69	4VA	Volvo Trucks North America	Europe	Volvo	Europe	Volvo	Europe	Volvo
+69	4VB	Volvo Trucks North America	Europe	Volvo	Europe	Volvo	Europe	Volvo
+69	4VC	Volvo Trucks North America	Europe	Volvo	Europe	Volvo	Europe	Volvo
+69	4VD	Volvo Trucks North America	Europe	Volvo	Europe	Volvo	Europe	Volvo
+69	4VE	Volvo Trucks North America	Europe	Volvo	Europe	Volvo	Europe	Volvo
+69	4VF	Volvo Trucks North America	Europe	Volvo	Europe	Volvo	Europe	Volvo
+69	4VG	Volvo Trucks North America	Europe	Volvo	Europe	Volvo	Europe	Volvo
+69	4VH	Volvo Trucks North America	Europe	Volvo	Europe	Volvo	Europe	Volvo
+69	4VJ	Volvo Trucks North America	Europe	Volvo	Europe	Volvo	Europe	Volvo
+69	4VK	Volvo Trucks North America	Europe	Volvo	Europe	Volvo	Europe	Volvo
+34	4W1	General Motors	USA	GM			USA	GM
+34	4W2	General Motors	USA	GM			USA	GM
+34	4W3	General Motors	USA	GM			USA	GM
+34	4W4	General Motors	USA	GM			USA	GM
+34	4W5	General Motors	USA	GM			USA	GM
+74	55S	Mercedes-Benz US International Inc	Europe	Benz	Europe	Benz	Europe	Benz
+74	55W	Mercedes-Benz US International Inc	Europe	Benz	Europe	Benz	Europe	Benz
+76	58A	Toyota Motor Manufacturing Kentucky Inc	Asia	Lexus	Asia	Lexus	Asia	Lexus
+59	5AF	ARO of America Inc	Europe	FordEU	USA	Ford	Europe	FordEU
+57	5BP	Solectria Corp	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+65	5BZ	Nissan Motor Mfg Corp USA	Asia	Nissan	Asia	Nissan	Asia	Nissan
+72	5DH	Freightliner Custom Chassis Corp	Europe	Benz	Europe	Benz	Europe	Benz
+55	5F2	Ford Motor Company	Asia	Mazda	Asia	Mazda	Asia	Mazda
+71	5FN	Honda Manufacturing of Alabama LLC	Asia	Honda	Asia	Honda	Asia	Honda
+71	5FP	Honda Manufacturing of Alabama LLC	Asia	Honda	Asia	Honda	Asia	Honda
+71	5FR	Honda Manufacturing of Alabama LLC	Asia	Acura	Asia	Acura	Asia	Acura
+71	5FS	Honda Manufacturing of Alabama LLC	Asia	Acura	Asia	Acura	Asia	Acura
+34	5G1	General Motors	USA	GM			USA	GM
+34	5G2	General Motors	USA	GM			USA	GM
+34	5G3	General Motors	USA	GM			USA	GM
+34	5G4	General Motors	USA	GM			USA	GM
+34	5G5	General Motors	USA	GM			USA	GM
+34	5G6	General Motors	USA	GM			USA	GM
+34	5G7	General Motors	USA	GM			USA	GM
+54	5G8	General Motors	Asia	Holden	Asia	Holden	Asia	Holden
+42	5GA	General Motors	USA	GM	USA	Buick	USA	GM
+34	5GB	General Motors	USA	GM			USA	GM
+34	5GC	General Motors	USA	GM			USA	GM
+34	5GD	General Motors	USA	GM			USA	GM
+34	5GJ	General Motors	USA	GM			USA	GM
+34	5GK	General Motors	USA	GM			USA	GM
+34	5GM	General Motors	USA	GM			USA	GM
+43	5GN	General Motors	USA	GM	USA	Hummer	USA	GM
+34	5GR	General Motors	USA	GM			USA	GM
+43	5GT	General Motors	USA	GM	USA	Hummer	USA	GM
+43	5GZ	General Motors	USA	GM	USA	Saturn	USA	GM
+61	5J0	Honda of America Mfg Inc	Asia	Acura	Asia	Acura	Asia	Acura
+73	5J6	Honda of America Mfg Inc	Domestic	GZHonda	Asia	Honda	Domestic	GZHonda
+61	5J6	Honda of America Mfg Inc	Asia	Honda	Asia	Honda	Asia	Honda
+61	5J7	Honda of America Mfg Inc	Asia	Honda	Asia	Honda	Asia	Honda
+61	5J8	Honda of America Mfg Inc	Asia	Acura	Asia	Acura	Asia	Acura
+74	5JG	Trailer Corporation of America Inc	Europe	Benz	Europe	Benz	Europe	Benz
+71	5KB	Honda Manufacturing of Alabama LLC	Asia	Honda	Asia	Honda	Asia	Honda
+71	5KC	Honda Manufacturing of Alabama LLC	Asia	Acura	Asia	Acura	Asia	Acura
+49	5L1	Ford Motor Company	USA	Ford	USA	Ford	USA	Ford
+49	5LD	Ford Motor Company	USA	Ford	USA	Ford	USA	Ford
+49	5LM	Ford Motor Company	USA	Ford	USA	Ford	USA	Ford
+59	5LM	Ford Motor Company	Europe	FordEU	USA	Ford	Europe	FordEU
+49	5LT	Ford Motor Company	USA	Ford	USA	Ford	USA	Ford
+65	5N1	Nissan Motor Mfg Corp USA	Asia	Nissan	Asia	Nissan	Asia	Nissan
+71	5N1	Nissan Motor Mfg Corp USA	Asia	Infiniti	Asia	Infiniti	Asia	Infiniti
+71	5N2	Nissan Motor Mfg Corp USA	Asia	Infiniti	Asia	Infiniti	Asia	Infiniti
+71	5N3	Nissan Motor Mfg Corp USA	Asia	Infiniti	Asia	Infiniti	Asia	Infiniti
+59	5NL	Muletuf Trailer Mfg	Asia	Nissan	Asia	Nissan	Asia	Nissan
+82	5NM	Hyundai Motor Manufacturing Alabama LLC	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+82	5NP	Hyundai Motor Manufacturing Alabama LLC	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+41	5PV	Hino Motors Mfg USA Inc	Asia	Hino				
+54	5S3	General Motors	Europe	Saab	Europe	Saab	Europe	Saab
+58	5S4	Subaru Corporation	Asia	Subaru	Asia	Subaru	Asia	Subaru
+76	5SA	Suzuki Manufacturing of America Corp	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+78	5TB	Toyota Motor Manufacturing Indiana Inc	Asia	Toyota	Asia	Toyota	Asia	Toyota
+75	5TD	Toyota Motor Manufacturing Indiana Inc	Asia	Scion	Asia	Scion	Asia	Scion
+78	5TD	Toyota Motor Manufacturing Indiana Inc	Asia	Toyota	Asia	Toyota	Asia	Toyota
+94	5TD	China First Automobile Group Company	Domestic	ToyotaChina	Asia	Toyota	Domestic	ToyotaChina
+77	5TE	Toyota Motor Manufacturing California	Asia	Toyota	Asia	Toyota	Asia	Toyota
+76	5TF	Toyota Motor Manufacturing Texas Inc	Asia	Toyota	Asia	Toyota	Asia	Toyota
+61	5UM	BMW Manufacturing Co LLC	Europe	BMW	Europe	Bmw	Europe	Bmw
+61	5UX	BMW Manufacturing Co LLC	Europe	BMW	Europe	Bmw	Europe	Bmw
+67	5XX	Kia Motors Manufacturing Georgia Inc	Asia	Kia	Asia	Kia	Asia	Kia
+67	5XY	Kia Motors Manufacturing Georgia Inc	Asia	Kia	Asia	Kia	Asia	Kia
+67	5XZ	Kia Motors Manufacturing Georgia Inc	Asia	Kia	Asia	Kia	Asia	Kia
+67	5Y0	Kia Motors Manufacturing Georgia Inc	Asia	Kia	Asia	Kia	Asia	Kia
+64	5Y2	New United Motor Manufacturing Inc	USA	GM	USA	Pontiac	USA	GM
+75	5YF	Toyota Motor Manufacturing Mississippi	Asia	Scion	Asia	Scion	Asia	Scion
+78	5YF	Toyota Motor Manufacturing Mississippi	Asia	Toyota	Asia	Toyota	Asia	Toyota
+94	5YF	China First Automobile Group Company	Domestic	ToyotaChina	Asia	Toyota	Domestic	ToyotaChina
+28	5YJ	Tesla Inc.			USA	Tesla		
+61	5YM	BMW Manufacturing Co LLC	Europe	BMW	Europe	Bmw	Europe	Bmw
+65	5Z6	Nissan Motor Mfg Corp USA	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+47	6AT	Lincoln Electric Co Pty Ltd			USA	Lincoln		
+80	6F1	Renault (Australia) Pty Limited	Europe	Renault	Europe	Renault	Europe	Renault
+80	6F3	Renault (Australia) Pty Limited	Europe	Peugeot	Europe	Peugeot	Europe	Peugeot
+73	6F4	Nissan Motor Co Australia Pty Ltd	Asia	Nissan	Asia	Nissan	Asia	Nissan
+83	6F6	Mitsubishi Motors Australia Ltd	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+60	6FB	Tracer Trailers Pty Ltd	Asia	FordAU	USA	Ford	Asia	FordAU
+67	6FP	Ford Motor Co of Australia Ltd	Asia	FordAU	USA	Ford	Asia	FordAU
+71	6FP	Ford Motor Co of Australia Ltd	Europe	FordEU	USA	Ford	Europe	FordEU
+67	6FR	Ford Motor Co of Australia Ltd	Asia	FordAU	USA	Ford	Asia	FordAU
+67	6FS	Ford Motor Co of Australia Ltd	Asia	FordAU	USA	Ford	Asia	FordAU
+67	6FT	Ford Motor Co of Australia Ltd	Asia	FordAU	USA	Ford	Asia	FordAU
+54	6G1	GM Holden Ltd.	Asia	Holden	Asia	Holden	Asia	Holden
+53	6G2	GM Holden Ltd	Asia	Holden	Asia	Holden	Asia	Holden
+45	6G3	GM Holden Ltd	USA	GM	USA	Chevrolet	USA	GM
+58	6H8	GM Holdens Pty Ltd	Asia	Holden	Asia	Holden	Asia	Holden
+58	6HH	GM Holdens Pty Ltd	Asia	Holden	Asia	Holden	Asia	Holden
+57	6JT	Jeep Australia Pty Limited	USA	JEEP	USA	Jeep	USA	JEEP
+57	6JV	Jeep Australia Pty Limited	USA	JEEP	USA	Jeep	USA	JEEP
+43	6L4	Lotus Caravans Pty Ltd			Europe	Lotus		
+83	6MM	Mitsubishi Motors Australia Ltd	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+67	6MP	Ford Motor Co of Australia Ltd	Asia	FordAU	USA	Ford	Asia	FordAU
+52	6N3	Saturn Quality Trailers	USA	GM	USA	Saturn	USA	GM
+54	6T1	AMI Toyota Ltd	Asia	Toyota	Asia	Toyota	Asia	Toyota
+54	6T2	AMI Toyota Ltd	Asia	Toyota	Asia	Toyota	Asia	Toyota
+54	6T3	AMI Toyota Ltd	Asia	Toyota	Asia	Toyota	Asia	Toyota
+70	6TB	Bert Flood Motorsports Pty Ltd	Asia	Toyota	Asia	Toyota	Asia	Toyota
+85	7A1	Mitsubishi Motors New Zealand Ltd	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+68	7A2	Mazda Motors Of New Zealand Ltd	Asia	Mazda	Asia	Mazda	Asia	Mazda
+62	7A3	Honda New Zealand Limited	Asia	Honda	Asia	Honda	Asia	Honda
+66	7A4	Toyota New Zealand Limited	Asia	Toyota	Asia	Toyota	Asia	Toyota
+79	7A5	Ford Motor Company Of New Zealand  Ltd	Europe	FordEU	USA	Ford	Europe	FordEU
+61	7A6	Subaru (Aust) Pty Ltd	Asia	Subaru	Asia	Subaru	Asia	Subaru
+62	7A7	Nissan New Zealand Ltd	Asia	Nissan	Asia	Nissan	Asia	Nissan
+71	7A8	Land Transport Safety Authority	Asia	Nissan	Asia	Nissan	Asia	Nissan
+68	7AT	New Zealand Transport Agency	Asia	Nissan	Asia	Nissan	Asia	Nissan
+62	7B1	Suzuki New Zealand Ltd	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+69	7B2	Nissan Diesel New Zealand Ltd	Asia	Nissan	Asia	Nissan	Asia	Nissan
+60	7B3	BMW New Zealand Limited	Europe	BMW	Europe	Bmw	Europe	Bmw
+60	7B4	Blue Wing Honda Limited	Asia	Honda	Asia	Honda	Asia	Honda
+66	7B5	Toyota New Zealand Limited	Asia	Toyota	Asia	Toyota	Asia	Toyota
+62	7B6	Honda New Zealand Limited	Asia	Honda	Asia	Honda	Asia	Honda
+85	7BC	Mitsubishi Motors New Zealand Ltd	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+85	7BF	Mitsubishi Motors New Zealand Ltd	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+71	7FA	Honda Manufacturing of Indiana LLC	Asia	Honda	Asia	Honda	Asia	Honda
+28	7G2	Tesla Inc.			USA	Tesla		
+51	7H4	Hino Motors Manufacturing USA Inc	Asia	Hino				
+58	7J6	Blue Moon Welding LLC	Europe	BMW	Europe	Bmw	Europe	Bmw
+71	7JD	Volvo Car US Operations Inc.	Europe	Volvo	Europe	Volvo	Europe	Volvo
+71	7JR	Volvo Car US Operations Inc.	Europe	Volvo	Europe	Volvo	Europe	Volvo
+69	8A1	Renault Argentina SA	Europe	Renault	Europe	Renault	Europe	Renault
+58	8A4	Sevel Argentina SA	Europe	Fiat	Europe	Fiat	Europe	Fiat
+86	8AC	Mercedes-Benz Argentina S.A.	Europe	Benz_Sprinter	Europe	Benz	Europe	Benz_Sprinter
+77	8AD	Peugeot-Citroen Argentina SA	Europe	Peugeot	Europe	Peugeot	Europe	Peugeot
+77	8AE	Peugeot-Citroen Argentina SA	Europe	Peugeot	Europe	Peugeot	Europe	Peugeot
+49	8AF	Ford Argentina SCA	USA	Ford	USA	Ford	USA	Ford
+69	8AG	General Motors De Argentina Srl	USA	BrazilGM	USA	Chevrolet	USA	GM
+59	8AJ	Toyota Argentina SA	Asia	Toyota	Asia	Toyota	Asia	Toyota
+71	8AK	General Motors De Argentina Srl	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+61	8AN	Nissan Argentina S.A.	Asia	Nissan	Asia	Nissan	Asia	Nissan
+70	8AP	FCA Automobiles Argentina S.A.	Europe	Fiat	Europe	Fiat	Europe	Fiat
+58	8AS	Sevel Argentina SA	Europe	Fiat	Europe	Fiat	Europe	Fiat
+57	8AV	Volkswagen Argentina SA	Europe	VW	Europe	VW	Europe	VW
+48	8AW	BrazilVW	Europe	BrazilVW	Europe	VW	Europe	VW
+64	8AW	Ching Chung Motor Co Ltd	Europe	VW_CV	Europe	VW	Europe	VW_CV
+57	8AX	Volkswagen Argentina SA	Europe	VW	Europe	VW	Europe	VW
+57	8AY	Volkswagen Argentina SA	Europe	VW	Europe	VW	Europe	VW
+57	8AZ	Volkswagen Argentina SA	Europe	VW	Europe	VW	Europe	VW
+59	8B4	Mercedes-Benz Argentina S.A.	USA	JEEP	USA	Jeep	USA	JEEP
+58	8B9010	R & O Valle Srl	Europe	Benz	Europe	Benz	Europe	Benz
+58	8B9010	R & O Valle Srl	Europe	Fiat	Europe	Fiat	Europe	Fiat
+67	8B9010	R & O Valle Srl	Europe	Peugeot	Europe	Peugeot	Europe	Peugeot
+67	8B9010	R & O Valle Srl	Europe	Renault	Europe	Renault	Europe	Renault
+52	8B9010	R & O Valle Srl	Europe	VW	Europe	VW	Europe	VW
+77	8BC	Peugeot-Citroen Argentina SA	Europe	Citroen	Europe	Citroen	Europe	Citroen
+86	8BN	Mercedes-Benz Argentina S.A.	Europe	Benz_Sprinter	Europe	Benz	Europe	Benz_Sprinter
+68	8BT	Mercedes-Benz Argentina S.A.	Europe	Benz	Europe	Benz	Europe	Benz
+66	8C3	Honda Motor de Argentina S.A.	Asia	Honda	Asia	Honda	Asia	Honda
+65	8CH	Honda Motor de Argentina S A	Asia	Honda	Asia	Honda	Asia	Honda
+78	8G1	Automotores Franco Chilena SA	Europe	Peugeot	Europe	Peugeot	Europe	Peugeot
+49	8GG	General Motors Chile SA	USA	BrazilGM			USA	GM
+40	8L0	Aymesa SA	Asia	Kia	Asia	Kia	Asia	Kia
+63	8LA	Omnibus BB Transportes SA	USA	BrazilGM	USA	Chevrolet	USA	GM
+63	8LB	Omnibus BB Transportes SA	USA	BrazilGM	USA	Chevrolet	USA	GM
+53	8LB	Omnibus BB Transportes SA	Asia	Isuzu	Asia	Isuzu		
+40	8LC	Aymesa SA	Asia	Kia	Asia	Kia	Asia	Kia
+45	8LD	Omnibus BB Transportes SA	USA	GM			USA	GM
+65	8LD	Omnibus BB Transportes SA	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+37	8LE	Maresa	USA	Ford	USA	Ford	USA	Ford
+43	8LE	Maresa	Asia	Mazda	Asia	Mazda	Asia	Mazda
+46	8LE	Maresa	Asia	Toyota	Asia	Toyota	Asia	Toyota
+37	8LF	Maresa	USA	Ford	USA	Ford	USA	Ford
+43	8LF	Maresa	Asia	Mazda	Asia	Mazda	Asia	Mazda
+46	8LF	Maresa	Asia	Toyota	Asia	Toyota	Asia	Toyota
+40	8LG	Aymesa SA	Asia	Kia	Asia	Kia	Asia	Kia
+55	8LH	General Motors Del Ecuador SA	USA	BrazilGM			USA	GM
+63	8XA	Toyota De Venezuela C A	Asia	Toyota	Asia	Toyota	Asia	Toyota
+63	8XB	Toyota De Venezuela C A	Asia	Toyota	Asia	Toyota	Asia	Toyota
+63	8XC	Toyota De Venezuela C A	Asia	Toyota	Asia	Toyota	Asia	Toyota
+56	8XD	Ford Motor de Venezuela SA	USA	Ford	USA	For	USA	Ford
+57	8XE	Mack De Venezuela CA	Asia	Honda	Asia	Honda	Asia	Honda
+57	8XH	Mack De Venezuela CA	Asia	Honda	Asia	Honda	Asia	Honda
+75	8Y1	Constructora Venezolana De	Europe	Renault	Europe	Renault	Europe	Renault
+68	8Y3	Chrysler de Venezuela LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+59	8Y3	Chrysler de Venezuela LLC	USA	Dodge	USA	Dodge	USA	Dodge
+65	8Y3	Chrysler de Venezuela LLC	Europe	Fiat	Europe	Fiat	Europe	Fiat
+59	8Y4	Chrysler de Venezuela LLC	USA	Dodge	USA	Dodge	USA	Dodge
+56	8Y4	Chrysler de Venezuela LLC	USA	JEEP	USA	Jeep	USA	JEEP
+59	8Y8	Chrysler de Venezuela LLC	USA	Dodge	USA	Dodge	USA	Dodge
+56	8Y8	Chrysler de Venezuela LLC	USA	JEEP	USA	Jeep	USA	JEEP
+40	8YG	General Motors	USA	BrazilGM			USA	GM
+57	8YP	Ford Motor de Venezuela SA	USA	Ford	USA	Ford	USA	Ford
+57	8YT	Ford Motor de Venezuela SA	USA	Ford	USA	Ford	USA	Ford
+63	8Z1	General Motors Venezolana	USA	BrazilGM	USA	Chevrolet	USA	GM
+63	8ZB	General Motors Venezolana	USA	BrazilGM	USA	Chevrolet	USA	GM
+63	8ZC	General Motors Venezolana	USA	BrazilGM	USA	Chevrolet	USA	GM
+66	8ZN	General Motors Of Venezolana	USA	BrazilGM	USA	Chevrolet	USA	GM
+89	935	Peugeot Citroen Do Brasil Automoveis Ltd	Europe	Citroen	Europe	Citroen	Europe	Citroen
+89	935	Peugeot Citroen Do Brasil Automoveis Ltd	Europe	Peugeot	Europe	Peugeot	Europe	Peugeot
+89	936	Peugeot Citroen Do Brasil Automoveis Ltd	Europe	Peugeot	Europe	Peugeot	Europe	Peugeot
+66	937	Chrysler Do Brasil Ltda	USA	Chrysler	USA	Chrysler	USA	Chrysler
+67	93C	General Motors do Brasil Ltda	USA	BrazilGM	USA	Chevrolet	USA	GM
+68	93H	Honda Automoveis do Brasil Ltda	Asia	Honda	Asia	Honda	Asia	Honda
+56	93R	Ford Motor Co Brasil Ltda	USA	Ford	USA	Ford	USA	Ford
+61	93T	General Motors do Brasil Ltda	USA	BrazilGM	USA	GMC	USA	GM
+73	93U	Volkswagen do Brasil Industria de	Europe	Audi	Europe	AUDI	Europe	Audi
+67	93U	Volkswagen do Brasil Industria de	Europe	VW	Europe	VW	Europe	VW
+81	93X	Mmc Automotores Do Brasil S/A	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+80	93Y	Renault Do Brasil Automoveis SA	Europe	Renault	Europe	Renault	Europe	Renault
+72	94D	Nissan Do Brasil Automobeis Ltda	Asia	Nissan	Asia	Nissan	Asia	Nissan
+74	953	Volkswagen Caminhoes E Onibus Ind.Com掳	Europe	VW	Europe	VW	Europe	VW
+68	95P	Caoa Montadora Veiculos A	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+85	971	Jaguar E Land Rover Brasil Importacao E	Europe	Jaguar	Europe	Jaguar	Europe	Jaguar
+61	988	Fiat Automoveis Ltda.	Europe	Fiat	Europe	Fiat	Europe	Fiat
+52	988	Fiat Automoveis Ltda.	USA	JEEP	USA	Jeep	USA	JEEP
+55	98M	BMW do Brasil Ltda	Europe	BMW	Europe	Bmw	Europe	Bmw
+78	99A	Audi Do Brasil Industria E Comercio de	Europe	Audi	Europe	AUDI	Europe	Audi
+94	99J	Jaguar E Land Rover Brasil Importacao E	Europe	LandRover	Europe	LandRover	Europe	LandRover
+53	9BC	FCA US LLC	USA	Chrysler	USA	Chrysler	USA	Chrysler
+58	9BD	Fiat Automoveis SA	Europe	Fiat	Europe	Fiat	Europe	Fiat
+62	9BE	Fiat Diesel Brasil S/A	Europe	Fiat	Europe	Fiat	Europe	Fiat
+62	9BF	Ford Motor Company Brasil Ltda.	USA	Ford	USA	Ford	USA	Ford
+55	9BG	General Motors Do Brasil Ltda	USA	BrazilGM			USA	GM
+76	9BH	Hyundai Motor Brasil Montadora De	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+68	9BM	Mercedes-Benz do Brazil Ltda	Europe	Benz	Europe	Benz	Europe	Benz
+60	9BR	Toyota Do Brasil S/A	Asia	Toyota	Asia	Toyota	Asia	Toyota
+47	9BS	Scania Latin America Ltda	Europe	Scania				
+62	9BT	Ford Motor Company Brasil Ltda.	USA	Ford	USA	Ford	USA	Ford
+67	9BW	Volkswagen do Brasil Industria de	Europe	VW	Europe	VW	Europe	VW
+73	9BW	Volkswagen do Brasil Industria de	Europe	VW_CV	Europe	VW	Europe	VW_CV
+67	9DB	Mercedes-Benz Do Brasil S/A	Europe	Benz	Europe	Benz	Europe	Benz
+67	9DW	Volkswagen do Brasil Industria de	Europe	VW	Europe	VW	Europe	VW
+56	9DZ	Kia Motors Do Brasil Ltda	Asia	Kia	Asia	Kia	Asia	Kia
+56	9F3	Hino Motors Manufacturing Colombia S A	Asia	Hino				
+40	9F4	Hino Motors Canada Ltd	Asia	Hino				
+72	9F9084	CIA Autoensamble Nissan Ltda.	Asia	Nissan	Asia	Nissan	Asia	Nissan
+72	9F9385	Ferrari Crane S.A.S.	Europe	Ferrari	Europe	Ferrari	Europe	Ferrari
+71	9FA	Compania Colombiana Automotiriz SA	Asia	Mazda	Asia	Mazda	Asia	Mazda
+86	9FA	Compania Colombiana Automotiriz SA	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+41	9FB	Sofasa SA	Europe	Dacia	Europe	Dacia		
+58	9FB	Sofasa SA	Europe	Renault	Europe	Renault	Europe	Renault
+65	9FC	Compania Colombiana Automotiriz SA	USA	Ford	USA	Ford	USA	Ford
+71	9FC	Compania Colombiana Automotiriz SA	Asia	Mazda	Asia	Mazda	Asia	Mazda
+49	9FH	Sofasa SA	Asia	Toyota	Asia	Toyota	Asia	Toyota
+65	9FJ	Compania Colombiana Automotiriz SA	USA	Ford	USA	Ford	USA	Ford
+71	9FJ	Compania Colombiana Automotiriz SA	Asia	Mazda	Asia	Mazda	Asia	Mazda
+86	9FJ	Compania Colombiana Automotiriz SA	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+67	9FT	Suzuki Motor de Colombia SA	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+80	9G1	Sofasa (Sociedad De Fabrication	Europe	Renault	Europe	Renault	Europe	Renault
+54	9GA	General Motors Colmotores SA	USA	BrazilGM			USA	GM
+48	9GB	General Motors Colmotores SA	USA	GM			USA	GM
+48	9GC	General Motors Colmotores SA	USA	GM			USA	GM
+48	9GD	General Motors Colmotores SA	USA	GM			USA	GM
+56	9GD	General Motors Colmotores SA	Asia	Isuzu	Asia	Isuzu		
+65	9U1	Sevel Uruguay SA	Europe	Peugeot	Europe	Peugeot	Europe	Peugeot
+58	9U3	Bognor SA	Europe	Peugeot	Europe	Peugeot	Europe	Peugeot
+58	9U4	Nordex SA	Europe	Renault	Europe	Renault	Europe	Renault
+58	9U5	Nordex SA	Europe	Renault	Europe	Renault	Europe	Renault
+58	9U6	Nordex SA	Europe	Peugeot	Europe	Peugeot	Europe	Peugeot
+58	9U7	Oferol SA	Europe	Citroen	Europe	Citroen	Europe	Citroen
+60	9UJ	Chery Socma	Domestic	Chery	Domestic	Chery	Domestic	Chery
+60	9UV	KIA Motors Uruguay Corp. S.A.	Asia	Kia	Asia	Kia	Asia	Kia
+60	9UW	KIA Motors Uruguay Corp. S.A.	Asia	Kia	Asia	Kia	Asia	Kia
+60	9UX	KIA Motors Uruguay Corp. S.A.	Asia	Kia	Asia	Kia	Asia	Kia
+46	9V2	Bognor SA	Europe	BMW	Europe	Bmw	Europe	Bmw
+58	9V8	Nordex SA	Europe	Peugeot	Europe	Peugeot	Europe	Peugeot
+67	AA9PR1	Volvo Southern Africa	Europe	Volvo	Europe	Volvo	Europe	Volvo
+60	AA9RJ1	Daewoo Heavy Industries Ltd	Asia	Daewoo	Asia	Daewoo		
+74	AAA	Volkswagen of South Africa Pty Ltd	Europe	Audi	Europe	AUDI	Europe	Audi
+68	AAV	Volkswagen of South Africa Pty Ltd	Europe	VW	Europe	VW	Europe	VW
+65	ABM	Bmw (South Africa) (Pty) Ltd	Europe	BMW	Europe	Bmw	Europe	Bmw
+70	ADB	Mercedes-Benz Of South America	Europe	Benz	Europe	Benz	Europe	Benz
+54	ADM	General Motors S African (Pty) Ltd	USA	GM			USA	GM
+62	ADM	General Motors S African (Pty) Ltd	Asia	Isuzu	Asia	Isuzu		
+74	ADM	General Motors S African (Pty) Ltd	Europe	Opel	Europe	Opel	Europe	Opel
+59	ADN	Nissan SA (Pty) Ltd	Asia	Nissan	Asia	Nissan	Asia	Nissan
+58	AFA	Samcor (Pretoria) (Pty) Ltd	USA	Ford	USA	Ford	USA	Ford
+65	AFM	Ford Motor Company of SA (Pty) Ltd	USA	Ford	USA	Ford	USA	Ford
+44	AFZ	Fiat	Europe	Fiat	Europe	Fiat	Europe	Fiat
+54	AGM	General Motors S African (Pty) Ltd	USA	GM			USA	GM
+35	AHH	Toyota SA Mfg Ltd	Asia	Hino				
+57	AHT	Toyota SA Mfg Ltd	Asia	Toyota	Asia	Toyota	Asia	Toyota
+89	AJ1	Safar (Ste Africaine De Fabricationautom	Europe	Renault	Europe	Renault	Europe	Renault
+57	ASV	Toyota SA Mfg Ltd	Asia	Toyota	Asia	Toyota	Asia	Toyota
+94	ASV	China First Automobile Group Company	Domestic	ToyotaChina	Asia	Toyota	Domestic	ToyotaChina
+87	AXM	Mitsubishi Motors North America Inc	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+44	AXN	ICAR	Asia	Nissan	Asia	Nissan	Asia	Nissan
+77	BA1	Sacma (Sociedade Angolana De	Europe	Renault	Europe	Renault	Europe	Renault
+67	BF0	Honda Motorcycle Kenya Limited	Asia	Honda	Asia	Honda	Asia	Honda
+73	BL1	Honda Automobile Western Africa Ltd.	Asia	Honda	Asia	Honda	Asia	Honda
+50	BR3	Mitsubishi FUSO Truck & Bus Corp	Asia	Fuso				
+77	CA0	Toyota Motor Engineering Egypt S.A.E.	Asia	Toyota	Asia	Toyota	Asia	Toyota
+40	CA1	General Motors Egypt	USA	GM			USA	GM
+40	CA2	General Motors Egypt	USA	GM			USA	GM
+52	CA5	Suzuki Egypt	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+52	CA6	Suzuki Egypt	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+70	CF9CU1	Kia Motors Manufacturing Georgia Inc	Asia	Kia	Asia	Kia	Asia	Kia
+55	CFH	Toyota Du Maroc	Asia	Toyota	Asia	Toyota	Asia	Toyota
+47	CGK	KIA Motors Maroc	Asia	Kia	Asia	Kia	Asia	Kia
+46	CKV	Nissan	Asia	Nissan	Asia	Nissan	Asia	Nissan
+81	CM1	Stia (Ste Tunisienne D'Industrie	Europe	Renault	Europe	Renault	Europe	Renault
+69	DAA	Fiat Auto Egypt Industrial Co	Europe	Fiat	Europe	Fiat	Europe	Fiat
+53	DAB	Acva / BMW Plant	Europe	BMW	Europe	Bmw	Europe	Bmw
+74	DG1	Somaca (Ste. Marocaine De	Europe	Renault	Europe	Renault	Europe	Renault
+74	GA1	Somacoa (Ste. Malgache De	Europe	Renault	Europe	Renault	Europe	Renault
+46	GGH	Toyota	Asia	Toyota	Asia	Toyota	Asia	Toyota
+46	J81	Isuzu Motor Co	USA	GM	USA	Chevrolet	USA	GM
+44	J82	Isuzu Motor Co	USA	GM	USA	Pontiac	USA	GM
+42	J87	Isuzu Motor Co	Asia	Isuzu	Asia	Isuzu		
+42	J8A	Isuzu Motor Co	Asia	Isuzu	Asia	Isuzu		
+46	J8B	Isuzu Motor Co	USA	GM	USA	Chevrolet	USA	GM
+42	J8C	Isuzu Motor Co	Asia	Isuzu	Asia	Isuzu		
+40	J8D	Isuzu Motor Co	USA	GM	USA	GMC	USA	GM
+42	J8D	Isuzu Motor Co	Asia	Isuzu	Asia	Isuzu		
+42	J8E	Isuzu Motor Co	Asia	Isuzu	Asia	Isuzu		
+42	J8F	Isuzu Motor Co	Asia	Isuzu	Asia	Isuzu		
+42	J8G	Isuzu Motor Co	Asia	Isuzu	Asia	Isuzu		
+42	J8H	Isuzu Motor Co	Asia	Isuzu	Asia	Isuzu		
+42	J8J	Isuzu Motor Co	USA	GM	USA	Buick	USA	GM
+42	J8K	Isuzu Motor Co	Asia	Isuzu	Asia	Isuzu		
+42	J8L	Isuzu Motor Co	Asia	Isuzu	Asia	Isuzu		
+42	J8M	Isuzu Motor Co	Asia	Isuzu	Asia	Isuzu		
+42	J8N	Isuzu Motor Co	Asia	Isuzu	Asia	Isuzu		
+42	J8P	Isuzu Motor Co	Asia	Isuzu	Asia	Isuzu		
+42	J8R	Isuzu Motor Co	Asia	Isuzu	Asia	Isuzu		
+42	J8S	Isuzu Motor Co	Asia	Isuzu	Asia	Isuzu		
+42	J8T	Isuzu Motor Co	Asia	Isuzu	Asia	Isuzu		
+42	J8U	Isuzu Motor Co	Asia	Isuzu	Asia	Isuzu		
+42	J8V	Isuzu Motor Co	Asia	Isuzu	Asia	Isuzu		
+42	J8W	Isuzu Motor Co	Asia	Isuzu	Asia	Isuzu		
+42	J8X	Isuzu Motor Co	Asia	Isuzu	Asia	Isuzu		
+46	J8Y	Isuzu Motor Co	USA	GM	USA	Chevrolet	USA	GM
+46	J8Z	Isuzu Motor Co	USA	GM	USA	Chevrolet	USA	GM
+81	JA3	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+81	JA4	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+81	JA5	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+81	JA6	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+81	JA7	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+42	JAA	Isuzu Motor Co	Asia	Isuzu	Asia	Isuzu		
+42	JAB	Isuzu Motor Co	Asia	Isuzu	Asia	Isuzu		
+42	JAC	Isuzu Motor Co	Asia	Isuzu	Asia	Isuzu		
+42	JAD	Isuzu Motor Co	Asia	Isuzu	Asia	Isuzu		
+51	JAE	Isuzu Motor Co	Asia	Acura	Asia	Acura	Asia	Acura
+42	JAF	Isuzu Motor Co	Asia	Isuzu	Asia	Isuzu		
+42	JAG	Isuzu Motor Co	Asia	Isuzu	Asia	Isuzu		
+42	JAH	Isuzu Motor Co	Asia	Isuzu	Asia	Isuzu		
+42	JAJ	Isuzu Motor Co	Asia	Isuzu	Asia	Isuzu		
+42	JAK	Isuzu Motor Co	Asia	Isuzu	Asia	Isuzu		
+42	JAL	Isuzu Motor Co	Asia	Isuzu	Asia	Isuzu		
+42	JAM	Isuzu Motor Co	Asia	Isuzu	Asia	Isuzu		
+42	JAN	Isuzu Motor Co	Asia	Isuzu	Asia	Isuzu		
+42	JAP	Isuzu Motor Co	Asia	Isuzu	Asia	Isuzu		
+42	JAR	Isuzu Motor Co	Asia	Isuzu	Asia	Isuzu		
+42	JAS	Isuzu Motor Co	Asia	Isuzu	Asia	Isuzu		
+42	JAT	Isuzu Motor Co	Asia	Isuzu	Asia	Isuzu		
+42	JAU	Isuzu Motor Co	Asia	Isuzu	Asia	Isuzu		
+42	JAV	Isuzu Motor Co	Asia	Isuzu	Asia	Isuzu		
+42	JAW	Isuzu Motor Co	Asia	Isuzu	Asia	Isuzu		
+42	JAX	Isuzu Motor Co	Asia	Isuzu	Asia	Isuzu		
+42	JAY	Isuzu Motor Co	Asia	Isuzu	Asia	Isuzu		
+42	JAZ	Isuzu Motor Co	Asia	Isuzu	Asia	Isuzu		
+63	JB3	Mitsubishi Motors Corporation	USA	Dodge	USA	Dodge	USA	Dodge
+63	JB4	Mitsubishi Motors Corporation	USA	Dodge	USA	Dodge	USA	Dodge
+63	JB5	Mitsubishi Motors Corporation	USA	Dodge	USA	Dodge	USA	Dodge
+63	JB6	Mitsubishi Motors Corporation	USA	Dodge	USA	Dodge	USA	Dodge
+63	JB7	Mitsubishi Motors Corporation	USA	Dodge	USA	Dodge	USA	Dodge
+47	JC0	Mazda Motor Corp	USA	Ford	USA	Ford	USA	Ford
+47	JC1	Mazda Motor Corp	USA	Ford	USA	Ford	USA	Ford
+53	JC1	Mazda Motor Corp	Asia	Mazda	Asia	Mazda	Asia	Mazda
+47	JC2	Mazda Motor Corp	USA	Ford	USA	Ford	USA	Ford
+47	JC3	Mazda Motor Corp	USA	Ford	USA	Ford	USA	Ford
+47	JC4	Mazda Motor Corp	USA	Ford	USA	Ford	USA	Ford
+47	JC5	Mazda Motor Corp	USA	Ford	USA	Ford	USA	Ford
+47	JC6	Mazda Motor Corp	USA	Ford	USA	Ford	USA	Ford
+47	JC7	Mazda Motor Corp	USA	Ford	USA	Ford	USA	Ford
+47	JC8	Mazda Motor Corp	USA	Ford	USA	Ford	USA	Ford
+43	JD1	Daihatsu Motor Co Ltd	Asia	Daihatsu				
+43	JD2	Daihatsu Motor Co Ltd	Asia	Daihatsu				
+43	JD3	Daihatsu Motor Co Ltd	Asia	Daihatsu				
+43	JD4	Daihatsu Motor Co Ltd	Asia	Daihatsu				
+43	JD5	Daihatsu Motor Co Ltd	Asia	Daihatsu				
+43	JD6	Daihatsu Motor Co Ltd	Asia	Daihatsu				
+43	JD7	Daihatsu Motor Co Ltd	Asia	Daihatsu				
+48	JD8	Daihatsu Motor Company Ltd	Asia	Daihatsu				
+48	JDA	Daihatsu Motor Company Ltd	Asia	Daihatsu				
+85	JE3	Mitsubishi Motors Corporation	Domestic	GuangQiMit	Asia	Mitsubishi	Asia	Mitsubishi
+81	JE3	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+81	JE4	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+81	JE5	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+81	JE6	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+81	JE7	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+58	JF1	Subaru Corporation	Asia	Subaru	Asia	Subaru	Asia	Subaru
+58	JF1	Subaru Corporation	Asia	Toyota	Asia	Toyota	Asia	Toyota
+58	JF2	Subaru Corporation	Asia	Subaru	Asia	Subaru	Asia	Subaru
+58	JF3	Subaru Corporation	Asia	Subaru	Asia	Subaru	Asia	Subaru
+58	JF4	Subaru Corporation	Asia	Subaru	Asia	Subaru	Asia	Subaru
+59	JG1	Suzuki Motor Co Ltd	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+59	JG2	Suzuki Motor Co Ltd	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+59	JG7	Suzuki Motor Co Ltd	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+59	JGC	Suzuki Motor Co Ltd	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+59	JGK	Suzuki Motor Co Ltd	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+59	JGN	Suzuki Motor Co Ltd	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+59	JGT	Suzuki Motor Co Ltd	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+55	JH1	Honda Motor Co Ltd	Asia	Honda	Asia	Honda	Asia	Honda
+55	JH2	Honda Motor Co Ltd	Asia	Honda	Asia	Honda	Asia	Honda
+55	JH3	Honda Motor Co Ltd	Asia	Honda	Asia	Honda	Asia	Honda
+55	JH4	Honda Motor Co Ltd	Asia	Acura	Asia	Acura	Asia	Acura
+55	JH4	Honda Motor Co Ltd	Asia	Honda	Asia	Honda	Asia	Honda
+55	JH5	Honda Motor Co Ltd	Asia	Honda	Asia	Honda	Asia	Honda
+33	JH6	Hino Motors Ltd	Asia	Hino				
+33	JH7	Hino Motors Ltd	Asia	Hino				
+33	JH8	Hino Motors Ltd	Asia	Hino				
+33	JHA	Hino Motors Ltd	Asia	Hino				
+33	JHB	Hino Motors Ltd	Asia	Hino				
+33	JHC	Hino Motors Ltd	Asia	Hino				
+33	JHD	Hino Motors Ltd	Asia	Hino				
+33	JHE	Hino Motors Ltd	Asia	Hino				
+33	JHF	Hino Motors Ltd	Asia	Hino				
+33	JHG	Hino Motors Ltd	Asia	Hino				
+33	JHH	Hino Motors Ltd	Asia	Hino				
+33	JHJ	Hino Motors Ltd	Asia	Hino				
+33	JHK	Hino Motors Ltd	Asia	Hino				
+55	JHL	Honda Motor Co Ltd	Asia	Honda	Asia	Honda	Asia	Honda
+67	JHM	Honda Motor Co Ltd	Domestic	GZHonda	Asia	Honda	Domestic	GZHonda
+55	JHM	Honda Motor Co Ltd	Asia	Honda	Asia	Honda	Asia	Honda
+33	JHN	Hino Motors Ltd	Asia	Hino				
+33	JHP	Hino Motors Ltd	Asia	Hino				
+33	JHR	Hino Motors Ltd	Asia	Hino				
+33	JHS	Hino Motors Ltd	Asia	Hino				
+33	JHT	Hino Motors Ltd	Asia	Hino				
+33	JHU	Hino Motors Ltd	Asia	Hino				
+33	JHV	Hino Motors Ltd	Asia	Hino				
+55	JHW	Honda Motor Co Ltd	Asia	Honda	Asia	Honda	Asia	Honda
+55	JHX	Honda Motor Co Ltd	Asia	Honda	Asia	Honda	Asia	Honda
+55	JHY	Honda Motor Co Ltd	Asia	Honda	Asia	Honda	Asia	Honda
+55	JHZ	Honda Motor Co Ltd	Asia	Honda	Asia	Honda	Asia	Honda
+72	JJ3	Mitsubishi Motors Corporation	USA	Chrysler	USA	Chrysler	USA	Chrysler
+72	JJ4	Mitsubishi Motors Corporation	USA	Chrysler	USA	Chrysler	USA	Chrysler
+81	JJ5	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+72	JJ6	Mitsubishi Motors Corporation	USA	Chrysler	USA	Chrysler	USA	Chrysler
+72	JJ7	Mitsubishi Motors Corporation	USA	Chrysler	USA	Chrysler	USA	Chrysler
+50	JL0	Mitsubishi FUSO Truck & Bus Corp	Asia	Fuso				
+50	JL1	Mitsubishi FUSO Truck & Bus Corp	Asia	Fuso				
+50	JL2	Mitsubishi FUSO Truck & Bus Corp	Asia	Fuso				
+50	JL3	Mitsubishi FUSO Truck & Bus Corp	Asia	Fuso				
+50	JL4	Mitsubishi FUSO Truck & Bus Corp	Asia	Fuso				
+50	JL5	Mitsubishi FUSO Truck & Bus Corp	Asia	Fuso				
+50	JL6	Mitsubishi FUSO Truck & Bus Corp	Asia	Fuso				
+50	JL7	Mitsubishi FUSO Truck & Bus Corp	Asia	Fuso				
+50	JL8	Mitsubishi FUSO Truck & Bus Corp	Asia	Fuso				
+50	JLA	Mitsubishi FUSO Truck & Bus Corp	Asia	Fuso				
+50	JLB	Mitsubishi FUSO Truck & Bus Corp	Asia	Fuso				
+50	JLC	Mitsubishi FUSO Truck & Bus Corp	Asia	Fuso				
+50	JLD	Mitsubishi FUSO Truck & Bus Corp	Asia	Fuso				
+50	JLE	Mitsubishi FUSO Truck & Bus Corp	Asia	Fuso				
+50	JLF	Mitsubishi FUSO Truck & Bus Corp	Asia	Fuso				
+50	JLG	Mitsubishi FUSO Truck & Bus Corp	Asia	Fuso				
+50	JLH	Mitsubishi FUSO Truck & Bus Corp	Asia	Fuso				
+50	JLJ	Mitsubishi FUSO Truck & Bus Corp	Asia	Fuso				
+50	JLK	Mitsubishi FUSO Truck & Bus Corp	Asia	Fuso				
+50	JLL	Mitsubishi FUSO Truck & Bus Corp	Asia	Fuso				
+50	JLM	Mitsubishi FUSO Truck & Bus Corp	Asia	Fuso				
+50	JLN	Mitsubishi FUSO Truck & Bus Corp	Asia	Fuso				
+50	JLP	Mitsubishi FUSO Truck & Bus Corp	Asia	Fuso				
+50	JLR	Mitsubishi FUSO Truck & Bus Corp	Asia	Fuso				
+50	JLS	Mitsubishi FUSO Truck & Bus Corp	Asia	Fuso				
+50	JLT	Mitsubishi FUSO Truck & Bus Corp	Asia	Fuso				
+50	JLU	Mitsubishi FUSO Truck & Bus Corp	Asia	Fuso				
+50	JLV	Mitsubishi FUSO Truck & Bus Corp	Asia	Fuso				
+50	JLW	Mitsubishi FUSO Truck & Bus Corp	Asia	Fuso				
+50	JLX	Mitsubishi FUSO Truck & Bus Corp	Asia	Fuso				
+50	JLY	Mitsubishi FUSO Truck & Bus Corp	Asia	Fuso				
+50	JLZ	Mitsubishi FUSO Truck & Bus Corp	Asia	Fuso				
+53	JM0	Mazda Motor Corp	Asia	Mazda	Asia	Mazda	Asia	Mazda
+53	JM1	Mazda Motor Corp	Asia	Mazda	Asia	Mazda	Asia	Mazda
+53	JM2	Mazda Motor Corp	Asia	Mazda	Asia	Mazda	Asia	Mazda
+53	JM3	Mazda Motor Corp	Asia	Mazda	Asia	Mazda	Asia	Mazda
+53	JM4	Mazda Motor Corp	Asia	Mazda	Asia	Mazda	Asia	Mazda
+53	JM5	Mazda Motor Corp	Asia	Mazda	Asia	Mazda	Asia	Mazda
+53	JM6	Mazda Motor Corp	Asia	Mazda	Asia	Mazda	Asia	Mazda
+53	JM7	Mazda Motor Corp	Asia	Mazda	Asia	Mazda	Asia	Mazda
+53	JM8	Mazda Motor Corp	Asia	Mazda	Asia	Mazda	Asia	Mazda
+81	JMA	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+81	JMB	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+81	JMC	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+81	JMD	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+81	JME	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+81	JMF	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+81	JMG	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+81	JMH	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+81	JMJ	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+81	JMK	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+81	JML	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+81	JMM	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+81	JMN	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+81	JMP	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+81	JMR	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+81	JMS	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+81	JMT	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+81	JMU	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+81	JMV	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+81	JMW	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+81	JMX	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+81	JMY	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+53	JMZ	Mazda Motor Corp	Asia	Mazda	Asia	Mazda	Asia	Mazda
+59	JN1	Nissan Motor Co Ltd	Asia	Nissan	Asia	Nissan	Asia	Nissan
+62	JN1	Nissan Motor Co Ltd	Asia	NissanGTR	Asia	Nissan	Asia	Nissan
+59	JN2	Nissan Motor Co Ltd	Asia	Nissan	Asia	Nissan	Asia	Nissan
+59	JN3	Nissan Motor Co Ltd	Asia	Nissan	Asia	Nissan	Asia	Nissan
+59	JN4	Nissan Motor Co Ltd	Asia	Nissan	Asia	Nissan	Asia	Nissan
+59	JN5	Nissan Motor Co Ltd	Asia	Nissan	Asia	Nissan	Asia	Nissan
+59	JN6	Nissan Motor Co Ltd	Asia	Nissan	Asia	Nissan	Asia	Nissan
+59	JN7	Nissan Motor Co Ltd	Asia	Nissan	Asia	Nissan	Asia	Nissan
+59	JN8	Nissan Motor Co Ltd	Asia	Nissan	Asia	Nissan	Asia	Nissan
+42	JNA	Nissan Diesel Motor Co Ltd	Asia	UD				
+66	JNB	Nissan Diesel Motor Co Ltd	Asia	Nissan	Asia	Nissan	Asia	Nissan
+66	JNC	Nissan Diesel Motor Co Ltd	Asia	Nissan	Asia	Nissan	Asia	Nissan
+66	JND	Nissan Diesel Motor Co Ltd	Asia	Nissan	Asia	Nissan	Asia	Nissan
+42	JNE	Nissan Diesel Motor Co Ltd	Asia	UD				
+66	JNF	Nissan Diesel Motor Co Ltd	Asia	Nissan	Asia	Nissan	Asia	Nissan
+65	JNK	Nissan Motor Co Ltd	Asia	Infiniti	Asia	Infiniti	Asia	Infiniti
+59	JNL	Nissan Motor Co Ltd	Asia	Nissan	Asia	Nissan	Asia	Nissan
+59	JNM	Nissan Motor Co Ltd	Asia	Nissan	Asia	Nissan	Asia	Nissan
+59	JNN	Nissan Motor Co Ltd	Asia	Nissan	Asia	Nissan	Asia	Nissan
+59	JNP	Nissan Motor Co Ltd	Asia	Nissan	Asia	Nissan	Asia	Nissan
+65	JNR	Nissan Motor Co Ltd	Asia	Infiniti	Asia	Infiniti	Asia	Infiniti
+59	JNS	Nissan Motor Co Ltd	Asia	Nissan	Asia	Nissan	Asia	Nissan
+65	JNT	Nissan Motor Co Ltd	Asia	Infiniti	Asia	Infiniti	Asia	Infiniti
+59	JNU	Nissam Motor Co Ltd	Asia	Nissan	Asia	Nissan	Asia	Nissan
+59	JNV	Nissan Motor Co Ltd	Asia	Nissan	Asia	Nissan	Asia	Nissan
+59	JNW	Nissan Motor Co Ltd	Asia	Nissan	Asia	Nissan	Asia	Nissan
+65	JNX	Nissan Motor Co Ltd	Asia	Infiniti	Asia	Infiniti	Asia	Infiniti
+59	JNY	Nissan Motor Co Ltd	Asia	Nissan	Asia	Nissan	Asia	Nissan
+59	JNZ	Nissan Motor Co Ltd	Asia	Nissan	Asia	Nissan	Asia	Nissan
+81	JP3	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+81	JP4	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+81	JP5	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+81	JP6	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+81	JP7	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+66	JPB	Nissan Diesel Motor Co Ltd	Asia	Nissan	Asia	Nissan	Asia	Nissan
+66	JPC	Nissan Diesel Motor Co Ltd	Asia	Nissan	Asia	Nissan	Asia	Nissan
+66	JPD	Nissan Diesel Motor Co Ltd	Asia	Nissan	Asia	Nissan	Asia	Nissan
+55	JR1	Honda Motor Co Ltd	Asia	Honda	Asia	Honda	Asia	Honda
+55	JR2	Honda Motor Co Ltd	Asia	Honda	Asia	Honda	Asia	Honda
+55	JR3	Honda Motor Co Ltd	Asia	Honda	Asia	Honda	Asia	Honda
+55	JR4	Honda Motor Co Ltd	Asia	Honda	Asia	Honda	Asia	Honda
+55	JR5	Honda Motor Co Ltd	Asia	Honda	Asia	Honda	Asia	Honda
+55	JR6	Honda Motor Co Ltd	Asia	Honda	Asia	Honda	Asia	Honda
+55	JR7	Honda Motor Co Ltd	Asia	Honda	Asia	Honda	Asia	Honda
+55	JR8	Honda Motor Co Ltd	Asia	Honda	Asia	Honda	Asia	Honda
+59	JS2	Suzuki Motor Co Ltd	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+59	JS3	Suzuki Motor Co Ltd	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+59	JS4	Suzuki Motor Co Ltd	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+59	JSA	Suzuki Motor Co Ltd	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+59	JSL	Suzuki Motor Co Ltd	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+59	JSP	Suzuki Motor Co Ltd	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+57	JT1	Toyota Motor Corp	Asia	Toyota	Asia	Toyota	Asia	Toyota
+57	JT2	Toyota Motor Corp	Asia	Toyota	Asia	Toyota	Asia	Toyota
+57	JT3	Toyota Motor Corp	Asia	Toyota	Asia	Toyota	Asia	Toyota
+57	JT4	Toyota Motor Corp	Asia	Toyota	Asia	Toyota	Asia	Toyota
+57	JT5	Toyota Motor Corp	Asia	Toyota	Asia	Toyota	Asia	Toyota
+54	JT6	Toyota Motor Corp	Asia	Lexus	Asia	Lexus	Asia	Lexus
+57	JT6	Toyota Motor Corp	Asia	Toyota	Asia	Toyota	Asia	Toyota
+57	JT7	Toyota Motor Corp	Asia	Toyota	Asia	Toyota	Asia	Toyota
+54	JT8	Toyota Motor Corp	Asia	Lexus	Asia	Lexus	Asia	Lexus
+57	JT8	Toyota Motor Corp	Asia	Toyota	Asia	Toyota	Asia	Toyota
+57	JTA	Toyota Motor Corp	Asia	Toyota	Asia	Toyota	Asia	Toyota
+57	JTB	Toyota Motor Corp	Asia	Toyota	Asia	Toyota	Asia	Toyota
+57	JTC	Toyota Motor Corp	Asia	Toyota	Asia	Toyota	Asia	Toyota
+54	JTD	Toyota Motor Corp	Asia	Lexus	Asia	Lexus	Asia	Lexus
+54	JTD	Toyota Motor Corp	Asia	Scion	Asia	Scion	Asia	Scion
+57	JTD	Toyota Motor Corp	Asia	Toyota	Asia	Toyota	Asia	Toyota
+94	JTD	China First Automobile Group Company	Domestic	ToyotaChina	Asia	Toyota	Domestic	ToyotaChina
+57	JTE	Toyota Motor Corp	Asia	Toyota	Asia	Toyota	Asia	Toyota
+57	JTF	Toyota Motor Corp	Asia	Toyota	Asia	Toyota	Asia	Toyota
+94	JTF	China First Automobile Group Company	Domestic	ToyotaChina	Asia	Toyota	Domestic	ToyotaChina
+57	JTG	Toyota Motor Corp	Asia	Toyota	Asia	Toyota	Asia	Toyota
+94	JTG	China First Automobile Group Company	Domestic	ToyotaChina	Asia	Toyota	Domestic	ToyotaChina
+54	JTH	Toyota Motor Corp	Asia	Lexus	Asia	Lexus	Asia	Lexus
+54	JTJ	Toyota Motor Corp	Asia	Lexus	Asia	Lexus	Asia	Lexus
+57	JTJ	Toyota Motor Corp	Asia	Toyota	Asia	Toyota	Asia	Toyota
+54	JTK	Toyota Motor Corp	Asia	Scion	Asia	Scion	Asia	Scion
+57	JTK	Toyota Motor Corp	Asia	Toyota	Asia	Toyota	Asia	Toyota
+54	JTL	Toyota Motor Corp	Asia	Scion	Asia	Scion	Asia	Scion
+57	JTL	Toyota Motor Corp	Asia	Toyota	Asia	Toyota	Asia	Toyota
+54	JTM	Toyota Motor Corp	Asia	Scion	Asia	Scion	Asia	Scion
+57	JTM	Toyota Motor Corp	Asia	Toyota	Asia	Toyota	Asia	Toyota
+94	JTM	China First Automobile Group Company	Domestic	ToyotaChina	Asia	Toyota	Domestic	ToyotaChina
+54	JTN	Toyota Motor Corp	Asia	Scion	Asia	Scion	Asia	Scion
+57	JTN	Toyota Motor Corp	Asia	Toyota	Asia	Toyota	Asia	Toyota
+94	JTN	China First Automobile Group Company	Domestic	ToyotaChina	Asia	Toyota	Domestic	ToyotaChina
+63	JTZ	Toyota Auto Body Co Ltd	Asia	Toyota	Asia	Toyota	Asia	Toyota
+57	JVW	Toyota Motor Corp	Asia	Toyota	Asia	Toyota	Asia	Toyota
+81	JW3	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+81	JW4	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+81	JW5	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+81	JW6	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+81	JW7	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+52	KL0	Daewoo Bus Corporation	Asia	Daewoo	Asia	Daewoo		
+46	KL1	GM Korea Company	Asia	Daewoo	Asia	Daewoo		
+36	KL1	GM Korea Company	USA	GM			USA	GM
+36	KL2	GM Korea Company	USA	GM			USA	GM
+33	KL2	Isuzu	Asia	Isuzu	Asia	Isuzu		
+46	KL3	GM Korea Company	Asia	Daewoo	Asia	Daewoo		
+36	KL3	GM Korea Company	USA	GM			USA	GM
+56	KL3	GM Korea Company	Asia	Holden	Asia	Holden	Asia	Holden
+56	KL3	GM Korea Company	Europe	Opel	Europe	Opel	Europe	Opel
+36	KL4	GM Korea Company	USA	GM			USA	GM
+36	KL5	GM Korea Company	USA	GM			USA	GM
+56	KL5	GM Korea Company	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+36	KL6	GM Korea Company	USA	GM			USA	GM
+36	KL7	GM Korea Company	USA	GM			USA	GM
+36	KL8	GM Korea Company	USA	GM			USA	GM
+46	KLA	GM Korea Company	Asia	Daewoo	Asia	Daewoo		
+36	KLA	GM Korea Company	USA	GM			USA	GM
+36	KLG	GM Korea Company	USA	GM			USA	GM
+71	KLN	Ssangyong Motor Co Ltd	Asia	Ssangyong	Asia	SsangYong	Asia	SsangYong
+67	KLS	Tata Daewoo Commercial Vehicle Co Ltd	Asia	Daewoo	Asia	Daewoo		
+67	KLT	Tata Daewoo Commercial Vehicle Co Ltd	Asia	Daewoo	Asia	Daewoo		
+67	KLU	Tata Daewoo Commercial Vehicle Co Ltd	Asia	Daewoo	Asia	Daewoo		
+36	KLV	GM Korea Company	USA	GM			USA	GM
+36	KLW	GM Korea Company	USA	GM			USA	GM
+36	KLX	GM Korea Company	USA	GM			USA	GM
+46	KLY	GM Korea Company	Asia	Daewoo	Asia	Daewoo		
+36	KLY	GM Korea Company	USA	GM			USA	GM
+36	KLZ	GM Korea Company	USA	GM			USA	GM
+59	KM2	Hyundai Motor Co	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+59	KM3	Hyundai Motor Co	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+59	KM5	Hyundai Motor Co	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+59	KM6	Hyundai Motor Co	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+59	KM7	Hyundai Motor Co	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+59	KM8	Hyundai Motor Co	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+59	KMB	Hyundai Motor Co	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+59	KMC	Hyundai Motor Co	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+59	KME	Hyundai Motor Co	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+59	KMF	Hyundai Motor Co	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+50	KMF	Hyundai Motor Co	Asia	HyundaiCV	Asia	Hyundai		
+59	KMH	Hyundai Motor Co	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+59	KMJ	Hyundai Motor Co	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+61	KMK	Kia Industrial Company Limited	Asia	Kia	Asia	Kia	Asia	Kia
+59	KML	Hyundai Motor Co	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+59	KMM	Hyundai Motor Co	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+59	KMN	Hyundai Motor Co	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+59	KMP	Hyundai Motor Co	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+59	KMR	Hyundai Motor Co	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+59	KMT	Hyundai Motor Co	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+59	KMU	Hyundai Motor Co	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+59	KMV	Hyundai Motor Co	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+59	KMX	Hyundai Motor Co	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+59	KMZ	Hyundai Motor Co	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+59	KN1	Hyundai Motor Co	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+59	KN2	Hyundai Motor Co	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+46	KN3	Kia Motors Corp	Asia	Kia	Asia	Kia	Asia	Kia
+46	KN4	Kia Motors Corp	Asia	Kia	Asia	Kia	Asia	Kia
+46	KN5	Kia Motors Corp	Asia	Kia	Asia	Kia	Asia	Kia
+46	KN6	Kia Motors Corp	Asia	Kia	Asia	Kia	Asia	Kia
+46	KNA	Kia Motors Corp	Asia	Kia	Asia	Kia	Asia	Kia
+46	KNB	Kia Motors Corp	Asia	Kia	Asia	Kia	Asia	Kia
+46	KNC	Kia Motors Corp	Asia	Kia	Asia	Kia	Asia	Kia
+46	KND	Kia Motors Corp	Asia	Kia	Asia	Kia	Asia	Kia
+46	KNE	Kia Motors Corp	Asia	Kia	Asia	Kia	Asia	Kia
+46	KNF	Kia Motors Corp	Asia	Kia	Asia	Kia	Asia	Kia
+46	KNG	Kia Motors Corp	Asia	Kia	Asia	Kia	Asia	Kia
+46	KNH	Kia Motors Corp	Asia	Kia	Asia	Kia	Asia	Kia
+46	KNJ	Kia Motors Corp	Asia	Kia	Asia	Kia	Asia	Kia
+46	KNK	Kia Motors Corp	Asia	Kia	Asia	Kia	Asia	Kia
+48	KNL	Kia Motech Co Ltd	Asia	Kia	Asia	Kia	Asia	Kia
+58	KNM	Samsung Motors Inc	Asia	Nissan	Asia	Nissan	Asia	Nissan
+67	KNM	Samsung Motors Inc	Europe	Renault	Europe	Renault	Europe	Renault
+70	KNM	Samsung Motors Inc	Asia	Samsung	Asia	RenaultSamsung	Europe	Renault
+59	KNN	Hyundai Motor Co	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+59	KNP	Hyundai Motor Co	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+59	KNR	Hyundai Motor Co	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+59	KNS	Hyundai Motor Co	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+59	KNV	Hyundai Motor Co	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+44	KNW	KIA Precision	Asia	Kia	Asia	Kia	Asia	Kia
+44	KNX	KIA Precision	Asia	Kia	Asia	Kia	Asia	Kia
+44	KNY	KIA Precision	Asia	Kia	Asia	Kia	Asia	Kia
+44	KNZ	KIA Precision	Asia	Kia	Asia	Kia	Asia	Kia
+71	KPA	Ssangyong Motor Co Ltd	Asia	Ssangyong	Asia	SsangYong	Asia	SsangYong
+71	KPB	Ssangyong Motor Co Ltd	Asia	Ssangyong	Asia	SsangYong	Asia	SsangYong
+71	KPC	Ssangyong Motor Co Ltd	Asia	Ssangyong	Asia	SsangYong	Asia	SsangYong
+71	KPD	Ssangyong Motor Co Ltd	Asia	Ssangyong	Asia	SsangYong	Asia	SsangYong
+71	KPE	Ssangyong Motor Co Ltd	Asia	Ssangyong	Asia	SsangYong	Asia	SsangYong
+71	KPF	Ssangyong Motor Co Ltd	Asia	Ssangyong	Asia	SsangYong	Asia	SsangYong
+71	KPG	Ssangyong Motor Co Ltd	Asia	Ssangyong	Asia	SsangYong	Asia	SsangYong
+59	KPH	Hyundai Motor Co	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+71	KPJ	Ssangyong Motor Co Ltd	Asia	Ssangyong	Asia	SsangYong	Asia	SsangYong
+71	KPK	Ssangyong Motor Co Ltd	Asia	Ssangyong	Asia	SsangYong	Asia	SsangYong
+71	KPL	Ssangyong Motor Co Ltd	Asia	Ssangyong	Asia	SsangYong	Asia	SsangYong
+71	KPS	Ssangyong Motor Co Ltd	Asia	Ssangyong	Asia	SsangYong	Asia	SsangYong
+71	KPT	Ssangyong Motor Co Ltd	Asia	Ssangyong	Asia	SsangYong	Asia	SsangYong
+71	KRA	Ssangyong Motor Co Ltd	Asia	Ssangyong	Asia	SsangYong	Asia	SsangYong
+71	KRB	Ssangyong Motor Co Ltd	Asia	Ssangyong	Asia	SsangYong	Asia	SsangYong
+71	KRC	Ssangyong Motor Co Ltd	Asia	Ssangyong	Asia	SsangYong	Asia	SsangYong
+71	KRD	Ssangyong Motor Co Ltd	Asia	Ssangyong	Asia	SsangYong	Asia	SsangYong
+71	KRE	Ssangyong Motor Co Ltd	Asia	Ssangyong	Asia	SsangYong	Asia	SsangYong
+59	KRT	Hyundai Motor Co	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+59	KRU	Hyundai Motor Co	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+66	L10	Chendu New Dadi Motor Co Ltd	Domestic	Englon			Domestic	Englon
+68	L10	Chendu New Dadi Motor Co Ltd	Domestic	Gleagle			Domestic	Gleagle
+52	L2C	Jaguar	Europe	Jaguar	Europe	Jaguar	Europe	Jaguar
+64	L2C	LandRover	Europe	LandRover	Europe	LandRover	Europe	LandRover
+86	L2CA	Beijing Chinese Motor Manufactur Co Ltd	Europe	Jaguar	Europe	Jaguar	Europe	Jaguar
+86	L2CB	Beijing Chinese Motor Manufactur Co Ltd	Europe	Jaguar	Europe	Jaguar	Europe	Jaguar
+95	L2CC	Beijing Chinese Motor Manufactur Co Ltd	Europe	LandRover	Europe	LandRover	Europe	LandRover
+95	L2CD	Beijing Chinese Motor Manufactur Co Ltd	Europe	LandRover	Europe	LandRover	Europe	LandRover
+95	L2CE	Beijing Chinese Motor Manufactur Co Ltd	Europe	LandRover	Europe	LandRover	Europe	LandRover
+86	L2CF	Beijing Chinese Motor Manufactur Co Ltd	Europe	Jaguar	Europe	Jaguar	Europe	Jaguar
+95	L2CG	Beijing Chinese Motor Manufactur Co Ltd	Europe	LandRover	Europe	LandRover	Europe	LandRover
+95	L2CH	Beijing Chinese Motor Manufactur Co Ltd	Europe	LandRover	Europe	LandRover	Europe	LandRover
+95	L2CI	Beijing Chinese Motor Manufactur Co Ltd	Europe	LandRover	Europe	LandRover	Europe	LandRover
+95	L2CJ	Beijing Chinese Motor Manufactur Co Ltd	Europe	LandRover	Europe	LandRover	Europe	LandRover
+95	L2CK	Beijing Chinese Motor Manufactur Co Ltd	Europe	LandRover	Europe	LandRover	Europe	LandRover
+95	L2CL	Beijing Chinese Motor Manufactur Co Ltd	Europe	LandRover	Europe	LandRover	Europe	LandRover
+95	L2CM	Beijing Chinese Motor Manufactur Co Ltd	Europe	LandRover	Europe	LandRover	Europe	LandRover
+95	L2CN	Beijing Chinese Motor Manufactur Co Ltd	Europe	LandRover	Europe	LandRover	Europe	LandRover
+95	L2CO	Beijing Chinese Motor Manufactur Co Ltd	Europe	LandRover	Europe	LandRover	Europe	LandRover
+95	L2CP	Beijing Chinese Motor Manufactur Co Ltd	Europe	LandRover	Europe	LandRover	Europe	LandRover
+95	L2CQ	Beijing Chinese Motor Manufactur Co Ltd	Europe	LandRover	Europe	LandRover	Europe	LandRover
+95	L2CR	Beijing Chinese Motor Manufactur Co Ltd	Europe	LandRover	Europe	LandRover	Europe	LandRover
+95	L2CS	Beijing Chinese Motor Manufactur Co Ltd	Europe	LandRover	Europe	LandRover	Europe	LandRover
+95	L2CT	Beijing Chinese Motor Manufactur Co Ltd	Europe	LandRover	Europe	LandRover	Europe	LandRover
+95	L2CU	Beijing Chinese Motor Manufactur Co Ltd	Europe	LandRover	Europe	LandRover	Europe	LandRover
+95	L2CV	Beijing Chinese Motor Manufactur Co Ltd	Europe	LandRover	Europe	LandRover	Europe	LandRover
+95	L2CW	Beijing Chinese Motor Manufactur Co Ltd	Europe	LandRover	Europe	LandRover	Europe	LandRover
+95	L2CX	Beijing Chinese Motor Manufactur Co Ltd	Europe	LandRover	Europe	LandRover	Europe	LandRover
+95	L2CY	Beijing Chinese Motor Manufactur Co Ltd	Europe	LandRover	Europe	LandRover	Europe	LandRover
+95	L2CZ	Beijing Chinese Motor Manufactur Co Ltd	Europe	LandRover	Europe	LandRover	Europe	LandRover
+82	L3A	Chongqing Jialing Special Equip. Co. Ltd	Domestic	Enranger			Domestic	Enranger
+89	L61	People's Liberation Army No 6911 Factory	Domestic	Geely	Domestic	Geely	Domestic	Geely
+72	L6T	Zhejiang Geely Automobile Co Ltd	Domestic	Emgrand			Domestic	Emgrand
+81	L6T	Zhejiang Geely Automobile Co Ltd	Domestic	Geely	Domestic	Geely	Domestic	Geely
+75	L6T	Zhejiang Geely Automobile Co Ltd	Europe	Volvo	Europe	Volvo	Europe	Volvo
+32	L6T	LYNK_CO	Domestic	LYNK_CO				
+63	LA6	Xiamen Kinglong United Automotive Indust	Domestic	Xmklm				
+59	LA91AL	CfMotor	Domestic	ZOTYE	Domestic	ZOTYE	Domestic	ZOTYE
+57	LA96D4	Zotye	Domestic	ZOTYE	Domestic	ZOTYE	Domestic	ZOTYE
+57	LA96TC	Zotye	Domestic	ZOTYE	Domestic	ZOTYE	Domestic	ZOTYE
+91	LA9AXS	Zhejiang Zotye Automobile Manufacturing	Domestic	ZOTYE	Domestic	ZOTYE	Domestic	ZOTYE
+76	LA9HXT	Tangshan Honda Vehicles Refitment Co	Asia	Honda	Asia	Honda	Asia	Honda
+79	LA9LC0	BYD Auto Industry Company Limited	Domestic	BYD	Domestic	BYD	Domestic	BYD
+64	LAC	Ching Chung Motor Co Ltd	Europe	VW_CV	Europe	VW	Europe	VW_CV
+58	LAJ	Jagu  Jaguar	Europe	Jaguar	Europe	Jaguar	Europe	Jaguar
+68	LAL	Sundiro Honda Motorcycle Co Ltd	Asia	Honda	Asia	Honda	Asia	Honda
+66	LB1	Sprinter	Europe	Benz_Sprinter	Europe	Benz	Europe	Benz_Sprinter
+78	LB3	Zhejiang Haoqing Automobile Mfg Co Ltd	Domestic	Emgrand			Domestic	Emgrand
+78	LJ2	Zhejiang Haoqing Automobile Mfg Co Ltd	Domestic	Emgrand			Domestic	Emgrand
+76	LB3	Zhejiang Haoqing Automobile Mfg Co Ltd	Domestic	Englon			Domestic	Englon
+87	LB3	Zhejiang Haoqing Automobile Mfg Co Ltd	Domestic	Geely	Domestic	Geely	Domestic	Geely
+78	LB3	Zhejiang Haoqing Automobile Mfg Co Ltd	Domestic	Gleagle			Domestic	Gleagle
+68	LB3	Zhejiang Haoqing Automobile Mfg Co Ltd	Domestic	ZD			Domestic	ZD
+32	LB3	LYNK_CO	Domestic	LYNK_CO				
+88	LBE	Beijing Hyundai Automotive Co Ltd	Domestic	BjHyundai	Asia	Hyundai	Domestic	BjHyundai
+78	LBV	BMW Brilliance Automotive Ltd	Domestic	BrilBmw	Europe	Bmw	Domestic	BrilBmw
+76	LC0	BYD Auto Industry Company Limited	Domestic	BYD	Domestic	BYD	Domestic	BYD
+82	LCN	Chongqing Lifan Automobile Co Ltd	Domestic	Lifan	Domestic	Lifan	Domestic	Lifan
+46	LCO	BYD	Domestic	BYD	Domestic	BYD	Domestic	BYD
+67	LCR	Chenzhou Gonow Nanyan Chifeng Automobile	Domestic	Gonowauto				
+94	LCU	China First Automobile Group Company	Domestic	ToyotaChina	Asia	Toyota	Domestic	ToyotaChina
+100	LDC	Dongfeng Peugeot Citroen Automobile	Domestic	Citroen_china	Europe	Citroen	Domestic	Citroen_china
+80	LDC	Dongfeng Peugeot Citroen Automobile	Domestic	DFPV	Domestic	DFM	Domestic	DFPV
+65	LDC	Dongfeng Peugeot Citroen Automobile	Domestic	DS			Domestic	DS
+100	LDC	Dongfeng Peugeot Citroen Automobile	Domestic	Peugeot_china	Europe	Peugeot	Domestic	Peugeot_china
+58	LDD	Dandong Huanghai Automobile Co Ltd	Domestic	SGAuto				
+75	LDN	South East Motor Co Ltd	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+78	LDN	South East Motor Co Ltd	Domestic	Soueast	Domestic	Soueast	Domestic	Soueast
+79	LE4	Beijing Benz-DaimlerChrysler Automotive	Europe	Benz	Europe	Benz	Europe	Benz
+77	LE4	Beijing Benz-DaimlerChrysler Automotive	Domestic	Bjjeep	USA	Jeep	USA	JEEP
+82	LE4	Beijing Benz-DaimlerChrysler Automotive	USA	Chrysler	USA	Chrysler	USA	Chrysler
+77	LEF	Jiangling Motors Group	Domestic	Jiangling	Domestic	JMC	Domestic	Jiangling
+79	LEN	Beijing Benz-DaimlerChrysler Automotive	Europe	Benz	Europe	Benz	Europe	Benz
+82	LEN	Beijing Benz-DaimlerChrysler Automotive	USA	Chrysler	USA	Chrysler	USA	Chrysler
+94	LET	The Documents of Jiangling-Isuzu Motors	Domestic	Jiangling	Domestic	JMC	Domestic	Jiangling
+58	LET	Zhuhai Zhujiang Vehicle Co Ltd	Asia	Isuzu			Asia	Isuzu
+58	LF0	DORCEN	Domestic	DORCEN	Domestic	DORCEN	Domestic	DORCEN
+61	LF7	Lotus Automobile Factory in Changsha Hun			Europe	Lotus		
+75	LFA	Ford Lio Ho Motor Co Ltd	Domestic	FordChina	USA	Ford	Domestic	FordChina
+95	LFB	China First Automotive Group Company	Domestic	FawDaihatsu	Domestic	FAW	Domestic	FawDaihatsu
+39	LFB	Fawmc	Domestic	Fawmc	Domestic	FAW		
+65	LFB	MazdaChina	Domestic	MazdaChina	Asia	Mazda	Domestic	MazdaChina
+36	LFB	fawhongta	Domestic	fawhongta				
+85	LFB	China First Automotive Group Company	Domestic	Fawcar	Domestic	FAW	Domestic	Fawcar
+87	LFD	China First Automotive Group Company	Domestic	FordChina	USA	Ford	Domestic	FordChina
+77	LFG	Taizhou Chuanl Motorcycle Manufacturing	Domestic	FxAuto			Domestic	FxAuto
+74	LFM	New United Motor Manufacturing Inc	Asia	Toyota	Asia	Toyota	Asia	Toyota
+94	LFM	China First Automotive Group Company	Domestic	ToyotaChina	Asia	Toyota	Domestic	ToyotaChina
+85	LFP	China First Automotive Group Company	Domestic	Fawcar	Domestic	FAW	Domestic	Fawcar
+95	LFP	China First Automotive Group Company	Domestic	FawDaihatsu	Domestic	FAW	Domestic	FawDaihatsu
+91	LFP	China First Automotive Group Company	Domestic	MazdaChina	Asia	Mazda	Domestic	MazdaChina
+83	LFP	China First Automotive Group Company	Domestic	TJFAW	Domestic	FAW	Domestic	TJFAW
+94	LFP	China First Automotive Group Company	Domestic	ToyotaChina	Asia	Toyota	Domestic	ToyotaChina
+82	LFV	FAW-Volkswagen Automotive Co Ltd	Domestic	YQ_AUDI	Europe	AUDI	Domestic	YQ_AUDI
+76	LFV	FAW-Volkswagen Automotive Co Ltd	Domestic	YQ_VW	Europe	VW	Domestic	YQ_VW
+61	LFZ	Fujian New Forta Automobile Industry Co	Domestic	Xmjl				
+62	LFZ	Fujian New Forta Automobile Industry Co	Domestic	Xmklm				
+86	LG1	Rongcheng Huatai Automobile Co Ltd	Domestic	HawTai	Domestic	Hawtai	Domestic	HawTai
+78	LGB	Dongfeng Motor Corporation	Domestic	DFNissan	Asia	Nissan	Domestic	DFNissan
+81	LGB	Dongfeng Motor Corporation	Domestic	DFVenucia	Asia	Venucia	Domestic	DFVenucia
+64	LGB	Dongfeng Motor Corporation	Domestic	FxAuto			Domestic	FxAuto
+72	LGB	Dongfeng Motor Corporation	Asia	Infiniti	Asia	Infiniti	Asia	Infiniti
+69	LGB	Dongfeng Motor Corporation	Asia	Venucia	Asia	Venucia	Asia	Venucia
+64	LGG	Dongfeng Motor Corporation	Domestic	FxAuto			Domestic	FxAuto
+71	LGH	Dongfeng Motor Corporation	Domestic	DFFG	Domestic	DFM	Domestic	DFFG
+59	LGH	Dongfeng Motor Corporation	Domestic	DFXK	Domestic	DFM		
+75	LGH	Dongfeng Motor Corporation	Domestic	GZHonda	Asia	Honda	Domestic	GZHonda
+71	LGJ	Dongfeng Motor Corporation	Domestic	DFPV	Domestic	DFM	Domestic	DFPV
+64	LGJ	Dongfeng Motor Corporation	Domestic	FxAuto			Domestic	FxAuto
+78	LGJ	Dongfeng Motor Corporation	Domestic	ZzNissan	Asia	Nissan	Domestic	ZzNissan
+71	LGK	Dongfeng Motor Corporation	Domestic	DFFG	Domestic	DFM	Domestic	DFFG
+59	LGK	Dongfeng Motor Corporation	Domestic	DFXK	Domestic	DFM		
+76	LGL	Guilin Bus Industrial Group Co	Domestic	SGMW	Domestic	SGMW	Domestic	SGMW
+93	LGW	Great Wall Motor Company Limited	Domestic	GreatWall	Domestic	GreatWall	Domestic	GreatWall
+85	LGW	Great Wall Motor Company Limited	Domestic	GreatWall	Domestic	Haval	Domestic	Haval
+87	LGW	Great Wall Motor Company Limited	Domestic	GreatWall	Domestic	GreatWall	Domestic	WEY
+58	LGX	BYD Auto Co Ltd	Domestic	BYD	Domestic	BYD	Domestic	BYD
+49	LGX	DFFG	Domestic	DFFG	Domestic	DFM	Domestic	DFFG
+37	LGX	DFXK	Domestic	DFXK	Domestic	DFM		
+54	LGY	Guilin Daewoo Bus Co Ltd	Asia	Daewoo	Asia	Daewoo		
+78	LH1	FAW Haima Automobile Co. Ltd.	Domestic	Haima	Domestic	Haima	Domestic	Haima
+65	LHA	Hebei Hongxing Automobile Manufacturing	Domestic	HbShauto				
+87	LHB	Beijing Automotive Group Co. Ltd.	Domestic	BAICHuansu	Domestic	BAIC	Domestic	BaicHs
+89	LHB	Beijing Automotive Group Co. Ltd.	Domestic	BAICMotor	Domestic	BAIC	Domestic	BAICMotor
+91	LHB	Beijing Automotive Group Co. Ltd.	Domestic	BAICSenova	Domestic	BAIC	Domestic	BAICSenova
+88	LHB	Beijing Automotive Group Co. Ltd.	Domestic	BAICWeiwang	Domestic	BAIC	Domestic	BaicWw
+54	LHB	Beijing Automotive Group Co. Ltd.	Domestic	Baw				
+81	LHB	Beijing Automotive Group Co. Ltd.	Domestic	BJEV	Domestic	BAIC	Domestic	BaicNe
+70	LHG	Guangzhou Honda Automobile Co LTD	Asia	Acura	Asia	Acura	Asia	Acura
+82	LHG	Guangzhou Honda Automobile Co LTD	Domestic	DFHonda	Asia	Honda	Domestic	DFHonda
+82	LHG	Guangzhou Honda Automobile Co LTD	Domestic	GZHonda	Asia	Honda	Domestic	GZHonda
+84	LHG	Guangzhou Honda Automobile Co LTD	Domestic	GACMotor	Asia	Honda	Domestic	GACMotor
+89	LHM	Suzhou Jiangnan Aero Mech & Elec Ind Cor	Europe	Renault	Europe	Renault	Europe	Renault
+76	LJ1	Anhui Jianghuai Automotive Co Ltd	Domestic	JAC	Domestic	JAC	Domestic	JAC
+70	LJ8	Hunan Jiangnan Automobile Manufacture Co	Domestic	JiangNanAuto				
+89	LJ8	Hunan Jiangnan Automobile Manufacture Co	Domestic	ZOTYE	Domestic	ZOTYE	Domestic	ZOTYE
+89	LJB	Beijing Automotive Group Co. Ltd.	Domestic	BAICMotor	Domestic	BAIC	Domestic	BAICMotor
+79	LJD	Dongfeng Yueda Kia Automobile Co Ltd	Domestic	DFkia	Asia	Kia	Domestic	DFkia
+86	LJN	Zhengzhou Nissan Automobile Co Ltd	Domestic	ZzNissan	Asia	Nissan	Domestic	ZzNissan
+87	LJP	Haima Business Automobile Co. Ltd.	Domestic	ZzHaiMa	Domestic	Haima	Domestic	ZzHaiMa
+59	LJS	Yangzhou Yaxing Motor Coach Co Ltd	Domestic	joylong				
+72	LJU	Zhejiang Geely Automobile Co. Ltd.	Domestic	Englon			Domestic	Englon
+83	LJU	Zhejiang Geely Automobile Co. Ltd.	Domestic	Geely	Domestic	Geely	Domestic	Geely
+70	LJU	Zhejiang Geely Automobile Co. Ltd.	Domestic	MAPLE			Domestic	Maple
+54	LJU	Zhejiang Geely Automobile Co. Ltd.	Domestic	ZD				
+74	LJX	Jiangling Motors Co Ltd	Domestic	FordChina	USA	Ford	Domestic	FordChina
+78	LJX	Jiangling Motors Co Ltd	Domestic	Jiangling	Domestic	JMC	Domestic	Jiangling
+86	LK0	Beijing Kaite Special Automobile Factory	Domestic	BiSu	Domestic	BISU	Domestic	BiSu
+74	LK5	HanTengAuto	Domestic	HanTengAuto	Domestic	HanTeng	Domestic	HanTengAuto
+78	LKC	Jiangxi ChangheAutomobile Co. Ltd.	Domestic	ChangheAuto			Domestic	Changhe
+59	LKD	ChangheAuto	Domestic	ChangheAuto			Domestic	ChangheAuto
+79	LKE	Guizhou Yunma Aircraft Manufacturer	Domestic	ChangheAuto			Domestic	Changhe
+87	LKG	Guizhou Yunma Aircraft Manufacturer	Domestic	Youngmanlotus			Domestic	Youngmanlotus
+87	LKQ	Guizhou Yunma Aircraft Manufacturer	Domestic	Youngmanlotus			Domestic	Youngmanlotus
+54	LKH	Hafei Motor Co Ltd	Domestic	Hafei			Domestic	Hafei
+48	LKL	Higer Bus Company Limited	Domestic	HIGER				
+48	LKL	Higer Bus Company Limited	Domestic	Xmklm				
+79	LL6	Hunan Changfeng Manufacture Joint-Stock	Domestic	CfMotor			Domestic	CfMotor
+95	LL6	Hunan Changfeng Manufacture Joint-Stock	Domestic	GuangQiMit	Asia	Mitsubishi	Asia	Mitsubishi
+91	LL6	Hunan Changfeng Manufacture Joint-Stock	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+89	LLB	Beijing Automotive Group Co. Ltd.	Domestic	BAICMotor	Domestic	BAIC	Domestic	BAICMotor
+51	LLN	Qorosauto	Domestic	Qorosauto			Domestic	GuanZhi
+60	LLT	China Yituo Group Corporation Limited	Domestic	FoDay				
+89	LLV	Chongqing Lifan Passenger Vehicle Co Ltd	Domestic	Lifan	Domestic	Lifan	Domestic	Lifan
+77	LM1	Tai Ling Engineering & Development Co	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+77	LM4	Tai Ling Engineering & Development Co	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+50	LM6	SWMMotor	Domestic	SWMMotor			Domestic	SWMMotor
+52	LM6	HCXYAuto	Domestic	HCXYAuto			Domestic	Brilliance
+89	LMB	Beijing Automotive Group Co. Ltd.	Domestic	BAICMotor	Domestic	BAIC	Domestic	BAICMotor
+50	LMG	GACMotor	Domestic	GACMotor			Domestic	GACMotor
+79	LMG	Hunan Changfeng Manufacture Joint-Stock	Domestic	CfMotor			Domestic	CfMotor
+54	LMV	Haima	Domestic	Haima	Domestic	Haima	Domestic	Haima
+66	LMW	GACMotor	Domestic	GACMotor	Domestic	GACMotor	Domestic	GACMotor
+73	LN1	Suzuki Industrial Company Limited	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+79	LN8	Anhui Changfeng Yangzi Motor Mfg Co Ltd	Domestic	CfMotor			Domestic	CfMotor
+87	LNB	Beijing Automotive Group Co. Ltd.	Domestic	BAICHuansu	Domestic	BAIC	Domestic	BaicHs
+89	LNB	Beijing Automotive Group Co. Ltd.	Domestic	BAICMotor	Domestic	BAIC	Domestic	BAICMotor
+91	LNB	Beijing Automotive Group Co. Ltd.	Domestic	BAICSenova	Domestic	BAIC	Domestic	BAICSenova
+88	LNB	Beijing Automotive Group Co. Ltd.	Domestic	BAICWeiwang	Domestic	BAIC	Domestic	BaicWw
+54	LNB	Beijing Automotive Group Co. Ltd.	Domestic	Baw				
+81	LNB	Beijing Automotive Group Co. Ltd.	Domestic	BJEV	Domestic	BAIC	Domestic	BaicNe
+87	LNB	Jiangxi ChangheSuzuki Automobile Co Ltd	Domestic	ChangheAuto			Domestic	ChangheAuto
+75	LNJ	Nanjing Automobile (Group) Corporation	Domestic	naveco			Domestic	IVECO
+78	LNP	Nanjing Automobile (Group) Corporation	Europe	Fiat	Europe	Fiat	Europe	Fiat
+75	LNP	Nanjing Automobile (Group) Corporation	Domestic	naveco			Domestic	IVECO
+72	LNP	Nanjing Automobile (Group) Corporation	Domestic	saicmg			Domestic	MG
+75	LNV	Nanjing Automobile (Group) Corporation	Domestic	naveco			Domestic	IVECO
+75	LNY	Nanjing Automobile (Group) Corporation	Domestic	naveco			Domestic	IVECO
+62	LPA	ChangAn	Domestic	ChangAn	Domestic	ChangAn	Domestic	ChangAn
+62	LPA	Changan PSA Automotomiles Co Ltd	Domestic	DS			Domestic	DS
+97	LPA	Changan PSA Automotomiles Co Ltd	Domestic	Peugeot_china	Europe	Peugeot	Domestic	Peugeot_china
+97	LPA	Changan PSA Automotomiles Co Ltd	Domestic	Citroen_china	Europe	Citroen	Domestic	Citroen_China
+89	LPB	Beijing Automotive Group Co. Ltd.	Domestic	BAICMotor	Domestic	BAIC	Domestic	BAICMotor
+84	LPM	Pioneer Motors Corporation	Domestic	ToyotaChina	Asia	Toyota	Domestic	ToyotaChina
+62	LR1	TA Ching Motors Co Ltd	Asia	Subaru	Asia	Subaru	Asia	Subaru
+62	LR2	TA Ching Motors Co Ltd	Asia	Subaru	Asia	Subaru	Asia	Subaru
+62	LR3	TA Ching Motors Co Ltd	Asia	Subaru	Asia	Subaru	Asia	Subaru
+86	LRH	Rongcheng Huatai Automobile Co Ltd	Domestic	HawTai	Domestic	Hawtai	Domestic	HawTai
+61	LS4	Chongqing Changan Automobile Co Ltd	Domestic	CAKYAuto				
+90	LS4	Chongqing Changan Automobile Co Ltd	Domestic	ChangAn	Domestic	ChangAn	Domestic	ChangAn
+63	LS4	Chongqing Changan Automobile Co Ltd	Domestic	ChangAnOem				
+90	LS5	Chongqing Changan Automobile Co Ltd	Domestic	ChangAn	Domestic	ChangAn	Domestic	ChangAn
+97	LS5	Chongqing Changan Automobile Co Ltd	Domestic	ChanganSuzuki	Asia	Suzuki	Domestic	ChanganSuzuki
+90	LS6	Chongqing Changan Automobile Co Ltd	Domestic	ChangAn	Domestic	ChangAn	Domestic	ChangAn
+78	LSA	Sichuan Automobile Industry Group Co Ltd	Domestic	YemaAuto			Domestic	CQYM
+65	LSA	Sichuan Automobile Industry Group Co Ltd	Domestic	YemaOem				
+61	LSC	Chongqing Changan Automobile Co Ltd	Domestic	CAKYAuto				
+90	LSC	Chongqing Changan Automobile Co Ltd	Domestic	ChangAn	Domestic	ChangAn	Domestic	ChangAn
+54	LSF	SAIC Motor Corporation Limited	Domestic	Yuejin				
+51	LSF	SaDatong	Domestic	Saicmaxus			Domestic	SaDatong
+72	LSG	Shanghai General Motors Corp Ltd	Domestic	GmChina			Domestic	GmChina
+72	LRB	Shanghai General Motors Corp Ltd	Domestic	GmChina			Domestic	GmChina
+72	LRE	Shanghai General Motors Corp Ltd	Domestic	GmChina			Domestic	GmChina
+73	LSH	SAIC Motor Corporation Limited	Domestic	Saicmaxus			Domestic	SaDatong
+79	LSJ	SAIC Motor Corporation Limited	Domestic	roewe	Domestic	Roewe	Domestic	Roewe
+64	LSJ	SAIC Motor Corporation Limited	Domestic	saicmg			Domestic	MG
+73	LSK	SAIC Motor Corporation Limited	Domestic	Saicmaxus			Domestic	SaDatong
+52	LSK	SAIC Motor Corporation Limited	Domestic	Shac				
+90	LSS	Shandong Landun Motorcycle Co. Ltd.	Domestic	ChangAn	Domestic	ChangAn	Domestic	ChangAn
+97	LSS	Shandong Landun Motorcycle Co. Ltd.	Domestic	ChanganSuzuki	Asia	Suzuki	Domestic	ChanganSuzuki
+94	LST	Shandong Lufeng Special Purp Vehicle Co	Domestic	ChangAn	Domestic	ChangAn	Domestic	ChangAn
+90	LSV	Shanghai Volkswagen Automotive Co Ltd	Domestic	SH_SKODA	Europe	SKODA	Domestic	SH_SKODA
+81	LSV	Shanghai Volkswagen Automotive Co Ltd	Domestic	SH_VW	Europe	VW	Domestic	SH_VW
+77	LSV	Shanghai Volkswagen Automotive Co Ltd	Europe	VW_CV	Europe	VW	Europe	VW_CV
+79	LSY	Jinbei Automotive Company Limited	Domestic	Brilliance			Domestic	Brilliance
+59	LSY	Jinbei Automotive Company Limited	Domestic	HCXYAuto				
+59	LSY	Jinbei Automotive Company Limited	Domestic	MyhrAuto				
+59	LTA	Hebei Zhongxing Automobile Co Ltd	Domestic	DadiAuto				
+57	LTA	Hebei Zhongxing Automobile Co Ltd	Domestic	XinKai				
+57	LTA	Hebei Zhongxing Automobile Co Ltd	Domestic	ZxAuto				
+87	LTJ	Tianjin Automobile Industrial(Group)Co L	Domestic	TJFAW	Domestic	FAW	Domestic	TJFAW
+90	LF973A	Tianjin Automobile Industrial(Group)Co L	Domestic	TJFAW	Domestic	FAW	Domestic	TJFAW
+68	LTM	Sundiro Honda Motorcycle Co Ltd	Asia	Honda	Asia	Honda	Asia	Honda
+44	LTN	FCA US LLC	USA	Dodge	USA	Dodge	USA	Dodge
+94	LTV	China First Automobile Group Company	Domestic	ToyotaChina	Asia	Toyota	Domestic	ToyotaChina
+69	LUC	Honda Automobile (China) Co Ltd.	Asia	Honda	Asia	Honda	Asia	Honda
+87	LUD	Dongfeng Nissan Diesel Motor Co Ltd	Domestic	DFNissan	Asia	Nissan	Domestic	DFNissan
+66	LUX	LandWind	Domestic	LandWind	Domestic	LandWind	Domestic	LandWind
+58	LUX	Luxgen	Domestic	Luxgen	Domestic	Luxgen	Domestic	Luxgen
+75	LUR	Chery Automobile Co Ltd	Domestic	Chery_NE	Domestic	Chery	Domestic	Chery
+73	LVA	Beiqi Foton Motor Co Ltd	Domestic	Foton	Domestic	Foton	Domestic	FoTon
+73	LVB	Beiqi Foton Motor Co Ltd	Domestic	Foton	Domestic	Foton	Domestic	FoTon
+75	LVC	Beiqi Foton Motor Co. Ltd.	Domestic	Foton	Domestic	Foton	Domestic	FoTon
+83	LVF	Jiangxi ChangheSuzuki Automobile Co Ltd	Domestic	ChangheAuto			Domestic	Changhe
+89	LVF	Jiangxi ChangheSuzuki Automobile Co Ltd	Domestic	ChangheSuzuki			Domestic	ChangheAuto
+69	LVG	Guangzhou Toyota Motor Co Ltd	Asia	Toyota	Asia	Toyota	Asia	Toyota
+87	LVG	Guangzhou Toyota Motor Co Ltd	Domestic	ToyotaChina	Asia	Toyota	Domestic	ToyotaChina
+81	LVH	Dongfeng Honda Automobile Co Ltd	Domestic	DFHonda	Asia	Honda	Domestic	DFHonda
+72	LVM	Chery Automobile Co Ltd	Domestic	Chery	Domestic	Chery	Domestic	Chery
+57	LVM	Chery Automobile Co Ltd	Domestic	Rely			Domestic	Rely
+72	LVM	Chery Automobile Co Ltd	Domestic	Karry	Domestic	KARRY	Domestic	Karry
+55	LVR	Ford	Domestic	FordChina	USA	Ford	Domestic	FordChina
+86	LVR	Changan Mazda Automobile Co Ltd	Domestic	MazdaChina	Asia	Mazda	Domestic	MazdaChina
+83	LVS	Changan Ford Mazda Motor Company	Domestic	FordChina	USA	Ford	Domestic	FordChina
+87	LVS	Changan Ford Mazda Motor Company	Domestic	MazdaChina	Asia	Mazda	Domestic	MazdaChina
+48	LVS	Volvo	Europe	Volvo	Europe	Volvo	Europe	Volvo
+72	LVT	Chery Automobile Co Ltd	Domestic	Chery	Domestic	Chery	Domestic	Chery
+59	LVT	Chery Automobile Co Ltd	Domestic	Cowin			Domestic	Cowin
+72	LVT	Chery Automobile Co Ltd	Domestic	Karry	Domestic	KARRY	Domestic	Karry
+72	LVU	Chery Automobile Co Ltd	Domestic	Chery	Domestic	Chery	Domestic	Chery
+61	LVU	Chery Automobile Co Ltd	Domestic	JETOUR			Domestic	JETOUR
+72	LVV	Chery Automobile Co Ltd	Domestic	Chery	Domestic	Chery	Domestic	Chery
+78	LVV	Chery Automobile Co Ltd	Domestic	Chery_NE	Domestic	Chery	Domestic	Chery_NE
+59	LVV	Chery Automobile Co Ltd	Domestic	Cowin			Domestic	Cowin
+72	LVV	Chery Automobile Co Ltd	Domestic	Karry	Domestic	KARRY	Domestic	Karry
+57	LVV	Chery Automobile Co Ltd	Domestic	Rely			Domestic	Rely
+59	LVV	Chery Automobile Co Ltd	Domestic	Riich			Domestic	Riich
+92	LVX	Jiangxi Jiangling Holdings Limited	Domestic	LandWind	Domestic	LandWind	Domestic	LandWind
+80	LVY	DaQing Volvo Car Manufacturing Co Ltd	Europe	Volvo	Europe	Volvo	Europe	Volvo
+64	LVZ	DFSK Motor Co. Ltd.	Domestic	DFFG	Domestic	DFM	Domestic	DFFG
+52	LVZ	DFSK Motor Co. Ltd.	Domestic	DFXK	Domestic	DFM		
+42	LVZ	DFSK Motor Co. Ltd.	Domestic	FoDay				
+33	LWL	Isuzu	Asia	Isuzu	Asia	Isuzu		
+54	LWL	Qingling Motors Group Co Ltd	Domestic	Qingling				
+73	LWV	GAC Fiat Automobiles Co Ltd	Domestic	Cnfiat	Europe	Fiat	Domestic	Fiat
+67	LWV	GAC Fiat Automobiles Co Ltd	Europe	Fiat	Europe	Fiat	Europe	Fiat
+58	LWV	GAC Fiat Automobiles Co Ltd	USA	JEEP	USA	Jeep	USA	JEEP
+52	LWVE	Chrysler	USA	Chrysler	USA	Chrysler	USA	Chrysler
+36	LWVE	JEEP	USA	JEEP	USA	Jeep	USA	JEEP
+70	LX4	Lanzhou Zhidou Electric Vehicle Co. Ltd.	Domestic	ZD			Domestic	ZD
+66	LXV	Borgward	Domestic	Borgward	Domestic	BORGWARD	Domestic	Borgward
+44	LYC	Guangqi Hino Motors Co Ltd	Asia	Hino				
+81	LYV	Zhejiang Haoqing Automobile Mfg Co Ltd	Europe	Volvo	Europe	Volvo	Europe	Volvo
+62	LZ0	Zhejiang Flyday Automotible Mfg Co Ltd	Domestic	Jonway				
+49	LZ91AE	YemaAuto	Domestic	YemaAuto			Domestic	CQYM
+35	LZ91AE	YemaOem	Domestic	YemaOem				
+93	LZA	Great Wall Motor Company Limited	Domestic	GreatWall	Domestic	GreatWall	Domestic	GreatWall
+85	LZA	Great Wall Motor Company Limited	Domestic	GreatWall	Domestic	Haval	Domestic	Haval
+88	LZC	Zhejiang Zotye Automobile Manufacturing	Domestic	ZOTYE	Domestic	ZOTYE	Domestic	ZOTYE
+58	LZE	Zhuhai Zhujiang Vehicle Co Ltd	Domestic	IsuzuChina				
+54	LZU	Guangzhou Isuzu Bus Co Ltd	Asia	Isuzu	Asia	Isuzu		
+92	LZW	SAIC GM Wuling Automobile Co Ltd	Domestic	BaojunAuto	Domestic	Baojun	Domestic	BaojunAuto
+92	LK6	SAIC GM Wuling Automobile Co Ltd	Domestic	BaojunAuto	Domestic	Baojun	Domestic	BaojunAuto
+78	LZW	SAIC GM Wuling Automobile Co Ltd	Domestic	SGMW	Domestic	SGMW	Domestic	SGMW
+56	M3G	Isuzu Motors India Pvt. Ltd.	Asia	Isuzu	Asia	Isuzu		
+69	MA1	Mahindra & Mahindra Ltd	Asia	Mahindra	Asia	Mahindra	Asia	Mahindra
+63	MA2	Maruti Suzuki India Ltd	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+63	MA3	Maruti Suzuki India Ltd	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+63	MA4	Maruti Suzuki India Ltd	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+63	MA5	Maruti Suzuki India Ltd	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+44	MA6	General Motors India Ltd	USA	GM			USA	GM
+53	MA8	Daewoo Motors India Ltd	Asia	Daewoo	Asia	Daewoo		
+69	MAB	Mahindra & Mahindra Ltd	Asia	Mahindra	Asia	Mahindra	Asia	Mahindra
+69	MAC	Mahindra & Mahindra Ltd	Asia	Mahindra	Asia	Mahindra	Asia	Mahindra
+69	MAD	Mahindra & Mahindra Ltd	Asia	Mahindra	Asia	Mahindra	Asia	Mahindra
+69	MAE	Mahindra & Mahindra Ltd	Asia	Mahindra	Asia	Mahindra	Asia	Mahindra
+69	MAF	Mahindra & Mahindra Ltd	Asia	Mahindra	Asia	Mahindra	Asia	Mahindra
+66	MAG	Fiat India Automobiles Ltd	Europe	Fiat	Europe	Fiat	Europe	Fiat
+56	MAH	M/S Ind Auto Ltd	Europe	Fiat	Europe	Fiat	Europe	Fiat
+45	MAJ	Ford India Ltd	USA	Ford	USA	Ford	USA	Ford
+62	MAK	Honda Siel Cars India Ltd	Asia	Honda	Asia	Honda	Asia	Honda
+66	MAL	Hyundai Motor India Ltd	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+66	MB2	Hyundai Motor India Ltd	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+66	MB6	Hyundai Motor India Ltd	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+69	MBE	Mahindra & Mahindra Ltd	Asia	Mahindra	Asia	Mahindra	Asia	Mahindra
+63	MBH	Maruti Suzuki India Ltd	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+70	MBJ	Toyota Kirloskar Motor Pvt Ltd	Asia	Toyota	Asia	Toyota	Asia	Toyota
+69	MBN	Mahindra & Mahindra Ltd	Asia	Mahindra	Asia	Mahindra	Asia	Mahindra
+45	MBU	SML Isuzu Limited	Asia	Isuzu	Asia	Isuzu		
+74	MCA	FCA India Automobiles Pvt. Ltd.	USA	Chrysler	USA	Chrysler	USA	Chrysler
+44	MCB	General Motors India Ltd	USA	GM			USA	GM
+69	MCU	Mahindra & Mahindra Ltd	Asia	Mahindra	Asia	Mahindra	Asia	Mahindra
+69	MCV	Mahindra & Mahindra Ltd	Asia	Mahindra	Asia	Mahindra	Asia	Mahindra
+74	MDH	Nissan Motor India Private Limited	Asia	Nissan	Asia	Nissan	Asia	Nissan
+77	ME4	Honda Motorcycle & Scooter India Pvt Ltd	Asia	Honda	Asia	Honda	Asia	Honda
+80	MEC	Daimler India Commercial Vehicles Pvt Lt	Europe	Benz	Europe	Benz	Europe	Benz
+78	MEE	Renault India Private Limited	Europe	Renault	Europe	Renault	Europe	Renault
+73	MEK	Ashok Leyland Nissan Vehicles Ltd	Asia	Nissan	Asia	Nissan	Asia	Nissan
+59	MEX	Volkswagen India Pvt Ltd.	Europe	VW	Europe	VW	Europe	VW
+53	MFA	PT General Motors Buana Indonesia	USA	GM			USA	GM
+53	MFB	PT General Motors Buana Indonesia	USA	GM			USA	GM
+22	MFT	Fuso	Asia	Fuso				
+62	MG1	PT Gaya Motor	Europe	Renault	Europe	Renault	Europe	Renault
+61	MGA	P T Garmak Motors Ltd	Europe	Opel	Europe	Opel	Europe	Opel
+70	MGB	P T Ekahasta Dwihasta	Europe	Peugeot	Europe	Peugeot	Europe	Peugeot
+57	MHB	PT Wahana Wirawan	Asia	Nissan	Asia	Nissan	Asia	Nissan
+33	MHC	Isuzu	Asia	Isuzu	Asia	Isuzu		
+73	MHD	PT Indomobil Suzuki International	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+61	MHF	PT Toyota Astra Motor	Asia	Toyota	Asia	Toyota	Asia	Toyota
+63	MHH	PT Tjahya Sakti Motor Corp	Europe	BMW	Europe	Bmw	Europe	Bmw
+45	MHK	PT Astra Daihatsu Motor	Asia	Daihatsu				
+69	MHL	PT German Motor Manufacturing	Europe	Benz	Europe	Benz	Europe	Benz
+66	MHM	PT Krama Yudha	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+54	MHR	PT Prospect Motor	Asia	Honda	Asia	Honda	Asia	Honda
+65	MHY	PT Suzuki Indomobil Motor	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+87	ML3	Mitsubishi Motors (Thailand) Co Ltd	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+59	ML4	Thai Chrysler Automotive Ltd	USA	JEEP	USA	Jeep	USA	JEEP
+71	MLA	Thai Chrysler Automotive Ltd	USA	Chrysler	USA	Chrysler	USA	Chrysler
+64	MLC	Thai Suzuki Motor Co Ltd	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+68	MLH	Thai Honda Manufacturing Co Ltd	Asia	Honda	Asia	Honda	Asia	Honda
+68	MM0	Auto Alliance (Thailand) Co Ltd	Asia	Mazda	Asia	Mazda	Asia	Mazda
+68	MM1	Auto Alliance (Thailand) Co Ltd	Asia	Mazda	Asia	Mazda	Asia	Mazda
+68	MM2	Auto Alliance (Thailand) Co Ltd	Asia	Mazda	Asia	Mazda	Asia	Mazda
+68	MM3	Auto Alliance (Thailand) Co Ltd	Asia	Mazda	Asia	Mazda	Asia	Mazda
+68	MM4	Auto Alliance (Thailand) Co Ltd	Asia	Mazda	Asia	Mazda	Asia	Mazda
+68	MM5	Auto Alliance (Thailand) Co Ltd	Asia	Mazda	Asia	Mazda	Asia	Mazda
+68	MM6	Auto Alliance (Thailand) Co Ltd	Asia	Mazda	Asia	Mazda	Asia	Mazda
+68	MM7	Auto Alliance (Thailand) Co Ltd	Asia	Mazda	Asia	Mazda	Asia	Mazda
+68	MM8	Auto Alliance (Thailand) Co Ltd	Asia	Mazda	Asia	Mazda	Asia	Mazda
+87	MMA	Mitsubishi Motors (Thailand) Co Ltd	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+87	MMB	Mitsubishi Motors (Thailand) Co Ltd	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+87	MMC	Mitsubishi Motors (Thailand) Co Ltd	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+87	MMD	Mitsubishi Motors (Thailand) Co Ltd	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+87	MME	Mitsubishi Motors (Thailand) Co Ltd	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+72	MMF	BMW Manufacturing (Thailand) Co Ltd	Europe	BMW	Europe	Bmw	Europe	Bmw
+94	MMK	China First Automobile Group Company	Domestic	ToyotaChina	Asia	Toyota	Domestic	ToyotaChina
+74	MMK	New United Motor Manufacturing Inc	Asia	Toyota	Asia	Toyota	Asia	Toyota
+63	MMM	General Motors Thailand Limited	USA	GM	USA	Chevrolet	USA	GM
+71	MMM	General Motors Thailand Limited	Asia	Holden	Asia	Holden	Asia	Holden
+80	MMR	Tanchong Subaru Automotive (Thailand) Co	Asia	Subaru	Asia	Subaru	Asia	Subaru
+70	MMS	Suzuki Motor Thailand Co. Ltd.	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+87	MMT	Mitsubishi Motors (Thailand) Co Ltd	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+46	MMU	Holden	Asia	Holden	Asia	Holden	Asia	Holden
+68	MMZ	Auto Alliance (Thailand) Co Ltd	Asia	Mazda	Asia	Mazda	Asia	Mazda
+73	MN1	Siam Motors & Nissan Sales Co Ltd	Asia	Nissan	Asia	Nissan	Asia	Nissan
+87	MN3	Mitsubishi Motors (Thailand) Co Ltd	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+62	MNA	Auto Alliance (Thailand) Co Ltd	USA	Ford	USA	Ford	USA	Ford
+62	MNB	Auto Alliance (Thailand) Co Ltd	USA	Ford	USA	Ford	USA	Ford
+72	MNB	Auto Alliance (Thailand) Co Ltd	Europe	FordEU	USA	Ford	Europe	FordEU
+62	MNC	Auto Alliance (Thailand) Co Ltd	USA	Ford	USA	Ford	USA	Ford
+62	MND	Auto Alliance (Thailand) Co Ltd	USA	Ford	USA	Ford	USA	Ford
+62	MNE	Auto Alliance (Thailand) Co Ltd	USA	Ford	USA	Ford	USA	Ford
+62	MNF	Auto Alliance (Thailand) Co Ltd	USA	Ford	USA	Ford	USA	Ford
+62	MNG	Auto Alliance (Thailand) Co Ltd	USA	Ford	USA	Ford	USA	Ford
+62	MNH	Auto Alliance (Thailand) Co Ltd	USA	Ford	USA	Ford	USA	Ford
+62	MNJ	Auto Alliance (Thailand) Co Ltd	USA	Ford	USA	Ford	USA	Ford
+58	MNK	Hino Motors Manufacturing (Thailand) Ltd	Asia	Hino				
+72	MNT	Nissan Motor (Thailand) Co. Ltd.	Asia	Nissan	Asia	Nissan	Asia	Nissan
+62	MNZ	Auto Alliance (Thailand) Co Ltd	USA	Ford	USA	Ford	USA	Ford
+33	MP1	Isuzu	Asia	Isuzu	Asia	Isuzu		
+87	MP3	Mitsubishi Motors (Thailand) Co Ltd	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+67	MPA	Isuzu Motors Company (Thailand) Limited	Asia	Isuzu	Asia	Isuzu		
+68	MPB	Ford Motor Company (Thailand) Limited	USA	Ford	USA	Ford	USA	Ford
+68	MR0	Toyota Motor Thailand Co Ltd	Asia	Toyota	Asia	Toyota	Asia	Toyota
+94	MR0	China First Automobile Group Company	Domestic	ToyotaChina	Asia	Toyota	Domestic	ToyotaChina
+68	MR1	Toyota Motor Thailand Co Ltd	Asia	Toyota	Asia	Toyota	Asia	Toyota
+68	MR2	Toyota Motor Thailand Co Ltd	Asia	Toyota	Asia	Toyota	Asia	Toyota
+94	MR2	China First Automobile Group Company	Domestic	ToyotaChina	Asia	Toyota	Domestic	ToyotaChina
+68	MR3	Toyota Motor Thailand Co Ltd	Asia	Toyota	Asia	Toyota	Asia	Toyota
+68	MR4	Toyota Motor Thailand Co Ltd	Asia	Toyota	Asia	Toyota	Asia	Toyota
+68	MR5	Toyota Motor Thailand Co Ltd	Asia	Toyota	Asia	Toyota	Asia	Toyota
+68	MR6	Toyota Motor Thailand Co Ltd	Asia	Toyota	Asia	Toyota	Asia	Toyota
+68	MR7	Toyota Motor Thailand Co Ltd	Asia	Toyota	Asia	Toyota	Asia	Toyota
+68	MR8	Toyota Motor Thailand Co Ltd	Asia	Toyota	Asia	Toyota	Asia	Toyota
+62	MRD	Monika Motors Co. Ltd.	Asia	Toyota	Asia	Toyota	Asia	Toyota
+71	MRH	Honda Automobile (Thailand) Co Ltd	Asia	Honda	Asia	Honda	Asia	Honda
+71	MRJ	Honda Automobile (Thailand) Co Ltd	Asia	Honda	Asia	Honda	Asia	Honda
+69	MS1	Suzuki Thilawa Motor Co. Ltd.	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+69	MS2	Suzuki Myanmar Motor Co. Ltd.	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+69	MS3	Suzuki Myanmar Motor Co. Ltd.	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+53	MS4	Capital Motors Limited	USA	Ford	USA	Ford	USA	Ford
+53	MS5	Capital Motors Limited	USA	Ford	USA	Ford	USA	Ford
+53	MS6	Capital Motors Limited	USA	Ford	USA	Ford	USA	Ford
+65	MX2	Hyundai Trans Auto LLP	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+65	MX3	Hyundai Trans Auto LLP	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+65	MX6	Hyundai Trans Auto LLP	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+47	MX9021	TOO Hino Motors Kazakhstan	Asia	Hino				
+65	MXE	Hyundai Trans Auto LLP	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+62	N4S	Saipa Citroen	Europe	Citroen	Europe	Citroen	Europe	Citroen
+60	NAG	Bahman Industrial Group	Asia	Mazda	Asia	Mazda	Asia	Mazda
+63	NF1	PAK Suzuki Motor Co Ltd	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+63	NF3	PAK Suzuki Motor Co Ltd	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+66	NFB	Honda Atlas Cars Pakistan Ltd	Asia	Honda	Asia	Honda	Asia	Honda
+53	NLA	Honda Turkiye AS	Asia	Honda	Asia	Honda	Asia	Honda
+56	NLH	Hyundai Assan	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+56	NLJ	Hyundai Assan	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+64	NM0	Ford Otomotiv Sanayi AS	Europe	FordEU	USA	Ford	Europe	FordEU
+72	NM1	Oyak-Renault Oto Fab AS	Europe	Renault	Europe	Renault	Europe	Renault
+72	NM4	Tofas Turk Otomobil Fabrikasi AS	Europe	Fiat	Europe	Fiat	Europe	Fiat
+61	NMH	Honda Anadolu Motosiklet	Asia	Honda	Asia	Honda	Asia	Honda
+65	NMT	Toyota Motor Europe NV/SA	Asia	Toyota	Asia	Toyota	Asia	Toyota
+94	NMT	China First Automobile Group Company	Domestic	ToyotaChina	Asia	Toyota	Domestic	ToyotaChina
+52	NNA	Isuzu Motors America LLC	Asia	Isuzu	Asia	Isuzu		
+70	PA1	Toyota Motor Philippines Corp.	Asia	Toyota	Asia	Toyota	Asia	Toyota
+70	PA2	Toyota Motor Philippines Corp.	Asia	Toyota	Asia	Toyota	Asia	Toyota
+53	PA4	Hino Motors Philippines Corporation	Asia	Hino				
+57	PAA	Isuzu Philippines Corporation	Asia	Isuzu	Asia	Isuzu		
+57	PAB	Isuzu Philippines Corporation	Asia	Isuzu	Asia	Isuzu		
+57	PAC	Isuzu Philippines Corporation	Asia	Isuzu	Asia	Isuzu		
+63	PAD	Honda Cars Philippines Inc	Asia	Honda	Asia	Honda	Asia	Honda
+86	PAE	Mitsubishi Motors Philippines Corp	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+56	PAF	Columbian Motors Co	Europe	BMW	Europe	Bmw	Europe	Bmw
+60	PE1	Ford Motor Co Philippines Inc	USA	Ford	USA	Ford	USA	Ford
+66	PE1	Ford Motor Co Philippines Inc	Asia	FordAU	USA	Ford	Asia	FordAU
+60	PE2	Ford Motor Co Philippines Inc	USA	Ford	USA	Ford	USA	Ford
+66	PE3	Ford Motor Co Philippines Inc	Asia	Mazda	Asia	Mazda	Asia	Mazda
+66	PE4	Ford Motor Co Philippines Inc	Asia	Mazda	Asia	Mazda	Asia	Mazda
+55	PL1	Perusahaan Otomobil Nasional Berhad	Asia	Proton				
+87	PL1	Perusahaan Otomobil Nasional Berhad	Domestic	Youngmanlotus			Domestic	Youngmanlotus
+60	PL9005	Daewoo Heavy Industries Ltd	Asia	Daewoo	Asia	Daewoo		
+70	PLG	Mercedes-Benz Malaysia Sdn Bhd	Europe	Benz	Europe	Benz	Europe	Benz
+43	PLH	Hino Motors (M) SDN. BHD.	Asia	Hino				
+65	PLM	Lion Suzuki Motor Sdn Bhd	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+59	PLP	TC Subaru Sdn. Bhd.	Asia	Subaru	Asia	Subaru	Asia	Subaru
+58	PLZ	Isuzu Hicom Malaysia Sdn. Bhd.	Asia	Isuzu	Asia	Isuzu		
+69	PM1	Auto Bavaria A Division Tractors	Europe	BMW	Europe	Bmw	Europe	Bmw
+50	PM2	Perodua Manufacturing Sdn Bhd	Asia	Perodua				
+86	PM7	Mitsubishi Motors Malaysia SDN BDH	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+72	PMB	DaimlerChrysler Malaysia Sdn Bhd	Europe	Benz	Europe	Benz	Europe	Benz
+59	PMH	Honda Malaysia Sdn Bhd	Asia	Honda	Asia	Honda	Asia	Honda
+60	PMK	Boon Siew Honda Sdn Bhd	Asia	Honda	Asia	Honda	Asia	Honda
+65	PMV	Volvo Malaysia Sdn Bhd	Europe	Volvo	Europe	Volvo	Europe	Volvo
+47	PMX	Weststar Maxus Sdn. Bhd.			Domestic	MAXUS		
+68	PMZ	Cycle & Carriage Bintang Berhad	Asia	Mazda	Asia	Mazda	Asia	Mazda
+64	PN1	UMW Toyota Motor Sdn Bhd	Asia	Toyota	Asia	Toyota	Asia	Toyota
+94	PN1	China First Automobile Group Company	Domestic	ToyotaChina	Asia	Toyota	Domestic	ToyotaChina
+64	PN2	UMW Toyota Motor Sdn Bhd	Asia	Toyota	Asia	Toyota	Asia	Toyota
+64	PN3	UMW Toyota Motor Sdn Bhd	Asia	Toyota	Asia	Toyota	Asia	Toyota
+64	PN4	UMW Toyota Motor Sdn Bhd	Asia	Toyota	Asia	Toyota	Asia	Toyota
+80	PN8	Tan Chong And Sons Motor Company Sdn Bhd	Asia	Nissan	Asia	Nissan	Asia	Nissan
+80	PND	Tan Chong And Sons Motor Company Sdn Bhd	Asia	Nissan	Asia	Nissan	Asia	Nissan
+69	PNV	Volvo Car Malaysia Sdn Bhd	Europe	Volvo	Europe	Volvo	Europe	Volvo
+59	PP1	Bermaz Motor Sdn. Bhd.	Asia	Mazda	Asia	Mazda	Asia	Mazda
+83	PP3	Sime Darby Hyundai Intergrated Sdn. Bhd.	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+74	PPP	Suzuki Malaysia Automobile Sdn Bhd	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+68	PPV	Volkswagen Passenger Cars Malaysia	Europe	VW	Europe	VW	Europe	VW
+69	PR1	TC Euro Cars Sdn Bhd	Europe	Renault	Europe	Renault	Europe	Renault
+40	PR6	Daihatsu M Sdn Bhd	Asia	Daihatsu				
+52	PR8	Ford Malaysia Sdn Bhd	USA	Ford	USA	Ford	USA	Ford
+74	PRH	Alado Corporation SDN BHD	Domestic	Chery	Domestic	Chery	Domestic	Chery
+54	RFM	Taiwan Isuzu Motors Co Ltd	Asia	Isuzu	Asia	Isuzu		
+54	RFN	Taiwan Isuzu Motors Co Ltd	Asia	Isuzu	Asia	Isuzu		
+54	RFP	Taiwan Isuzu Motors Co Ltd	Asia	Isuzu	Asia	Isuzu		
+55	RHA	Ford Lio Ho Motor Co Ltd	USA	Ford	USA	Ford	USA	Ford
+61	RHB	Ford Lio Ho Motor Co Ltd	Asia	Mazda	Asia	Mazda	Asia	Mazda
+70	RHN	Golden Stout Industry Co. Ltd.	Europe	Benz	Europe	Benz	Europe	Benz
+57	RKL	Kuozui Motors Ltd	Asia	Toyota	Asia	Toyota	Asia	Toyota
+56	RKT	Honda Taiwan Co Ltd	Asia	Honda	Asia	Honda	Asia	Honda
+51	RL0	Ford Vietnam Limited	USA	Ford	USA	Ford	USA	Ford
+66	RL1	Vietnam Suzuki Corporation	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+51	RL2	Ford Vietnam Limited	USA	Ford	USA	Ford	USA	Ford
+51	RL3	Ford Vietnam Limited	USA	Ford	USA	Ford	USA	Ford
+68	RL4	Toyota Motor Vietnam Co Ltd.	Asia	Toyota	Asia	Toyota	Asia	Toyota
+94	RL4	China First Automobile Group Company	Domestic	ToyotaChina	Asia	Toyota	Domestic	ToyotaChina
+48	RLD	Isuzu Vietnam Co Ltd	Asia	Isuzu	Asia	Isuzu		
+48	RLE	Isuzu Vietnam Co Ltd	Asia	Isuzu	Asia	Isuzu		
+56	RLF	Vietnam Motors Corp	Europe	BMW	Europe	Bmw	Europe	Bmw
+65	RLM	Mercedes-Benz Vietnam Ltd	Europe	Benz	Europe	Benz	Europe	Benz
+42	RN2	Mazda	Asia	Mazda	Asia	Mazda	Asia	Mazda
+61	RS1	Isuzu Motors Saudi Arabia Company	Asia	Isuzu	Asia	Isuzu		
+61	RS2	Isuzu Motors Saudi Arabia Company	Asia	Isuzu	Asia	Isuzu		
+89	SA1	Green Messenger Electric Vehicle Limited	Europe	Renault	Europe	Renault	Europe	Renault
+42	SA9	Monarch-Mclaren Ltd			Europe	McLaren		
+82	SA9078	Nissan Motorsports International Co Ltd	Asia	Nissan	Asia	Nissan	Asia	Nissan
+69	SA9344	Globalforce Contracts Ltd.	Europe	Fiat	Europe	Fiat	Europe	Fiat
+49	SA9352	Pickup Systems Ltd	Asia	Isuzu	Asia	Isuzu		
+61	SA9352	Pickup Systems Ltd	Asia	Toyota	Asia	Toyota	Asia	Toyota
+71	SAD	Jaguar Land Rover Limited	Europe	Jaguar	Europe	Jaguar	Europe	Jaguar
+52	SAH	Rover Group Ltd	Asia	Honda	Asia	Honda	Asia	Honda
+71	SAJ	Jaguar Land Rover Limited	Europe	Jaguar	Europe	Jaguar	Europe	Jaguar
+80	SAL	Jaguar Land Rover Limited	Europe	LandRover	Europe	LandRover	Europe	LandRover
+70	SAR	Rover Group Ltd	Europe	LandRover	Europe	LandRover	Europe	LandRover
+70	SAX	Rover Group Ltd	Europe	LandRover	Europe	LandRover	Europe	LandRover
+75	SB1	Toyota Motor Manufacturing (UK) Ltd	Asia	Toyota	Asia	Toyota	Asia	Toyota
+94	SB1	China First Automobile Group Company	Domestic	ToyotaChina	Asia	Toyota	Domestic	ToyotaChina
+61	SBC	IVECO Ford Truck Ltd	Europe	FordEU	USA	Ford	Europe	FordEU
+45	SBM	McLaren Automotive Ltd			Europe	McLaren		
+86	SCA	Rolls-Royce Motor Cars Ltd	Europe	Rolls-Royce	Europe	RollsRoyce	Europe	Rolls-Royce
+67	SCB	Bentley Motors Ltd	Europe	Bentley	Europe	Bentley	Europe	Bentley
+39	SCC	Lotus Cars Limited			Europe	Lotus		
+68	SCF	Aston Martin Lagonda Ltd	Europe	AstonMartin	Europe	AstonMartin		
+48	SCT	Rice Trailers Ltd	USA	Ford	USA	Ford	USA	Ford
+62	SDA	Chrysler Uk Limited	USA	Chrysler	USA	Chrysler	USA	Chrysler
+68	SDB	Talbot Motor Co Ltd	Europe	Peugeot	Europe	Peugeot	Europe	Peugeot
+53	SDD	Chrysler Uk Limited	USA	Dodge	USA	Dodge	USA	Dodge
+78	SDG	Renault Vi United Kingdom Ltd	Europe	Renault	Europe	Renault	Europe	Renault
+58	SFA	Ford Motor Co Ltd	Europe	FordEU	USA	Ford	Europe	FordEU
+43	SFZ	Tesla Motors Incorporated			USA	Tesla		
+49	SHH	Honda UK Ltd	Asia	Honda	Asia	Honda	Asia	Honda
+60	SHJ	Honda of the UK Mfg Ltd	Asia	Honda	Asia	Honda	Asia	Honda
+49	SHR	Honda UK Ltd	Asia	Honda	Asia	Honda	Asia	Honda
+60	SHS	Honda of the UK Mfg Ltd	Asia	Honda	Asia	Honda	Asia	Honda
+67	SJA	Bentley Motors Ltd	Europe	Bentley	Europe	Bentley	Europe	Bentley
+81	SJK	Nissan Motor Manufacturing (UK) Ltd	Asia	Infiniti	Asia	Infiniti	Asia	Infiniti
+75	SJN	Nissan Motor Manufacturing (UK) Ltd	Asia	Nissan	Asia	Nissan	Asia	Nissan
+86	SLA	Rolls-Royce Motor Cars Ltd	Europe	Rolls-Royce	Europe	RollsRoyce	Europe	Rolls-Royce
+56	SLV	Volvo Bus Ltd	Europe	Volvo	Europe	Volvo	Europe	Volvo
+87	SU9JB1	Autozabudowy Juwet Andrzej Wetulany	Europe	Peugeot	Europe	Peugeot	Europe	Peugeot
+59	SUF	Fiat Auto Poland SA	Europe	Fiat	Europe	Fiat	Europe	Fiat
+58	SUP	Fabryka Samochodow Osobowych	Asia	Daewoo	Asia	Daewoo		
+43	TAW	Naw	Europe	Benz	Europe	Benz	Europe	Benz
+63	TCC	Micro Compact Car Ag	Europe	Smart	Europe	Smart	Europe	Smart
+74	Testconfiguration	FordChina	Domestic	FordChina	USA	Ford	Domestic	FordChina
+49	TG1	DFPV	Domestic	DFPV	Domestic	DFM	Domestic	DFPV
+29	TK9SP3	Saturn	USA	GM			USA	GM
+81	TLS	Nissan Motor Manufacturing (UK) Ltd	Asia	Infiniti	Asia	Infiniti	Asia	Infiniti
+66	TM9SE3	SKODA ELECTRIC s r o	Europe	Skoda	Europe	SKODA	Europe	Skoda
+64	TM9SK3	SKODA OSTROV s r o	Europe	Skoda	Europe	SKODA	Europe	Skoda
+83	TMA	Hyundai Motor Manufacturing Czech s.r.o.	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+71	TMA	Hyundai Motor Manufacturing Czech s.r.o.	Asia	Kia	Asia	Kia	Asia	Kia
+56	TMB	Skoda Auto AS	Europe	Skoda	Europe	SKODA	Europe	Skoda
+83	TMC	Hyundai Motor Manufacturing Czech s.r.o.	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+66	TMD	Skoda Engineering Plzen	Europe	Skoda	Europe	SKODA	Europe	Skoda
+48	TMP	Skoda	Europe	Skoda	Europe	SKODA	Europe	Skoda
+56	TMW	Skoda Auto AS	Europe	Skoda	Europe	SKODA	Europe	Skoda
+56	TMX	Skoda Auto AS	Europe	Skoda	Europe	SKODA	Europe	Skoda
+83	TND	Hyundai Motor Manufacturing Czech s.r.o.	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+58	TRU	Audi Hungaria Zrt.	Europe	Audi	Europe	AUDI	Europe	Audi
+70	TSM	Magyar Suzuki Corporation Ltd.	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+61	TSV	AGROGEP Gepgyarto Kft	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+59	TW2	Ford Lusitana SARL	Europe	FordEU	USA	Ford	Europe	FordEU
+72	TW3	Renault Protuguesa SARL	Europe	Renault	Europe	Renault	Europe	Renault
+70	TW8	General Motors De Portugal Lda	Europe	Opel	Europe	Opel	Europe	Opel
+68	TX1	Movar Montagem De Automoveis De	Asia	Mazda	Asia	Mazda	Asia	Mazda
+90	TY1	Mitsubishi Motors de Portugal SA Paulo	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+91	TYA	Mitsubishi Trucks Europe - Sociedad  De	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+91	TYB	Mitsubishi Trucks Europe - Sociedad  De	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+57	U5Y	KIA Motors Slovakia s.r.o.	Asia	Kia	Asia	Kia	Asia	Kia
+66	U6D	Skoda-Sipox Slovakia AS	Europe	Skoda	Europe	SKODA	Europe	Skoda
+57	U6Y	KIA Motors Slovakia s.r.o.	Asia	Kia	Asia	Kia	Asia	Kia
+57	U7Y	KIA Motors Slovakia s.r.o.	Asia	Kia	Asia	Kia	Asia	Kia
+65	UN1	Henry Ford & Son Limited	Europe	FordEU	USA	Ford	Europe	FordEU
+77	UN2	Smiths (Engineering) Limited	Europe	Renault	Europe	Renault	Europe	Renault
+64	UN3	Toyota (Ireland) Limited	Asia	Toyota	Asia	Toyota	Asia	Toyota
+61	UU1	Intreprinderea De Autoturisme	Europe	Dacia	Europe	Dacia		
+78	UU1	Intreprinderea De Autoturisme	Europe	Renault	Europe	Renault	Europe	Renault
+48	UV1	Automobile Dacia	Europe	Dacia	Europe	Dacia		
+63	VAC	Chrysler Corporation	USA	Chrysler	USA	Chrysler	USA	Chrysler
+43	VF1	RENAULT SAS	Europe	Dacia	Europe	Dacia		
+51	VF1	RENAULT SAS	Asia	Nissan	Asia	Nissan	Asia	Nissan
+60	VF1	RENAULT SAS	Europe	Renault	Europe	Renault	Europe	Renault
+78	VF2	Renault Vehicules Industriels	Europe	Renault	Europe	Renault	Europe	Renault
+68	VF3	Automobiles Peugeot	Europe	Peugeot	Europe	Peugeot	Europe	Peugeot
+68	VF3	Automobiles Peugeot	Europe	Citroen	Europe	Citroen	Europe	Citroen
+40	VF3	Automobiles Peugeot	Europe	DS_EU				
+67	VF4	Automobiles Talbot	Europe	Peugeot	Europe	Peugeot	Europe	Peugeot
+66	VF6	Renault Trucks SA	Europe	Renault	Europe	Renault	Europe	Renault
+68	VF7	Automobiles Citroen	Europe	Citroen	Europe	Citroen	Europe	Citroen
+40	VF7	Automobiles Peugeot	Europe	DS_EU				
+68	VF7	Automobiles Citroen	Europe	Peugeot	Europe	Peugeot	Europe	Peugeot
+61	VF8	Engins Matra	Europe	Renault	Europe	Renault	Europe	Renault
+31	VF9	Omc-Lincoln			USA	Lincoln		
+56	VF9493	Stey-Motos Honda	Asia	Honda	Asia	Honda	Asia	Honda
+63	VF9565	RENAULT SAS	Europe	Renault	Europe	Renault	Europe	Renault
+71	VF9652	Automobiles Peugeot	Europe	Peugeot	Europe	Peugeot	Europe	Peugeot
+46	VF9SA1	Bugatti	Europe	Bugatti	Europe	Bugatti		
+46	VF9SA2	Bugatti	Europe	Bugatti	Europe	Bugatti		
+46	VF9SC2	Bugatti	Europe	Bugatti	Europe	Bugatti		
+46	VF957T	Bugatti	Europe	Bugatti	Europe	Bugatti		
+46	VF9FW3	Bugatti	Europe	Bugatti	Europe	Bugatti		
+83	VFA	Ste Des Automobiles Alpine Renault	Europe	Renault	Europe	Renault	Europe	Renault
+78	VG6	Renault Vehicules Industriels	Europe	Renault	Europe	Renault	Europe	Renault
+78	VG7	Renault Vehicules Industriels	Europe	Renault	Europe	Renault	Europe	Renault
+78	VG8	Renault Vehicules Industriels	Europe	Renault	Europe	Renault	Europe	Renault
+71	VHC	Renault Trucks Defense	Europe	Renault	Europe	Renault	Europe	Renault
+71	VKG	Renault Trucks Defense	Europe	Renault	Europe	Renault	Europe	Renault
+60	VMK	RENAULT SAS	Europe	Renault	Europe	Renault	Europe	Renault
+45	VN1	Sovab	Europe	Opel	Europe	Opel	Europe	Opel
+73	VNK	Toyota Motor Manufacturing France	Asia	Toyota	Asia	Toyota	Asia	Toyota
+64	VNL	Ive Sarl C/O Incotex	Europe	Vauxhall	Europe	Opel	Europe	Opel
+51	VNV	RENAULT SAS	Asia	Nissan	Asia	Nissan	Asia	Nissan
+60	VNV	RENAULT SAS	Europe	Renault	Europe	Renault	Europe	Renault
+67	VR3	PSA Automobiles SA	Europe	Peugeot	Europe	Peugeot	Europe	Peugeot
+67	VR7	PSA Automobiles SA	Europe	Citroen	Europe	Citroen	Europe	Citroen
+61	VS5	Fasa-Renault	Europe	Renault	Europe	Renault	Europe	Renault
+55	VS6	Ford Espana Sa	Europe	FordEU	USA	Ford	Europe	FordEU
+68	VS7	Citroen Hispania SA	Europe	Citroen	Europe	Citroen	Europe	Citroen
+68	VS8	Citroen Hispania SA	Europe	Peugeot	Europe	Peugeot	Europe	Peugeot
+63	VSA	Mercedes-Benz Espana SA	Europe	Benz	Europe	Benz	Europe	Benz
+81	VSA	Mercedes-Benz Espana SA	Europe	Benz_Sprinter	Europe	Benz	Europe	Benz_Sprinter
+79	VSB	Renault Vehiculos Industriales	Europe	Renault	Europe	Renault	Europe	Renault
+79	VSD	Renault Vehiculos Industriales	Europe	Renault	Europe	Renault	Europe	Renault
+56	VSE	Santana Motor SA	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+63	VSG	Nissan Motor Iberica SA	Asia	Nissan	Asia	Nissan	Asia	Nissan
+63	VSH	Nissan Motor Iberica SA	Asia	Nissan	Asia	Nissan	Asia	Nissan
+63	VSJ	Nissan Motor Iberica SA	Asia	Nissan	Asia	Nissan	Asia	Nissan
+63	VSK	Nissan Motor Iberica SA	Asia	Nissan	Asia	Nissan	Asia	Nissan
+72	VSK	Nissan Motor Iberica SA	Europe	Renault	Europe	Renault	Europe	Renault
+63	VSL	Nissan Motor Iberica SA	Asia	Nissan	Asia	Nissan	Asia	Nissan
+72	VSS	Sociedad Espanola De Automoviles	Europe	Seat	Europe	Seat	Europe	Seat
+44	VSX	General Motors Espana SA	USA	GM			USA	GM
+64	VSX	General Motors Espana SA	Europe	Opel	Europe	Opel	Europe	Opel
+79	VSY	Renault Vehiculos Industriales	Europe	Renault	Europe	Renault	Europe	Renault
+79	VSZ	Renault Vehiculos Industriales	Europe	Renault	Europe	Renault	Europe	Renault
+53	VT0	Mecanissan SL	Asia	Nissan	Asia	Nissan	Asia	Nissan
+53	VTD	Montesa Honda SA	Asia	Honda	Asia	Honda	Asia	Honda
+71	VTJ	Motores Y Vehiculos SA	Europe	Peugeot	Europe	Peugeot	Europe	Peugeot
+53	VTM	Montesa Honda SA	Asia	Honda	Asia	Honda	Asia	Honda
+63	VTT	Suzuki Motors Espana SA	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+63	VTU	Suzuki Motors Espana SA	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+63	VWA	Nissan Motor Iberica SA	Asia	Nissan	Asia	Nissan	Asia	Nissan
+43	VWM	Aldipe SL	Europe	VW	Europe	VW	Europe	VW
+54	W04	Adam Opel GmbH	Europe	Opel	Europe	Opel	Europe	Opel
+45	W06	Adam Opel GmbH	USA	GM	USA	Cadillac	USA	GM
+54	W06	Adam Opel GmbH	Europe	Opel	Europe	Opel	Europe	Opel
+54	W08	Adam Opel GmbH	Europe	Opel	Europe	Opel	Europe	Opel
+30	W09	Maybach			Europe	Maybach		
+40	W09KR0	BMA	Europe	VW	Europe	VW	Europe	VW
+64	W09KR0	BMW Manufacturing Co LLC	Europe	BMW	Europe	Bmw	Europe	Bmw
+58	W09V16	Volkswagen Motorsport	Europe	VW	Europe	VW	Europe	VW
+66	W09V18	Volkswagen Individual Seite 3	Europe	VW	Europe	VW	Europe	VW
+54	W0L	Adam Opel GmbH	Europe	Opel	Europe	Opel	Europe	Opel
+69	W0S	OSV Opel Special Vehicle GmbH	Europe	Opel	Europe	Opel	Europe	Opel
+64	W0V	Opel Automobile GmbH	Europe	Vauxhall	Europe	Opel	Europe	Opel
+47	WA1	Audi AG	Europe	Audi	Europe	AUDI	Europe	Audi
+57	WA1	Audi AG	Domestic	YQ_AUDI	Europe	AUDI	Domestic	YQ_AUDI
+57	WAC	Arge Audi/Porsche	Europe	Audi	Europe	AUDI	Europe	Audi
+66	WAC	Arge Audi/Porsche	Europe	Porsche	Europe	Porsche	Europe	Porsche
+48	WAP	Alpina Burkard Bovensiepen			Europe	Alpina		
+47	WAU	Audi AG	Europe	Audi	Europe	AUDI	Europe	Audi
+57	WAU	Audi AG	Domestic	YQ_AUDI	Europe	AUDI	Domestic	YQ_AUDI
+64	WB1	Bayerische Motoren Werke AG	Europe	BMW	Europe	Bmw	Europe	Bmw
+64	WB5	Bayerische Motoren Werke AG	Europe	BMW	Europe	Bmw	Europe	Bmw
+64	WBA	Bayerische Motoren Werke AG	Europe	BMW	Europe	Bmw	Europe	Bmw
+76	WBA	Bayerische Motoren Werke AG	Domestic	BrilBmw	Europe	Bmw	Domestic	BrilBmw
+56	WBD	Boehm Innovation	Europe	Benz	Europe	Benz	Europe	Benz
+65	WBS	BMW M GmbH Gesellschaft fuer	Europe	BMW	Europe	Bmw	Europe	Bmw
+67	WBW	Bayerische Motoren Werke AG	Europe	Mini	Europe	Mini	Europe	Mini
+64	WBX	Bayerische Motoren Werke AG	Europe	BMW	Europe	Bmw	Europe	Bmw
+64	WBY	Bayerische Motoren Werke AG	Europe	BMW	Europe	Bmw	Europe	Bmw
+66	WBZ	Bayer Mot Werke - BMW Seite 3	Europe	BMW	Europe	Bmw	Europe	Bmw
+50	WC3	Daimler AG	Europe	Benz	Europe	Benz	Europe	Benz
+68	WCD	Daimler AG	Europe	Benz_Sprinter	Europe	Benz	Europe	Benz_Sprinter
+68	WD0	Daimler AG	Europe	Benz_Sprinter	Europe	Benz	Europe	Benz_Sprinter
+68	WD1	Daimler AG	Europe	Benz_Sprinter	Europe	Benz	Europe	Benz_Sprinter
+68	WD2	Daimler AG	Europe	Benz_Sprinter	Europe	Benz	Europe	Benz_Sprinter
+50	WD3	Daimler AG	Europe	Benz	Europe	Benz	Europe	Benz
+68	WD3	Daimler AG	Europe	Benz_Sprinter	Europe	Benz	Europe	Benz_Sprinter
+50	WD4	Daimler AG	Europe	Benz	Europe	Benz	Europe	Benz
+68	WD4	Daimler AG	Europe	Benz_Sprinter	Europe	Benz	Europe	Benz_Sprinter
+68	WD5	Daimler AG	Europe	Benz_Sprinter	Europe	Benz	Europe	Benz_Sprinter
+50	WD6	Daimler AG	Europe	Benz	Europe	Benz	Europe	Benz
+68	WD7	Daimler AG	Europe	Benz_Sprinter	Europe	Benz	Europe	Benz_Sprinter
+68	WD8	Daimler AG	Europe	Benz_Sprinter	Europe	Benz	Europe	Benz_Sprinter
+68	WDA	Daimler AG	Europe	Benz_Sprinter	Europe	Benz	Europe	Benz_Sprinter
+50	WDB	Daimler AG	Europe	Benz	Europe	Benz	Europe	Benz
+68	WDB	Daimler AG	Europe	Benz_Sprinter	Europe	Benz	Europe	Benz_Sprinter
+50	WDC	Daimler AG	Europe	Benz	Europe	Benz	Europe	Benz
+50	WDD	Daimler AG	Europe	Benz	Europe	Benz	Europe	Benz
+68	WDD	Daimler AG	Europe	Benz_Sprinter	Europe	Benz	Europe	Benz_Sprinter
+53	WDD	Daimler AG	Europe	Smart	Europe	Smart	Europe	Smart
+50	WDF	Daimler AG	Europe	Benz	Europe	Benz	Europe	Benz
+68	WDF	Daimler AG	Europe	Benz_Sprinter	Europe	Benz	Europe	Benz_Sprinter
+59	WDF	Daimler AG	Europe	Renault	Europe	Renault	Europe	Renault
+50	WDG	Daimler AG	Europe	Benz	Europe	Benz	Europe	Benz
+50	WDH	Daimler AG	Europe	Benz	Europe	Benz	Europe	Benz
+50	WDJ	Daimler AG	Europe	Benz	Europe	Benz	Europe	Benz
+50	WDK	Daimler AG	Europe	Benz	Europe	Benz	Europe	Benz
+68	WDP	Daimler AG	Europe	Benz_Sprinter	Europe	Benz	Europe	Benz_Sprinter
+68	WDR	Daimler AG	Europe	Benz_Sprinter	Europe	Benz	Europe	Benz_Sprinter
+50	WDV	Daimler AG	Europe	Benz	Europe	Benz	Europe	Benz
+68	WDX	Daimler AG	Europe	Benz_Sprinter	Europe	Benz	Europe	Benz_Sprinter
+68	WDY	Daimler AG	Europe	Benz_Sprinter	Europe	Benz	Europe	Benz_Sprinter
+68	WDZ	Daimler AG	Europe	Benz_Sprinter	Europe	Benz	Europe	Benz_Sprinter
+56	WF0	Ford-Werke GmbH	Europe	FordEU	USA	Ford	Europe	FordEU
+56	WF1	Ford-Werke GmbH	Europe	FordEU	USA	Ford	Europe	FordEU
+56	WF2	Ford-Werke GmbH	Europe	FordEU	USA	Ford	Europe	FordEU
+56	WF3	Ford-Werke GmbH	Europe	FordEU	USA	Ford	Europe	FordEU
+56	WF4	Ford-Werke GmbH	Europe	FordEU	USA	Ford	Europe	FordEU
+56	WF5	Ford-Werke GmbH	Europe	FordEU	USA	Ford	Europe	FordEU
+56	WF6	Ford-Werke GmbH	Europe	FordEU	USA	Ford	Europe	FordEU
+56	WF7	Ford-Werke GmbH	Europe	FordEU	USA	Ford	Europe	FordEU
+56	WF8	Ford-Werke GmbH	Europe	FordEU	USA	Ford	Europe	FordEU
+58	WKJ	KIA Motors Deutschland GmbH	Asia	Kia	Asia	Kia	Asia	Kia
+50	WME	Daimler AG	Europe	Benz	Europe	Benz	Europe	Benz
+68	WME	Daimler AG	Europe	Benz_Sprinter	Europe	Benz	Europe	Benz_Sprinter
+53	WME	Daimler AG	Europe	Smart	Europe	Smart	Europe	Smart
+64	WMW	Bayerische Motoren Werke AG	Europe	BMW	Europe	Bmw	Europe	Bmw
+67	WMW	Bayerische Motoren Werke AG	Europe	Mini	Europe	Mini	Europe	Mini
+57	WMX	Mercedes-AMG GmbH	Europe	Benz	Europe	Benz	Europe	Benz
+67	WMZ	Bayerische Motoren Werke AG	Europe	Mini	Europe	Mini	Europe	Mini
+69	WP0	Dr Ing HCF Porsch Ag	Europe	Porsche	Europe	Porsche	Europe	Porsche
+76	WP1	Firma Dr Ing HCF Porsche AG	Europe	Porsche	Europe	Porsche	Europe	Porsche
+62	WTD	Toyota Motorsport GmbH	Asia	Toyota	Asia	Toyota	Asia	Toyota
+55	WU1	Audi Sport GmbH	Europe	Audi	Europe	AUDI	Europe	Audi
+55	WUA	Audi Sport GmbH	Europe	Audi	Europe	AUDI	Europe	Audi
+65	WUA	Audi Sport GmbH	Domestic	YQ_AUDI	Europe	AUDI	Domestic	YQ_AUDI
+47	WV0	Volkswagen AG	Europe	VW	Europe	VW	Europe	VW
+32	WV1	Volkswagen AG	Europe	LT3				
+47	WV1	Volkswagen AG	Europe	VW	Europe	VW	Europe	VW
+53	WV1	Volkswagen AG	Europe	VW_CV	Europe	VW	Europe	VW_CV
+47	WV2	Volkswagen AG	Europe	VW	Europe	VW	Europe	VW
+53	WV2	Volkswagen AG	Europe	VW_CV	Europe	VW	Europe	VW_CV
+47	WV3	Volkswagen AG	Europe	VW	Europe	VW	Europe	VW
+47	WV4	Volkswagen AG	Europe	VW	Europe	VW	Europe	VW
+47	WV5	Volkswagen AG	Europe	VW	Europe	VW	Europe	VW
+47	WV6	Volkswagen AG	Europe	VW	Europe	VW	Europe	VW
+47	WV7	Volkswagen AG	Europe	VW	Europe	VW	Europe	VW
+47	WV8	Volkswagen AG	Europe	VW	Europe	VW	Europe	VW
+47	WVA	Volkswagen AG	Europe	VW	Europe	VW	Europe	VW
+47	WVB	Volkswagen AG	Europe	VW	Europe	VW	Europe	VW
+47	WVC	Volkswagen AG	Europe	VW	Europe	VW	Europe	VW
+47	WVD	Volkswagen AG	Europe	VW	Europe	VW	Europe	VW
+47	WVE	Volkswagen AG	Europe	VW	Europe	VW	Europe	VW
+47	WVF	Volkswagen AG	Europe	VW	Europe	VW	Europe	VW
+47	WVG	Volkswagen AG	Europe	VW	Europe	VW	Europe	VW
+53	WVG	Volkswagen AG	Europe	VW_CV	Europe	VW	Europe	VW_CV
+47	WVH	Volkswagen AG	Europe	VW	Europe	VW	Europe	VW
+47	WVJ	Volkswagen AG	Europe	VW	Europe	VW	Europe	VW
+47	WVK	Volkswagen AG	Europe	VW	Europe	VW	Europe	VW
+47	WVL	Volkswagen AG	Europe	VW	Europe	VW	Europe	VW
+47	WVN	Volkswagen AG	Europe	VW	Europe	VW	Europe	VW
+65	WVV	Volvo Car Germany GmbH	Europe	Volvo	Europe	Volvo	Europe	Volvo
+47	WVW	Volkswagen AG	Europe	VW	Europe	VW	Europe	VW
+57	WVW	Volkswagen AG	Domestic	YQ_VW	Europe	VW	Domestic	YQ_VW
+50	WYA	Daimler AG	Europe	Benz	Europe	Benz	Europe	Benz
+64	WZ1	Bayerische Motoren Werke AG	Europe	BMW	Europe	Bmw	Europe	Bmw
+28	X0W	UAZ Kazan	Europe	UAZ				
+33	X3A	Uaz Of America	Europe	UAZ				
+61	X3B	Zao Nizhegorod Motors	Europe	Fiat	Europe	Fiat	Europe	Fiat
+24	X3X	Kamea	Europe	GAZ				
+53	X4F	Ford Motor Company Zao	USA	Ford	USA	Ford	USA	Ford
+48	X4X	Zao Avtotor	Europe	BMW	Europe	Bmw	Europe	Bmw
+41	X6L	Izh Avto International	Europe	IZH				
+55	X70	Investicii Teknologii Pazvitie Grupp	Europe	PAZ				
+59	X7L	Avtoframos	Europe	Renault	Europe	Renault	Europe	Renault
+59	X7M	Taganrog Automotive Plant	Asia	HyundaiCV	Asia	Hyundai		
+54	X89BD1	Izhevsk Plant of Oil Engineering	Europe	IZH				
+51	X89BR6	Kamaz Instruments Pets Mash	Europe	KAMAZ				
+73	X89CE7	Sprinter Ltd	Europe	Benz_Sprinter	Europe	Benz	Europe	Benz_Sprinter
+46	X89CJ5	Kamaz Centrservice Ltd	Europe	KAMAZ				
+46	X89CU5	Kamaz Autotechnika Ltd	Europe	KAMAZ				
+38	X8U	Scania Peter LLC	Europe	Scania				
+39	X96	Automobile Plant GAZ	Europe	GAZ				
+53	X9F	Ford Motor Company Zao	USA	Ford	USA	Ford	USA	Ford
+63	X9F	Ford Motor Company Zao	Europe	FordEU	USA	Ford	Europe	FordEU
+59	X9P	ZAO Volvo Vostok	Europe	Volvo	Europe	Volvo	Europe	Volvo
+63	XAA	National Motor Company	Europe	FordEU	USA	Ford	Europe	FordEU
+22	XAT	VAZ	Europe	Vaz				
+69	XF4	Mahindra & Mahindra Ltd	Asia	Mahindra	Asia	Mahindra	Asia	Mahindra
+88	XL9154	VOF Sprinter RV Trading Int	Europe	Benz_Sprinter	Europe	Benz	Europe	Benz_Sprinter
+47	XL9AA1	Audi	Europe	Audi	Europe	AUDI	Europe	Audi
+47	XL9AA2	Audi	Europe	Audi	Europe	AUDI	Europe	Audi
+47	XL9BA1	Audi	Europe	Audi	Europe	AUDI	Europe	Audi
+58	XLC	Ford Nederland NV	Europe	FordEU	USA	Ford	Europe	FordEU
+41	XLE	Scania Nederland BV	Europe	Scania				
+64	XLL	Kip Caravans BV	Europe	Peugeot	Europe	Peugeot	Europe	Peugeot
+70	XMC	Netherlands Car BV	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+81	XNB	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+81	XNC	Mitsubishi Motors Corporation	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+56	XTA	AVTOVAZ	Europe	Renault	Europe	Renault	Europe	Renault
+39	XTC	KAMAZ Incorporated	Europe	KAMAZ				
+26	XTE	ZAO ZAZ	Europe	ZAZ				
+35	XTJ	Public JSC SeAZ	Europe	SeAZ				
+34	XTK	JSC Izhmah-Avto	Europe	IZH				
+26	XTM	RUP MAZ	Europe	MAZ				
+51	XU1	UAZ Special Purpose Vehicles Ltd	Europe	UAZ				
+54	XU5	Automotive Plant LLC	Asia	HyundaiCV	Asia	Hyundai		
+39	XUF	General Motors Auto	USA	GM			USA	GM
+59	XUF	General Motors Auto	Europe	Opel	Europe	Opel	Europe	Opel
+26	XUK	IzhMoto	Europe	IZH				
+73	XW7	Toyoto Motor Manufacturing Russia	Asia	Toyota	Asia	Toyota	Asia	Toyota
+94	XW7	China First Automobile Group Company	Domestic	ToyotaChina	Asia	Toyota	Domestic	ToyotaChina
+64	XW8	Volkswagen Group Rus OOO	Europe	Audi	Europe	AUDI	Europe	Audi
+67	XW8	Volkswagen Group Rus OOO	Europe	Skoda	Europe	SKODA	Europe	Skoda
+58	XW8	Volkswagen Group Rus OOO	Europe	VW	Europe	VW	Europe	VW
+64	XW8	Ching Chung Motor Co Ltd	Europe	VW_CV	Europe	VW	Europe	VW_CV
+44	XWB	UZ-Daewoo Auto	Asia	Daewoo	Asia	Daewoo		
+38	XWC	Kamaz Ingineering	Europe	KAMAZ				
+51	XWE	ELLADA INERTREYD Ltd	Asia	Kia	Asia	Kia	Asia	Kia
+43	XWK	Izhevsk Automobile Plant	Europe	IZH				
+51	Y4F	Ford Union	Europe	FordEU	USA	Ford	Europe	FordEU
+47	YA8	Opel Belgium NV	USA	GM	USA	Chevrolet	USA	GM
+65	YAR	Toyota Motor Europe NV/SA	Asia	Toyota	Asia	Toyota	Asia	Toyota
+58	YB1	Volvo Europa NV	Europe	Volvo	Europe	Volvo	Europe	Volvo
+58	YB2	Volvo Europa NV	Europe	Volvo	Europe	Volvo	Europe	Volvo
+58	YB3	Volvo Europa NV	Europe	Volvo	Europe	Volvo	Europe	Volvo
+65	YBC	Toyota Motor Europe NV/SA	Asia	Toyota	Asia	Toyota	Asia	Toyota
+57	YBW	Volkswagen Bruxelles SA	Europe	VW	Europe	VW	Europe	VW
+53	YC1	Honda Belgium NV	Asia	Honda	Asia	Honda	Asia	Honda
+60	YCM	Mazda Motor Europe GmbH	Asia	Mazda	Asia	Mazda	Asia	Mazda
+51	YF0	Ford-Werke	Europe	FordEU	USA	Ford	Europe	FordEU
+57	YK1	Oy Saab Valmet AB	Europe	Saab	Europe	Saab	Europe	Saab
+60	YK9002	Oy Saab Valmet AB	Europe	Saab	Europe	Saab	Europe	Saab
+58	YKC	Motorfordonsbyran	Europe	FordEU	USA	Ford	Europe	FordEU
+34	YS2	Scania CV AB	Europe	Scania				
+58	YS3	Saab Automobile AB	Europe	Saab	Europe	Saab	Europe	Saab
+38	YS4	Scania-Bussar Ab	Europe	Scania				
+73	YS8	SavsjoSlapet & Industrimontage AB	Europe	Saab	Europe	Saab	Europe	Saab
+66	YS9029	Saab Bofors Dynamics AB	Europe	Saab	Europe	Saab	Europe	Saab
+58	YSC	Saab Automobile AB	Europe	Saab	Europe	Saab	Europe	Saab
+75	YTN	National Electric Vehicle Sweden AB	Europe	Saab	Europe	Saab	Europe	Saab
+64	YV1	Volvo Car Corporation	Europe	Volvo	Europe	Volvo	Europe	Volvo
+64	YV4	Volvo Car Corporation	Europe	Volvo	Europe	Volvo	Europe	Volvo
+71	YX9006	Bertel O Steen Chrysler Jeep Norge AS	USA	JEEP	USA	Jeep	USA	JEEP
+83	YX9007	Bertel O Steen Chrysler Jeep Ensjo AS	USA	Chrysler	USA	Chrysler	USA	Chrysler
+65	Z6F	Ford Sollers Holding LLC	Europe	FordEU	USA	Ford	Europe	FordEU
+33	Z7X	Isuzu	Asia	Isuzu	Asia	Isuzu		
+68	Z8N	Nissan Manufacturing RUS LLC	Asia	Nissan	Asia	Nissan	Asia	Nissan
+77	Z8N	Nissan Manufacturing RUS LLC	Europe	Renault	Europe	Renault	Europe	Renault
+64	Z8T	PCMA Rus LLC	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+77	Z94	Hyundai Motor Manufacturing Russia	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+65	Z94	Hyundai Motor Manufacturing Russia	Asia	Kia	Asia	Kia	Asia	Kia
+28	ZA9	Alpina			Europe	Alpina		
+70	ZA9A26	CVS Ferrari S.r.l.	Europe	Ferrari	Europe	Ferrari	Europe	Ferrari
+70	ZA9A97	Fiat Carrelli Elevatori Spa	Europe	Fiat	Europe	Fiat	Europe	Fiat
+79	ZA9F05	Lamborghini Srl	Europe	Lamborghini	Europe	Lamborghini	Europe	Lamborghini
+86	ZA9H86	Park Rides Lamborghini	Europe	Lamborghini	Europe	Lamborghini	Europe	Lamborghini
+60	ZA9H92	Subaru Italia SpA	Asia	Subaru	Asia	Subaru	Asia	Subaru
+70	ZA9K72	CVS Ferrari S.r.l.	Europe	Ferrari	Europe	Ferrari	Europe	Ferrari
+90	ZA9K88	Tonino Lamborghini S.r.l..	Europe	Lamborghini	Europe	Lamborghini	Europe	Lamborghini
+62	ZAA	Alfa Romeo S.p.A.	Europe	Alfa	Europe	AlfaRomeo	Europe	Alfa
+57	ZAA	Alfa Romeo S.p.A.	Europe	Fiat	Europe	Fiat	Europe	Fiat
+57	ZAB	Alfa Romeo S.p.A.	Europe	Fiat	Europe	Fiat	Europe	Fiat
+57	ZAC	Alfa Romeo S.p.A.	Europe	Fiat	Europe	Fiat	Europe	Fiat
+52	ZACC	Chrysler	USA	Chrysler	USA	Chrysler	USA	Chrysler
+57	ZAD	Alfa Romeo S.p.A.	Europe	Fiat	Europe	Fiat	Europe	Fiat
+81	ZAM	Officine Alfieri Maserati Spa	Europe	Maserati	Europe	Maserati	Europe	Maserati
+62	ZAR	Alfa Romeo S.p.A.	Europe	Alfa	Europe	AlfaRomeo	Europe	Alfa
+62	ZAS	Alfa Romeo S.p.A.	Europe	Alfa	Europe	AlfaRomeo	Europe	Alfa
+62	ZAT	Alfa Romeo S.p.A.	Europe	Alfa	Europe	AlfaRomeo	Europe	Alfa
+62	ZAU	Alfa Romeo S.p.A.	Europe	Alfa	Europe	AlfaRomeo	Europe	Alfa
+62	ZAV	Alfa Romeo S.p.A.	Europe	Alfa	Europe	AlfaRomeo	Europe	Alfa
+62	ZAW	Alfa Romeo S.p.A.	Europe	Alfa	Europe	AlfaRomeo	Europe	Alfa
+81	ZC2	Officine Alfieri Maserati Spa	Europe	Maserati	Europe	Maserati	Europe	Maserati
+75	ZCF	Nanjing Automobile (Group) Corporation	Domestic	naveco			Domestic	IVECO
+66	ZDC	Honda Italia Industriales SpA	Asia	Honda	Asia	Honda	Asia	Honda
+60	ZDF	Ferrari Spa	Europe	Ferrari	Europe	Ferrari	Europe	Ferrari
+59	ZDK	Cresci Rimorchi Srl	Asia	Nissan	Asia	Nissan	Asia	Nissan
+63	ZFA	Alfa Romeo S.p.A.	Europe	Abarth	Europe	Abarth	Europe	Abarth
+62	ZFA	Alfa Romeo S.p.A.	Europe	Alfa	Europe	AlfaRomeo	Europe	Alfa
+57	ZFA	Alfa Romeo S.p.A.	Europe	Fiat	Europe	Fiat	Europe	Fiat
+57	ZFB	Alfa Romeo S.p.A.	Europe	Fiat	Europe	Fiat	Europe	Fiat
+57	ZFC	Alfa Romeo S.p.A.	Europe	Fiat	Europe	Fiat	Europe	Fiat
+57	ZFD	Alfa Romeo S.p.A.	Europe	Fiat	Europe	Fiat	Europe	Fiat
+60	ZFF	Ferrari Spa	Europe	Ferrari	Europe	Ferrari	Europe	Ferrari
+87	ZHW	Automobili Lamborghini Spa	Europe	Lamborghini	Europe	Lamborghini	Europe	Lamborghini
+57	ZJE	Subaru Italia SpA	Asia	Subaru	Asia	Subaru	Asia	Subaru
+83	ZK5	Hyundai Automobili Italia Importazioni S	Asia	Hyundai	Asia	Hyundai	Asia	Hyundai
+48	ZKU	General Motors Italia S.r.l.	USA	GM			USA	GM
+62	ZKV	KIA Motors Company Italy S.r.l.	Asia	Kia	Asia	Kia	Asia	Kia
+57	ZL5	Nissan Italia Srl	Asia	Nissan	Asia	Nissan	Asia	Nissan
+63	ZLA	Alfa Romeo S.p.A.	Europe	Lancia	Europe	Lancia	Europe	Lancia
+63	ZLB	Alfa Romeo S.p.A.	Europe	Lancia	Europe	Lancia	Europe	Lancia
+63	ZLC	Alfa Romeo S.p.A.	Europe	Lancia	Europe	Lancia	Europe	Lancia
+63	ZLD	Alfa Romeo S.p.A.	Europe	Lancia	Europe	Lancia	Europe	Lancia
+60	ZLE	Suzuki Italia S.p.A.	Asia	Suzuki	Asia	Suzuki	Asia	Suzuki
+57	ZLX	Alfa Romeo S.p.A.	Europe	Fiat	Europe	Fiat	Europe	Fiat
+62	ZMC	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi	Asia	Mitsubishi
+59	ZMJ	Ford Italia S.p.A.	Europe	FordEU	USA	Ford	Europe	FordEU
+86	ZML	Jaguar Land Rover Italia S.p.A.	Europe	LandRover	Europe	LandRover	Europe	LandRover
+67	ZN6	Maserati S.p.A.	Europe	Maserati	Europe	Maserati	Europe	Maserati
+87	ZPB	Automobili Lamborghini Spa	Europe	Lamborghini	Europe	Lamborghini	Europe	Lamborghini
+    gggbeeagaeg

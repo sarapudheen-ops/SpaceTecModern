@@ -1,0 +1,202 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<languageBeans>
+    <languageBean>
+        <language>en</language>
+        <country>GB</country>
+        <languageDisplay>English</languageDisplay>
+    </languageBean>
+
+    <languageBean>
+        <language>zh</language>
+        <country>CN</country>
+        <languageDisplay>中文(简体)</languageDisplay>
+    </languageBean>
+
+    <languageBean>
+        <language>zh</language>
+        <country>TW</country>
+        <languageDisplay>中文(繁體)</languageDisplay>
+    </languageBean>
+
+    <!--西班牙语-->
+    <languageBean>
+        <language>es</language>
+        <country>ES</country>
+        <languageDisplay>Español</languageDisplay>
+    </languageBean>
+
+    <!--法语-->
+    <languageBean>
+        <language>fr</language>
+        <country>FR</country>
+        <languageDisplay>Français</languageDisplay>
+    </languageBean>
+
+    <!--德语-->
+    <languageBean>
+        <language>de</language>
+        <country>DE</country>
+        <languageDisplay>Deutsch</languageDisplay>
+    </languageBean>
+
+    <!--俄语-->
+    <languageBean>
+        <language>ru</language>
+        <country>RU</country>
+        <languageDisplay>Русский</languageDisplay>
+    </languageBean>
+
+    <!--意大利语-->
+    <languageBean>
+        <language>it</language>
+        <country>IT</country>
+        <languageDisplay>Italiano</languageDisplay>
+    </languageBean>
+
+    <languageBean>
+        <language>ja</language>
+        <country>JP</country>
+        <languageDisplay>日本語</languageDisplay>
+    </languageBean>
+
+    <!--韩语-->
+    <languageBean>
+        <language>ko</language>
+        <country>kr</country>
+        <languageDisplay>한국어</languageDisplay>
+    </languageBean>
+
+    <!--荷兰语-->
+    <languageBean>
+        <language>nl</language>
+        <country>NL</country>
+        <languageDisplay>Nederlands</languageDisplay>
+    </languageBean>
+
+    <!--波兰语-->
+    <languageBean>
+        <language>pl</language>
+        <country>PL</country>
+        <languageDisplay>Polski</languageDisplay>
+    </languageBean>
+
+    <!--葡萄牙语-->
+    <languageBean>
+        <language>pt</language>
+        <country>PT</country>
+        <languageDisplay>Português</languageDisplay>
+    </languageBean>
+
+    <!--瑞典语-->
+    <languageBean>
+        <language>sv</language>
+        <country>SE</country>
+        <languageDisplay>Svenska</languageDisplay>
+    </languageBean>
+
+    <!--波斯语-->
+    <languageBean>
+        <language>fa</language>
+        <country>AF</country>
+        <languageDisplay>زبان فارسی</languageDisplay>
+    </languageBean>
+
+    <!--土耳其语-->
+    <languageBean>
+        <language>tr</language>
+        <country>TR</country>
+        <languageDisplay>Türkçe</languageDisplay>
+    </languageBean>
+
+    <!--泰语-->
+    <languageBean>
+        <language>th</language>
+        <country>TH</country>
+        <languageDisplay>ภาษาไทย</languageDisplay>
+    </languageBean>
+
+    <!--希腊语-->
+    <!--<languageBean>
+        <language>el</language>
+        <country>GR</country>
+        <languageDisplay>Ελληνικά</languageDisplay>
+    </languageBean>-->
+
+    <!--越南语-->
+    <languageBean>
+        <language>vi</language>
+        <country>VN</country>
+        <languageDisplay>Tiếng Việt</languageDisplay>
+    </languageBean>
+    
+    <!--希伯来语 苹果和window都是用的 he， Android 旧code是iw，新code是he，但是创建Local时，he会被转换成iw，资源目录需命名为values-iw-->
+    <languageBean>
+        <language>il</language>
+        <country>IL</country>
+        <languageDisplay>עברית</languageDisplay>
+    </languageBean>
+
+    <!--阿拉伯语-->
+    <languageBean>
+        <language>ir</language>
+        <country>AE</country>
+        <languageDisplay>اللغة العربي</languageDisplay>
+    </languageBean>
+
+    <!--印尼语-->
+    <languageBean>
+        <language>id</language>
+        <country>ID</country>
+        <languageDisplay>bahasa Indonesia</languageDisplay>
+    </languageBean>
+
+  <!--  &lt;!&ndash; 挪威语   &ndash;&gt;
+    <languageBean>
+        <language>nb</language>
+        <country>NO</country>
+        <languageDisplay>norsk</languageDisplay>
+    </languageBean>-->
+
+    <!--柬埔寨语-->
+    <languageBean>
+        <language>kh</language>
+        <country>KH</country>
+        <languageDisplay>កម្ពុជា</languageDisplay>
+    </languageBean>
+
+    <!--    丹麦语-->
+    <languageBean>
+        <language>da</language>
+        <country>DK</country>
+        <languageDisplay>Dansk</languageDisplay>
+    </languageBean>
+
+    <!--    捷克语-->
+    <languageBean>
+        <language>cs</language>
+        <country>CZ</country>
+        <languageDisplay>čeština</languageDisplay>
+    </languageBean>
+
+    <!--乌克兰语-->
+    <languageBean>
+        <language>uk</language>
+        <country>UA</country>
+        <languageDisplay>українська</languageDisplay>
+    </languageBean>
+
+    <!--塞尔维亚语-->
+<!--    PTWH-8058 屏蔽塞尔维亚语支持-->
+<!--    <languageBean>-->
+<!--        <language>sr</language>-->
+<!--        <country>RS</country>-->
+<!--        <languageDisplay>Srpski</languageDisplay>-->
+<!--    </languageBean>-->
+
+    <!--罗马尼亚语-->
+    <languageBean>
+        <language>ro</language>
+        <country>RO</country>
+        <languageDisplay>Română</languageDisplay>
+    </languageBean>
+</languageBeans>

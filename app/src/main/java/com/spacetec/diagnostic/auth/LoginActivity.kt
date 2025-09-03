@@ -52,14 +52,9 @@ class LoginActivity : AppCompatActivity() {
                 togglePasswordVisibility()
             }
 
-            // Set up demo accounts info
-            tvDemoAccounts.setOnClickListener {
-                showDemoAccountsInfo()
-            }
-
-            // Pre-fill demo credentials for testing
-            etUsername.setText("admin")
-            etPassword.setText("assdf4321")
+            // Production mode - no demo accounts
+            // etUsername.setText("")
+            // etPassword.setText("")
         }
     }
 

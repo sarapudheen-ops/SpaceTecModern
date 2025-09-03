@@ -4,12 +4,20 @@
         "source": "com.spacetec.diagnostic.app-main-72:/layout/item_tpms_sensor.xml"
     },
     {
+        "merged": "com.spacetec.diagnostic.app-merged_res-71:/layout_vin_commercial_info.xml.flat",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/vin_commercial_info.xml"
+    },
+    {
         "merged": "com.spacetec.diagnostic.app-merged_res-71:/layout_item_ecu_function.xml.flat",
         "source": "com.spacetec.diagnostic.app-main-72:/layout/item_ecu_function.xml"
     },
     {
         "merged": "com.spacetec.diagnostic.app-merged_res-71:/drawable_ic_honda_logo.xml.flat",
         "source": "com.spacetec.diagnostic.app-main-72:/drawable/ic_honda_logo.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-merged_res-71:/layout_item_universal_device.xml.flat",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/item_universal_device.xml"
     },
     {
         "merged": "com.spacetec.diagnostic.app-merged_res-71:/drawable_ic_baseline_search_24.xml.flat",
@@ -54,6 +62,10 @@
     {
         "merged": "com.spacetec.diagnostic.app-merged_res-71:/drawable_ic_live_data.xml.flat",
         "source": "com.spacetec.diagnostic.app-main-72:/drawable/ic_live_data.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-merged_res-71:/layout_vin_basic_info.xml.flat",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/vin_basic_info.xml"
     },
     {
         "merged": "com.spacetec.diagnostic.app-merged_res-71:/layout_activity_help_center.xml.flat",
@@ -150,6 +162,10 @@
     {
         "merged": "com.spacetec.diagnostic.app-merged_res-71:/drawable_widget_background.xml.flat",
         "source": "com.spacetec.diagnostic.app-main-72:/drawable/widget_background.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-merged_res-71:/layout_vin_components.xml.flat",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/vin_components.xml"
     },
     {
         "merged": "com.spacetec.diagnostic.app-merged_res-71:/layout_item_basic_setting.xml.flat",
@@ -252,6 +268,10 @@
         "source": "com.spacetec.diagnostic.app-main-72:/drawable/rounded_background.xml"
     },
     {
+        "merged": "com.spacetec.diagnostic.app-merged_res-71:/drawable_ic_camera.xml.flat",
+        "source": "com.spacetec.diagnostic.app-main-72:/drawable/ic_camera.xml"
+    },
+    {
         "merged": "com.spacetec.diagnostic.app-merged_res-71:/drawable_ic_airbag.xml.flat",
         "source": "com.spacetec.diagnostic.app-main-72:/drawable/ic_airbag.xml"
     },
@@ -338,6 +358,10 @@
     {
         "merged": "com.spacetec.diagnostic.app-merged_res-71:/drawable_ic_climate.xml.flat",
         "source": "com.spacetec.diagnostic.app-main-72:/drawable/ic_climate.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-merged_res-71:/layout_vin_diagnostic_caps.xml.flat",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/vin_diagnostic_caps.xml"
     },
     {
         "merged": "com.spacetec.diagnostic.app-merged_res-71:/drawable_ic_battery_lead_acid.xml.flat",
@@ -576,6 +600,10 @@
         "source": "com.spacetec.diagnostic.app-main-72:/drawable/ic_tire.xml"
     },
     {
+        "merged": "com.spacetec.diagnostic.app-merged_res-71:/layout_activity_universal_connection.xml.flat",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_universal_connection.xml"
+    },
+    {
         "merged": "com.spacetec.diagnostic.app-merged_res-71:/drawable_ic_circle.xml.flat",
         "source": "com.spacetec.diagnostic.app-main-72:/drawable/ic_circle.xml"
     },
@@ -686,6 +714,10 @@
     {
         "merged": "com.spacetec.diagnostic.app-merged_res-71:/drawable_status_badge_background.xml.flat",
         "source": "com.spacetec.diagnostic.app-main-72:/drawable/status_badge_background.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-merged_res-71:/drawable_ic_clear.xml.flat",
+        "source": "com.spacetec.diagnostic.app-main-72:/drawable/ic_clear.xml"
     },
     {
         "merged": "com.spacetec.diagnostic.app-merged_res-71:/drawable_ic_warning.xml.flat",
@@ -816,6 +848,10 @@
         "source": "com.spacetec.diagnostic.app-main-72:/drawable/ic_apps.xml"
     },
     {
+        "merged": "com.spacetec.diagnostic.app-merged_res-71:/layout_vin_immo_info.xml.flat",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/vin_immo_info.xml"
+    },
+    {
         "merged": "com.spacetec.diagnostic.app-merged_res-71:/drawable_ic_one_click.xml.flat",
         "source": "com.spacetec.diagnostic.app-main-72:/drawable/ic_one_click.xml"
     },
@@ -928,6 +964,10 @@
         "source": "com.spacetec.diagnostic.app-main-72:/drawable/ic_audi_a3.xml"
     },
     {
+        "merged": "com.spacetec.diagnostic.app-merged_res-71:/layout_vin_adas_info.xml.flat",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/vin_adas_info.xml"
+    },
+    {
         "merged": "com.spacetec.diagnostic.app-merged_res-71:/layout_dialog_api_configuration.xml.flat",
         "source": "com.spacetec.diagnostic.app-main-72:/layout/dialog_api_configuration.xml"
     },
@@ -966,6 +1006,10 @@
     {
         "merged": "com.spacetec.diagnostic.app-merged_res-71:/drawable_ic_trending_up.xml.flat",
         "source": "com.spacetec.diagnostic.app-main-72:/drawable/ic_trending_up.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-merged_res-71:/layout_activity_vin_scanner.xml.flat",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_vin_scanner.xml"
     },
     {
         "merged": "com.spacetec.diagnostic.app-merged_res-71:/layout_activity_autel_connection.xml.flat",

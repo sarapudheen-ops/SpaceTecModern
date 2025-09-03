@@ -1,0 +1,9 @@
+
+Dynamic section at offset 0x2a520 contains 6 entries:
+  Tag        Type                         Name/Value
+ 0x00000001 (NEEDED)                     0x15
+ 0x00000001 (NEEDED)                     0xc8
+ 0x00000001 (NEEDED)                     0x1f22
+ 0x00000001 (NEEDED)                     0x1f2f
+ 0x0000000e (SONAME)                     0x1d
+ 0x00000000 (NULL)                       0x0

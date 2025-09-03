@@ -1,0 +1,35 @@
+
+Dynamic section at offset 0x13cc4 contains 32 entries:
+  Tag        Type                         Name/Value
+ 0x00000003 (PLTGOT)                     0x14e20
+ 0x00000002 (PLTRELSZ)                   936 (bytes)
+ 0x00000017 (JMPREL)                     0x2320
+ 0x00000014 (PLTREL)                     REL
+ 0x00000011 (REL)                        0x22a8
+ 0x00000012 (RELSZ)                      120 (bytes)
+ 0x00000013 (RELENT)                     8 (bytes)
+ 0x6ffffffa (RELCOUNT)                   5
+ 0x00000006 (SYMTAB)                     0x18c
+ 0x0000000b (SYMENT)                     16 (bytes)
+ 0x00000005 (STRTAB)                     0xbbc
+ 0x0000000a (STRSZ)                      4295 (bytes)
+ 0x00000004 (HASH)                       0x1c84
+ 0x00000001 (NEEDED)                     Shared library: [libstlport_shared.so]
+ 0x00000001 (NEEDED)                     Shared library: [libm.so]
+ 0x00000001 (NEEDED)                     Shared library: [liblog.so]
+ 0x00000001 (NEEDED)                     Shared library: [libc.so]
+ 0x00000001 (NEEDED)                     Shared library: [libstdc++.so]
+ 0x00000001 (NEEDED)                     Shared library: [libdl.so]
+ 0x0000000e (SONAME)                     Library soname: [libFirmwareUpdate.so]
+ 0x0000001a (FINI_ARRAY)                 0x14cb4
+ 0x0000001c (FINI_ARRAYSZ)               8 (bytes)
+ 0x00000019 (INIT_ARRAY)                 0x14cbc
+ 0x0000001b (INIT_ARRAYSZ)               8 (bytes)
+ 0x0000001e (FLAGS)                      BIND_NOW
+ 0x6ffffffb (FLAGS_1)                    Flags: NOW
+ 0x6ffffff0 (VERSYM)                     0x2124
+ 0x6ffffffc (VERDEF)                     0x226c
+ 0x6ffffffd (VERDEFNUM)                  1
+ 0x6ffffffe (VERNEED)                    0x2288
+ 0x6fffffff (VERNEEDNUM)                 1
+ 0x00000000 (NULL)                       0x0

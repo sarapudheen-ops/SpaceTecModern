@@ -1,0 +1,24 @@
+
+Symbol table '.dynsym' contains 21 entries:
+   Num:    Value  Size Type    Bind   Vis      Ndx Name
+     0: 00000000     0 NOTYPE  LOCAL  DEFAULT  UND 
+     1: 00000000     0 FUNC    GLOBAL DEFAULT  UND __cxa_finalize@LIBC (2)
+     2: 00000000     0 FUNC    GLOBAL DEFAULT  UND __cxa_atexit@LIBC (2)
+     3: 00000799   340 FUNC    GLOBAL DEFAULT   11 JNI_OnLoad
+     4: 00000000     0 FUNC    GLOBAL DEFAULT  UND __android_log_print
+     5: 00000000     0 FUNC    GLOBAL DEFAULT  UND __stack_chk_fail@LIBC (2)
+     6: 00000000     0 OBJECT  GLOBAL DEFAULT  UND __stack_chk_guard@LIBC (2)
+     7: 00000000     0 FUNC    GLOBAL DEFAULT  UND AndroidBitmap_lockPixels
+     8: 00000000     0 FUNC    GLOBAL DEFAULT  UND __aeabi_memcpy
+     9: 00000000     0 FUNC    GLOBAL DEFAULT  UND AndroidBitmap_unlockPixels
+    10: 00000000     0 FUNC    GLOBAL DEFAULT  UND malloc@LIBC (2)
+    11: 00000000     0 FUNC    GLOBAL DEFAULT  UND free@LIBC (2)
+    12: 00000000     0 FUNC    WEAK   DEFAULT  UND __gnu_Unwind_Find_exidx
+    13: 00000000     0 FUNC    GLOBAL DEFAULT  UND abort@LIBC (2)
+    14: 00000000     0 FUNC    GLOBAL DEFAULT  UND memcpy@LIBC (2)
+    15: 00000000     0 NOTYPE  WEAK   DEFAULT  UND __cxa_begin_cleanup
+    16: 00000000     0 NOTYPE  WEAK   DEFAULT  UND __cxa_type_match
+    17: 00000000     0 NOTYPE  WEAK   DEFAULT  UND __cxa_call_unexpected
+    18: 00004064     0 NOTYPE  GLOBAL DEFAULT  ABS _edata
+    19: 00004070     0 NOTYPE  GLOBAL DEFAULT  ABS _end
+    20: 00004064     0 NOTYPE  GLOBAL DEFAULT  ABS __bss_start

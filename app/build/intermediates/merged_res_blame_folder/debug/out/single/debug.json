@@ -212,6 +212,10 @@
         "source": "com.spacetec.diagnostic.app-main-76:/drawable/ic_abs.xml"
     },
     {
+        "merged": "com.spacetec.diagnostic.app-merged_res-74:/layout_activity_universal_connection.xml.flat",
+        "source": "com.spacetec.diagnostic.app-main-76:/layout/activity_universal_connection.xml"
+    },
+    {
         "merged": "com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_tire_fr.xml.flat",
         "source": "com.spacetec.diagnostic.app-main-76:/drawable/ic_tire_fr.xml"
     },
@@ -914,6 +918,10 @@
     {
         "merged": "com.spacetec.diagnostic.app-merged_res-74:/drawable_ic_check_circle.xml.flat",
         "source": "com.spacetec.diagnostic.app-main-76:/drawable/ic_check_circle.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-merged_res-74:/layout_item_universal_device.xml.flat",
+        "source": "com.spacetec.diagnostic.app-main-76:/layout/item_universal_device.xml"
     },
     {
         "merged": "com.spacetec.diagnostic.app-merged_res-74:/drawable_bg_status_disconnected.xml.flat",

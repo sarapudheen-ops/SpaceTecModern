@@ -36,6 +36,10 @@
         "source": "com.spacetec.diagnostic.app-main-72:/layout/widget_status_indicator.xml"
     },
     {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/vin_components.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/vin_components.xml"
+    },
+    {
         "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_vag_ecu.xml",
         "source": "com.spacetec.diagnostic.app-main-72:/layout/item_vag_ecu.xml"
     },
@@ -62,6 +66,10 @@
     {
         "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_ecu_function.xml",
         "source": "com.spacetec.diagnostic.app-main-72:/layout/item_ecu_function.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_vin_scanner.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_vin_scanner.xml"
     },
     {
         "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/fragment_tpms_programming.xml",
@@ -216,6 +224,10 @@
         "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_help_center.xml"
     },
     {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/vin_immo_info.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/vin_immo_info.xml"
+    },
+    {
         "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_basic_placeholder.xml",
         "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_basic_placeholder.xml"
     },
@@ -228,12 +240,12 @@
         "source": "com.spacetec.diagnostic.app-main-72:/layout/item_freeze_frame.xml"
     },
     {
-        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/dialog_api_configuration.xml",
-        "source": "com.spacetec.diagnostic.app-main-72:/layout/dialog_api_configuration.xml"
-    },
-    {
         "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_actuator_test.xml",
         "source": "com.spacetec.diagnostic.app-main-72:/layout/item_actuator_test.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/dialog_api_configuration.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/dialog_api_configuration.xml"
     },
     {
         "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_device.xml",
@@ -266,6 +278,10 @@
     {
         "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_control_units.xml",
         "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_control_units.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/vin_diagnostic_caps.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/vin_diagnostic_caps.xml"
     },
     {
         "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_widget_type.xml",
@@ -368,6 +384,10 @@
         "source": "com.spacetec.diagnostic.app-main-72:/layout/item_battery_function.xml"
     },
     {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/vin_commercial_info.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/vin_commercial_info.xml"
+    },
+    {
         "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/fragment_adas_calibration.xml",
         "source": "com.spacetec.diagnostic.app-main-72:/layout/fragment_adas_calibration.xml"
     },
@@ -382,6 +402,10 @@
     {
         "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_battery_test.xml",
         "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_battery_test.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/vin_basic_info.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/vin_basic_info.xml"
     },
     {
         "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/widget_number_display.xml",
@@ -400,6 +424,10 @@
         "source": "com.spacetec.diagnostic.app-main-72:/layout/item_diagnostic_feature.xml"
     },
     {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_universal_connection.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_universal_connection.xml"
+    },
+    {
         "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_live_data.xml",
         "source": "com.spacetec.diagnostic.app-main-72:/layout/item_live_data.xml"
     },
@@ -414,6 +442,10 @@
     {
         "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_read_codes.xml",
         "source": "com.spacetec.diagnostic.app-main-72:/layout/activity_read_codes.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_universal_device.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/item_universal_device.xml"
     },
     {
         "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/item_symptom.xml",
@@ -446,6 +478,10 @@
     {
         "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/dtc_list_item.xml",
         "source": "com.spacetec.diagnostic.app-main-72:/layout/dtc_list_item.xml"
+    },
+    {
+        "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/vin_adas_info.xml",
+        "source": "com.spacetec.diagnostic.app-main-72:/layout/vin_adas_info.xml"
     },
     {
         "merged": "com.spacetec.diagnostic.app-mergeReleaseResources-70:/layout/activity_live_data.xml",

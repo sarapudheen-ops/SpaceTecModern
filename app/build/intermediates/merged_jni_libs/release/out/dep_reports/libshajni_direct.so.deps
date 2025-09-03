@@ -1,0 +1,10 @@
+
+Dynamic section at offset 0xc1a0 contains 7 entries:
+  Tag        Type                         Name/Value
+ 0x00000001 (NEEDED)                     0x18d5
+ 0x00000001 (NEEDED)                     0x18df
+ 0x00000001 (NEEDED)                     0x18ec
+ 0x00000001 (NEEDED)                     0x18f4
+ 0x00000001 (NEEDED)                     0x18fc
+ 0x0000000e (SONAME)                     0x1905
+ 0x00000000 (NULL)                       0x0

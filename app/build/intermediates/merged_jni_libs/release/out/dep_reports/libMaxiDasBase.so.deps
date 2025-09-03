@@ -1,0 +1,15 @@
+
+Dynamic section at offset 0x3fed0 contains 12 entries:
+  Tag        Type                         Name/Value
+ 0x00000001 (NEEDED)                     0x8d33
+ 0x00000001 (NEEDED)                     0x8d48
+ 0x00000001 (NEEDED)                     0x8d5c
+ 0x00000001 (NEEDED)                     0x8d6a
+ 0x00000001 (NEEDED)                     0x8d74
+ 0x00000001 (NEEDED)                     0x8d7c
+ 0x00000001 (NEEDED)                     0x8d8e
+ 0x00000001 (NEEDED)                     0x8d96
+ 0x00000001 (NEEDED)                     0x8da3
+ 0x00000001 (NEEDED)                     0x8dab
+ 0x0000000e (SONAME)                     0x8db4
+ 0x00000000 (NULL)                       0x0

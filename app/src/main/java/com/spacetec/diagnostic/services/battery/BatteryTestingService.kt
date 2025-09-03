@@ -31,7 +31,7 @@ class BatteryTestingService @Inject constructor(private val context: Context) {
     val testProgress: StateFlow<Float> = _testProgress.asStateFlow()
 
     // Mock mode for testing without hardware
-    var isMockMode: Boolean = true // Default to mock mode for development
+    var isMockMode: Boolean = false // Production mode - no mock data
 
     /**
      * Initialize the battery testing service, establishing connection with hardware if available

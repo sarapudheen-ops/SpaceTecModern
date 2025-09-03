@@ -1,0 +1,446 @@
+f]4kP
+__cxa_finalize
+LIBC
+libc.so
+libjniPdfium.so
+__cxa_atexit
+_ZN7android5MutexD2Ev
+pthread_mutex_destroy
+__gxx_personality_v0
+_ZN12DocumentFileD2Ev
+FPDF_CloseDocument
+pthread_mutex_lock
+__android_log_print
+FPDF_DestroyLibrary
+pthread_mutex_unlock
+__cxa_begin_catch
+_ZSt9terminatev
+_Z17jniThrowExceptionP7_JNIEnvPKcS2_
+_Z20jniThrowExceptionFmtP7_JNIEnvPKcS2_z
+__stack_chk_fail
+__stack_chk_guard
+_Z7NewLongP7_JNIEnvx
+_ZN7_JNIEnv9NewObjectEP7_jclassP10_jmethodIDz
+_Z10NewIntegerP7_JNIEnvi
+_Z8rgbTo565P3rgb
+_Z14rgbBitmapTo565PviS_P17AndroidBitmapInfo
+Java_com_shockwave_pdfium_PdfiumCore_nativeOpenDocument
+fstat
+_Znwj
+_ZN12DocumentFileC2Ev
+FPDF_LoadCustomDocument
+_ZdlPv
+FPDF_GetLastError
+free
+FPDF_InitLibrary
+pread
+__errno
+asprintf
+Java_com_shockwave_pdfium_PdfiumCore_nativeOpenMemDocument
+_Znaj
+__aeabi_memcpy
+FPDF_LoadMemDocument
+Java_com_shockwave_pdfium_PdfiumCore_nativeGetPageCount
+FPDF_GetPageCount
+Java_com_shockwave_pdfium_PdfiumCore_nativeCloseDocument
+Java_com_shockwave_pdfium_PdfiumCore_nativeLoadPage
+FPDF_LoadPage
+__cxa_allocate_exception
+__cxa_throw
+__cxa_end_catch
+_ZTIPKc
+Java_com_shockwave_pdfium_PdfiumCore_nativeLoadPages
+Java_com_shockwave_pdfium_PdfiumCore_nativeClosePage
+FPDF_ClosePage
+Java_com_shockwave_pdfium_PdfiumCore_nativeClosePages
+Java_com_shockwave_pdfium_PdfiumCore_nativeGetPageWidthPixel
+FPDF_GetPageWidth
+Java_com_shockwave_pdfium_PdfiumCore_nativeGetPageHeightPixel
+FPDF_GetPageHeight
+Java_com_shockwave_pdfium_PdfiumCore_nativeGetPageWidthPoint
+Java_com_shockwave_pdfium_PdfiumCore_nativeGetPageHeightPoint
+Java_com_shockwave_pdfium_PdfiumCore_nativeGetPageSizeByIndex
+FPDF_GetPageSizeByIndex
+Java_com_shockwave_pdfium_PdfiumCore_nativeRenderPage
+ANativeWindow_fromSurface
+ANativeWindow_getFormat
+ANativeWindow_getWidth
+ANativeWindow_getHeight
+ANativeWindow_setBuffersGeometry
+ANativeWindow_lock
+strerror
+FPDFBitmap_CreateEx
+FPDFBitmap_FillRect
+FPDF_RenderPageBitmap
+ANativeWindow_unlockAndPost
+ANativeWindow_release
+Java_com_shockwave_pdfium_PdfiumCore_nativeRenderPageBitmap
+AndroidBitmap_getInfo
+AndroidBitmap_lockPixels
+malloc
+AndroidBitmap_unlockPixels
+Java_com_shockwave_pdfium_PdfiumCore_nativeGetDocumentMetaText
+FPDF_GetMetaText
+_ZNSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE7reserveEj
+_ZNSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE6resizeEjw
+Java_com_shockwave_pdfium_PdfiumCore_nativeGetFirstChildBookmark
+_ZN7_JNIEnv14CallLongMethodEP8_jobjectP10_jmethodIDz
+FPDFBookmark_GetFirstChild
+Java_com_shockwave_pdfium_PdfiumCore_nativeGetSiblingBookmark
+FPDFBookmark_GetNextSibling
+Java_com_shockwave_pdfium_PdfiumCore_nativeGetBookmarkTitle
+FPDFBookmark_GetTitle
+Java_com_shockwave_pdfium_PdfiumCore_nativeGetBookmarkDestIndex
+FPDFBookmark_GetDest
+FPDFDest_GetPageIndex
+Java_com_shockwave_pdfium_PdfiumCore_nativeGetPageLinks
+FPDFLink_Enumerate
+_ZNSt6__ndk16vectorIxNS_9allocatorIxEEE21__push_back_slow_pathIxEEvOT_
+Java_com_shockwave_pdfium_PdfiumCore_nativeGetDestPageIndex
+FPDFLink_GetDest
+Java_com_shockwave_pdfium_PdfiumCore_nativeGetLinkURI
+FPDFLink_GetAction
+FPDFAction_GetURIPath
+_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7reserveEj
+_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6resizeEjc
+Java_com_shockwave_pdfium_PdfiumCore_nativeGetLinkRect
+FPDFLink_GetAnnotRect
+Java_com_shockwave_pdfium_PdfiumCore_nativePageCoordsToDevice
+FPDF_PageToDevice
+_ZNKSt6__ndk121__basic_string_commonILb1EE20__throw_length_errorEv
+_ZNSt11logic_errorC2EPKc
+_ZNSt11logic_errorC2ERKS_
+_ZNSt12length_errorD1Ev
+_ZTVSt12length_error
+_ZTISt12length_error
+__cxa_free_exception
+_ZNSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE6appendEjw
+_ZNSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE9__grow_byEjjjjjj
+_ZNKSt6__ndk120__vector_base_commonILb1EE20__throw_length_errorEv
+_ZNSt6__ndk114__split_bufferIxRNS_9allocatorIxEEEC2EjjS3_
+__aeabi_memcpy8
+_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEjc
+_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE9__grow_byEjjjjjj
+__aeabi_memset
+pthread_mutex_init
+_ZTSSt12length_error
+_ZTSSt11logic_error
+_ZTSSt9exception
+_ZTISt9exception
+_ZTVN10__cxxabiv117__class_type_infoE
+_ZTISt11logic_error
+_ZTVN10__cxxabiv120__si_class_type_infoE
+_ZN12DocumentFileD1Ev
+__aeabi_memclr8
+__signbit
+libm.so
+__isfinite
+memchr
+strlen
+__aeabi_memset8
+__aeabi_memclr4
+__aeabi_memmove
+fwrite
+fputc
+fputwc
+fprintf
+fflush
+abort
+__sF
+dladdr
+libdl.so
+snprintf
+__gnu_Unwind_Find_exidx
+raise
+__bss_start
+_edata
+_end
+libmodpdfium.so
+libc++_shared.so
+liblog.so
+libandroid.so
+libjnigraphics.so
+libstdc++.so
+t 2l
+d 2\
+T 2L
+D 2<
+4 2,
+!|D F
+Pk/Des
+troy5
+PD?li
+brary;z
+Failed t
+wing '%s
+>Unab
+Oexcept
+ion clas
+(Fp{2X&
+`~b6
+ J|Fr
+c(V>
+?1'@;+
+xCBx
+krJbmk
+V~KhF)
+/I/V
+#=_z
+r gett=rf7
+FzBi}iem:
+f_Init]
+Canno
+K:%d
+ou!vPVc
+qteq
+ch.Ge
+?wogwY1xgp
+}[I0O
+}/I!
+ 2` 
+nullv'.
+Get)
+ml6=
+lo|V
+o&Z_
+v	HW
+]k{R@o
+!ap?
+i )S|
+_Fom/shG
+wave/-
+!util/S	
+g=Wv
+@B~vLIM
+JIK;6k
+@@F3Nt
+GRGBA_
+:7u=
+mus	b
+_565
+W:^F
+hh1Ba
+n38@xR
+3\&,oo
+KNoP
+O!6>
+Valu
+\^Y3
+$Ov0v
+*mJB
+! <U
+[	}+J
+>.D>
+3nN*
+andro
+id/graph
+ics/R
+'HGWg
+G(7j
+!0A`
+``	I
+8+IN?
+tQF@
+W"U>
+ocf2
+pxST
+AD~;
+f(!Oz'[
+w*'wG3o+
+09	)3^
+0fY;so
+QpW`
+Q_^A
+B	 	*
+C4DA
+0#OO/
++!0O
+.{((
+0!"7}L
+O~#g(?
+	%rt
+<;]?!
+ D~:(D
+wZ7=Y
+^c(q
+uF:C3x
+0!p*
+u+OK
+q_on'
+0X0x(^-
+0(3wh
+ 1%/w
+	Z +
+V/:$}D0
+:	*.
+wzwk
+zO:w
+_a.)"
+X%G^
+A99)2
+(F	(
+~~@C
+0123
+456789AB
+CDEFNAN
+bTt3+2
+~jpG
+%2KAA
+nFE#
+i2B+V4
+HA*#
+>[0\	w
+|@dE
+MFDF6
+3Z/N
++ ol
+4P%(
+;dm'
+G//G
+[B*$
+_p=o6C
+HFwVS
+q4;!
+ `xb
+v#G9
+(sxk
+@ctW
+OV	I
+6BpG
+54Fk
+	 T6
+ 7>F
+$)+O
+cv]J
+(&{C
+g?szD
+@=?RG-
+@O&s
+Zv`Y+
+() C
+1AiQ
+B";?
+BX)O
+F od y	
+w%BkZ
+j!na
+[0+.@a6
+2_tB|
+u::}
+gis%
+5s_armu
+(Z)#G\
+Hdffh
+, 1/
+Q2w.o
+%:&|
+"$Pb
+.W5;
+_T6V
+Nz_fpr5'T5uF!E
+C8g2
+bpw11+
+&}k5N
+3]/c
+known pU
+roR?
+8~i.
+k+CJ
+tvxz|
+xvit
+fMdb4`
+^M\Z4X
+VMTR4P
+NMLJ4H
+FMDB4@
+=M;947
+5M314/
+-M+)4'
+%M#!4
+?d31
+87i6
+43i2
+1iN1
+11i1
+11i1
+65k4
+1K0si
+ssis
+ssis
+ssis
+ssis
+ssis
+ssis
+ssis
+frMrr4r
+rMrr4r
+rMrr4r
+AlrW
+nWSoR
+a&vTkn
+&0fV
+#vxo
+S>pR
+$?C|$;
+XvzJ
+XD?7
+M|w2
+_AOV
+jniP
+ava/l
+ang/L
+(J)V
+-iox)OR
+ 1rll
+alStF5
+NR~]der
+ulid
+uld%
+b3opp{ 
+T>::
+3n) 'n
+maxim
+i -o
+ps/A
+rc/a)
+k-r15
+HABI.c
+ %`%
+ *, k
+D{MaG
+T1qP`M
+OCMQ
+	S 5XS
+L^4lAdd+RsS
+pace,
+-:Se&3(
+2=66
+&) [A 
+= ;E
+R =EC;]
+C^/ t
+tra 
+_+th_
+jC/A
+^{/2
+,0/g,
+!`,a
+,b,k
+,s,u,v,~
+%&'()*
+-./~
+9:;<=>
+JKLMN
+RS`m
+YZ[3
+\j#@j
+5=cC
+-6?#
+Q;p?
+H0::
+DexHelper
+c_l_e__check1234567_
+/proc/self/maps
+__b_a_n_g_
+c_l_e__che
+ck1234567_

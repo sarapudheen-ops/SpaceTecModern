@@ -1,0 +1,12 @@
+
+Dynamic section at offset 0xa9330 contains 9 entries:
+  Tag        Type                         Name/Value
+ 0x00000001 (NEEDED)                     0x7772
+ 0x00000001 (NEEDED)                     0x777c
+ 0x00000001 (NEEDED)                     0x7784
+ 0x00000001 (NEEDED)                     0x7792
+ 0x00000001 (NEEDED)                     0x2407
+ 0x00000001 (NEEDED)                     0x15
+ 0x00000001 (NEEDED)                     0x3f9
+ 0x0000000e (SONAME)                     0x1d
+ 0x00000000 (NULL)                       0x0

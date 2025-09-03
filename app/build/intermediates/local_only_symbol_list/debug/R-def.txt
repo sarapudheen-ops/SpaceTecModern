@@ -589,6 +589,10 @@ id dashboardGrid
 id dashboardView
 id decodeButton
 id decodedBitsLayout
+id deviceAddress
+id deviceName
+id deviceType
+id devicesRecyclerView
 id diagnosisPanel
 id diagnosticCapsResult
 id diagnosticFunctionsTitle
@@ -799,6 +803,7 @@ id recycler_models
 id recycler_view_flowcharts
 id recycler_view_recommendations
 id recycler_view_symptoms
+id refreshButton
 id refreshPlatformBtn
 id refreshStatusButton
 id regionResult
@@ -820,6 +825,7 @@ id sampleVin1
 id sampleVin2
 id sampleVin3
 id scanBarcodeButton
+id scanButton
 id scenarioRecyclerView
 id scenarioSelectionPanel
 id scenarioTitleText
@@ -839,6 +845,7 @@ id serialNumberResult
 id serviceFunctionsTitle
 id serviceRecyclerView
 id settings_container
+id signalStrength
 id spinnerDevices
 id spinnerDtc
 id spinnerGaugeType
@@ -860,6 +867,7 @@ id stepTitleText
 id subjectEditText
 id supportedECUs
 id supportedFeatures
+id supportedProtocols
 id switchAutoLearn
 id switchCloudBackup
 id switchInventorySync
@@ -1160,6 +1168,7 @@ layout activity_settings
 layout activity_test_plan
 layout activity_test_plans
 layout activity_tpms
+layout activity_universal_connection
 layout activity_vehicle_configuration
 layout activity_vehicle_info
 layout activity_vin_scanner
@@ -1210,6 +1219,7 @@ layout item_service_function
 layout item_symptom
 layout item_tpms_function
 layout item_tpms_sensor
+layout item_universal_device
 layout item_vag_brand
 layout item_vag_ecu
 layout item_vag_model

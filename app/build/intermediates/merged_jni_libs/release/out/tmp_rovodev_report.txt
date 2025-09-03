@@ -1,0 +1,36 @@
+=== libautel_bluetooth.so ===
+type: ELF 32-bit LSB shared object, ARM, EABI5 version 1 (SYSV), dynamically linked, stripped
+sha1: fdeeb772d439e4dbde5c0c98cf5c56a3ec9d3d1c size: 9340 bytes
+arch: ARM
+abi: UNIX - System V
+soname: libautel_bluetooth.so
+needed: libstlport_shared.so liblog.so libm.so libstdc++.so libc.so libdl.so
+exported_funcs: 36
+strings:
+  GetBlueToothForJniClass
+  GetBlueToothForJniClassBattery
+  OpenJ2534BlueTooth
+  CloseJ2534BlueTooth
+  SendToJ2534BlueTooth
+  ReceiveFromJ2534BlueTooth
+  OpenJ2534BlueToothBattery
+  CloseJ2534BlueToothBattery
+  SendToJ2534BlueToothBattery
+  ReceiveFromJ2534BlueToothBattery
+  _ZSt24__stl_throw_length_errorPKc
+  _ZN19BluetoothManager_OC7SetFuncEPvS0_S0_S0_
+  g_bluetooth
+  _ZN19BluetoothManager_OC10SetFuncBasEPvS0_S0_S0_
+  libstlport_shared.so
+  libautel_bluetooth.so
+  OpenJ2534BlueTooth
+  openBlueTooth
+  closeBlueTooth
+  sendToBlueTooth
+  receiveFromBlueTooth
+  libautel_bluetooth %s begin %s
+  com/Autel/maxi/BlueTooth/BlueToothForJni
+  com/autel/mobvdt200/jnilibs/bluetooth/BluetoothForJni
+  com/autel/mobvdt200/jnilibs/bluetooth/BSBluetoothForJni
+embeds: zip=0(off=) sqlite=0(off=) pdf=0(off=) png=0(off=) 7z=0 rar=0
+
