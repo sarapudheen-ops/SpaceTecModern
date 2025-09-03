@@ -1,0 +1,114 @@
+tdl.
+__cxa_finalize
+LIBC
+libc.so
+libimagepipeline.so
+__cxa_atexit
+JNI_OnLoad
+__android_log_print
+__stack_chk_fail
+__stack_chk_guard
+AndroidBitmap_lockPixels
+__aeabi_memcpy
+AndroidBitmap_unlockPixels
+malloc
+free
+__gnu_Unwind_Find_exidx
+abort
+memcpy
+__cxa_begin_cleanup
+__cxa_type_match
+__cxa_call_unexpected
+_edata
+_end
+__bss_start
+liblog.so
+libjnigraphics.so
+libm.so
+libstdc++.so
+libdl.so
+0h)F"F
+k0F]
+yD"F	h	h
+ 6JyDzD
+0I1JyDzD
+yD	h
+java/lang/RuntimeException
+Could not register NativeMemoryChunk methods
+Could not register DalvikPurgeableDecoder methods
+I hyD
+ hBm F
+zD F
+com/facebook/imagepipeline/nativecode/Bitmaps
+I hyD
+ hBm F
+zD F
+com/facebook/imagepipeline/nativecode/DalvikPurgeableDecoder
+xDIF
+jF FAF
+H"hxD
+"H"hxD
+ FAF
+ FIF
+Could not lock desination's pixels
+Could not lock source's pixels
+ hAl F
+G F1F
+G hAl F
+G h)FBk F]
+G F1F]
+!hxD
+Failed to pin Bitmap
+ hBm F
+zD F
+java/lang/RuntimeException
+com/facebook/imagepipeline/memory/NativeMemoryChunk
+H"hxD
+could not allocate memory
+libimagepipeline
+could not find RuntimeException class
+Could not register Bitmaps methods
+java/lang/RuntimeException
+nativeCopyBitmap
+(Landroid/graphics/Bitmap;ILandroid/graphics/Bitmap;II)V
+nativePinBitmap
+(Landroid/graphics/Bitmap;)V
+nativeAllocate
+(I)J
+nativeFree
+(J)V
+nativeCopyToByteArray
+(J[BII)V
+nativeCopyFromByteArray
+nativeMemcpy
+(JJI)V
+nativeReadByte
+(J)B
+GCC: (GNU) 4.9.x 20150123 (prerelease)
+Android clang version 5.0.300080  (based on LLVM 5.0.300080)
+gold 1.11
+aeabi
+ARM v7
+.shstrtab
+.note.gnu.build-id
+.dynsym
+.dynstr
+.hash
+.gnu.version
+.gnu.version_d
+.gnu.version_r
+.rel.dyn
+.rel.plt
+.text
+.ARM.extab
+.ARM.exidx
+.rodata
+.fini_array
+.init_array
+.dynamic
+.got
+.data
+.bss
+.comment
+.note.gnu.gold-version
+.ARM.attributes

@@ -4,7 +4,7 @@
             "outputFile": "com.spacetec.diagnostic.app-mergeDebugResources-72:/values-v16/values-v16.xml",
             "map": [
                 {
-                    "source": "/home/default/.gradle/caches/transforms-3/959981a86c44571f24b1c50c59af7509/transformed/core-1.12.0/res/values-v16/values-v16.xml",
+                    "source": "/home/asguard/.gradle/caches/transforms-3/959981a86c44571f24b1c50c59af7509/transformed/core-1.12.0/res/values-v16/values-v16.xml",
                     "from": {
                         "startLines": "2",
                         "startColumns": "4",
@@ -14,7 +14,7 @@
                     }
                 },
                 {
-                    "source": "/home/default/.gradle/caches/transforms-3/0677604d163ed9ce795b4025fa46bd00/transformed/appcompat-1.6.1/res/values-v16/values-v16.xml",
+                    "source": "/home/asguard/.gradle/caches/transforms-3/0677604d163ed9ce795b4025fa46bd00/transformed/appcompat-1.6.1/res/values-v16/values-v16.xml",
                     "from": {
                         "startLines": "2",
                         "startColumns": "4",

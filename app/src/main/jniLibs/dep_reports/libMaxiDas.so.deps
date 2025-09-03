@@ -1,0 +1,22 @@
+
+Dynamic section at offset 0x470d10 contains 19 entries:
+  Tag        Type                         Name/Value
+ 0x00000001 (NEEDED)                     0x37427
+ 0x00000001 (NEEDED)                     0x3743c
+ 0x00000001 (NEEDED)                     0x37450
+ 0x00000001 (NEEDED)                     0x37461
+ 0x00000001 (NEEDED)                     0x37476
+ 0x00000001 (NEEDED)                     0x37484
+ 0x00000001 (NEEDED)                     0x37498
+ 0x00000001 (NEEDED)                     0x2441
+ 0x00000001 (NEEDED)                     0x374a5
+ 0x00000001 (NEEDED)                     0x374b6
+ 0x00000001 (NEEDED)                     0x374c8
+ 0x00000001 (NEEDED)                     0x374d2
+ 0x00000001 (NEEDED)                     0x374da
+ 0x00000001 (NEEDED)                     0x374ec
+ 0x00000001 (NEEDED)                     0x374f4
+ 0x00000001 (NEEDED)                     0x37501
+ 0x00000001 (NEEDED)                     0x37509
+ 0x0000000e (SONAME)                     0x2451
+ 0x00000000 (NULL)                       0x0

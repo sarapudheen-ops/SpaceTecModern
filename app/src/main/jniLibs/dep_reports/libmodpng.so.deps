@@ -1,0 +1,9 @@
+
+Dynamic section at offset 0x25690 contains 6 entries:
+  Tag        Type                         Name/Value
+ 0x00000001 (NEEDED)                     0x2352
+ 0x00000001 (NEEDED)                     0x235a
+ 0x00000001 (NEEDED)                     0x2362
+ 0x00000001 (NEEDED)                     0x236a
+ 0x0000000e (SONAME)                     0x2377
+ 0x00000000 (NULL)                       0x0

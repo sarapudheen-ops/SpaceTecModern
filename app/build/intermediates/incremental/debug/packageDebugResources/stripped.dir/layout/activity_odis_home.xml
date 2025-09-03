@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+                                                                   
+            
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="18dp" android:tag="layout/activity_odis_home_0" xmlns:android="http://schemas.android.com/apk/res/android">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ODIS Suite"
+            android:textStyle="bold"
+            android:textSize="26sp"
+            android:gravity="center"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/readVinBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Auto-Read VIN"
+            android:layout_gravity="center" />
+        <TextView
+            android:id="@+id/vinValue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Current VIN: -"
+            android:textSize="16sp"
+            android:layout_marginTop="8dp"
+            android:layout_gravity="center" />
+        <TextView
+            android:id="@+id/vinDetails"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="14sp"
+            android:gravity="start"
+            android:layout_marginBottom="10dp"
+            android:layout_marginTop="4dp"
+            android:background="@android:color/background_light" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/odisMenuRecycler"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:background="@android:color/background_light" />
+    </LinearLayout>
+         

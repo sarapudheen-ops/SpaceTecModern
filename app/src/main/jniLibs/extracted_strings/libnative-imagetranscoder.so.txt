@@ -1,0 +1,2544 @@
+;q p
+__cxa_finalize
+LIBC
+libc.so
+libnative-imagetranscoder.so
+__cxa_atexit
+JNI_OnLoad
+__android_log_print
+__stack_chk_fail
+__stack_chk_guard
+setjmp
+_ZdlPv
+__aeabi_memclr8
+raise
+fputc
+fputs
+realloc
+longjmp
+fwrite
+_ZNSt6vectorIhSaIhEE15_M_range_insertIPhEEvN9__gnu_cxx17__normal_iteratorIS3_S1_EET_S7_St20forward_iterator_tag
+_Znwj
+__aeabi_memmove
+__aeabi_memclr
+__aeabi_memset8
+__aeabi_memcpy
+__aeabi_memset
+__aeabi_memcpy4
+__aeabi_memset4
+exit
+fprintf
+__sF
+sprintf
+getenv
+sscanf
+malloc
+free
+fopen
+fgets
+strchr
+feof
+strncmp
+isspace
+strstr
+fclose
+strcmp
+__aeabi_memclr4
+_ZSt15get_new_handlerv
+__cxa_allocate_exception
+__cxa_throw
+_ZTVSt9bad_alloc
+_ZTISt9bad_alloc
+_ZNSt9bad_allocD1Ev
+strerror
+_ZTVSt13bad_exception
+_ZTISt13bad_exception
+_ZNSt13bad_exceptionD1Ev
+_ZTVSt8bad_cast
+_ZTISt8bad_cast
+_ZNSt8bad_castD1Ev
+_ZTVSt10bad_typeid
+_ZTISt10bad_typeid
+_ZNSt10bad_typeidD1Ev
+__cxa_free_exception
+__cxa_end_cleanup
+strlen
+pthread_create
+_ZNSt9exceptionD2Ev
+_ZTVN10__cxxabiv120__si_class_type_infoE
+_ZTISt9exception
+__cxa_guard_acquire
+__cxa_guard_release
+_ZNSt15__exception_ptr13exception_ptrC1Ev
+write
+_ZNSt15__exception_ptr13exception_ptrD1Ev
+__cxa_pure_virtual
+_ZTVN10__cxxabiv117__class_type_infoE
+syscall
+memcpy
+memmove
+memset
+abort
+pthread_key_create
+pthread_key_delete
+pthread_getspecific
+pthread_setspecific
+__cxa_begin_catch
+__cxa_end_catch
+pthread_mutex_lock
+pthread_mutex_unlock
+memcmp
+memchr
+_ZNKSt9bad_alloc4whatEv
+_ZNSt9bad_allocD2Ev
+_ZNSt9bad_allocD0Ev
+_ZTSSt9bad_alloc
+_ZNKSt8bad_cast4whatEv
+_ZNSt8bad_castD2Ev
+_ZNSt8bad_castD0Ev
+_ZTSSt8bad_cast
+_ZNKSt10bad_typeid4whatEv
+_ZNSt10bad_typeidD2Ev
+_ZNSt10bad_typeidD0Ev
+_ZTSSt10bad_typeid
+_ZNK10__cxxabiv117__class_type_info11__do_upcastEPKS0_PPv
+_ZNK10__cxxabiv117__class_type_info20__do_find_public_srcEiPKvPKS0_S2_
+_ZN10__cxxabiv117__class_type_infoD2Ev
+_ZN10__cxxabiv117__class_type_infoD1Ev
+_ZN10__cxxabiv117__class_type_infoD0Ev
+_ZNK10__cxxabiv117__class_type_info11__do_upcastEPKS0_PKvRNS0_15__upcast_resultE
+_ZNK10__cxxabiv117__class_type_info10__do_catchEPKSt9type_infoPPvj
+_ZNK10__cxxabiv117__class_type_info12__do_dyncastEiNS0_10__sub_kindEPKS0_PKvS3_S5_RNS0_16__dyncast_resultE
+_ZTSN10__cxxabiv117__class_type_infoE
+_ZTIN10__cxxabiv117__class_type_infoE
+_ZSt9terminatev
+__cxa_call_unexpected
+__cxa_allocate_dependent_exception
+__cxa_free_dependent_exception
+__gnu_end_cleanup
+__cxa_type_match
+_ZTIN10__cxxabiv119__foreign_exceptionE
+_ZTIN10__cxxabiv115__forced_unwindE
+__cxa_begin_cleanup
+__cxa_get_globals
+_ZN10__cxxabiv111__terminateEPFvvE
+_ZN10__cxxabiv112__unexpectedEPFvvE
+_ZSt10unexpectedv
+__cxa_get_globals_fast
+__cxa_rethrow
+__cxa_get_exception_ptr
+_ZSt18uncaught_exceptionv
+_ZNSt9exceptionD1Ev
+_ZNSt13bad_exceptionD2Ev
+_ZNKSt9exception4whatEv
+_ZNKSt13bad_exception4whatEv
+_ZNSt9exceptionD0Ev
+_ZNSt13bad_exceptionD0Ev
+_ZN10__cxxabiv115__forced_unwindD2Ev
+_ZN10__cxxabiv115__forced_unwindD1Ev
+_ZN10__cxxabiv115__forced_unwindD0Ev
+_ZN10__cxxabiv119__foreign_exceptionD2Ev
+_ZN10__cxxabiv119__foreign_exceptionD1Ev
+_ZN10__cxxabiv119__foreign_exceptionD0Ev
+_ZTSSt9exception
+_ZTSSt13bad_exception
+_ZTSN10__cxxabiv115__forced_unwindE
+_ZTSN10__cxxabiv119__foreign_exceptionE
+_ZTVSt9exception
+_ZTVN10__cxxabiv115__forced_unwindE
+_ZTVN10__cxxabiv119__foreign_exceptionE
+_ZNSt15__exception_ptr13exception_ptr18_M_safe_bool_dummyEv
+_ZNSt15__exception_ptr13exception_ptrC2Ev
+_ZNSt15__exception_ptr13exception_ptrC2EMS0_FvvE
+_ZNSt15__exception_ptr13exception_ptrC1EMS0_FvvE
+_ZNSt15__exception_ptr13exception_ptr9_M_addrefEv
+_ZNSt15__exception_ptr13exception_ptrC2EPv
+_ZNSt15__exception_ptr13exception_ptrC1EPv
+_ZNSt15__exception_ptr13exception_ptrC2ERKS0_
+_ZNSt15__exception_ptr13exception_ptrC1ERKS0_
+_ZNSt15__exception_ptr13exception_ptr10_M_releaseEv
+_ZNSt15__exception_ptr13exception_ptrD2Ev
+_ZNKSt15__exception_ptr13exception_ptr6_M_getEv
+_ZNSt15__exception_ptr13exception_ptr4swapERS0_
+_ZNSt15__exception_ptr13exception_ptraSERKS0_
+_ZNKSt15__exception_ptr13exception_ptrntEv
+_ZNKSt15__exception_ptr13exception_ptrcvMS0_FvvEEv
+_ZNKSt15__exception_ptr13exception_ptr20__cxa_exception_typeEv
+_ZNSt15__exception_ptreqERKNS_13exception_ptrES2_
+_ZNSt15__exception_ptrneERKNS_13exception_ptrES2_
+_ZSt17current_exceptionv
+_ZSt17rethrow_exceptionNSt15__exception_ptr13exception_ptrE
+_ZSt14get_unexpectedv
+_ZSt13get_terminatev
+_ZSt13set_terminatePFvvE
+_ZN10__cxxabiv119__terminate_handlerE
+_ZSt14set_unexpectedPFvvE
+_ZN10__cxxabiv120__unexpected_handlerE
+__google_potentially_blocking_region_begin
+__google_potentially_blocking_region_end
+_ZTVN9__gnu_cxx20recursive_init_errorE
+_ZTIN9__gnu_cxx20recursive_init_errorE
+_ZN9__gnu_cxx20recursive_init_errorD1Ev
+__cxa_guard_abort
+_ZN9__gnu_cxx20recursive_init_errorD2Ev
+_ZN9__gnu_cxx20recursive_init_errorD0Ev
+_ZTSN9__gnu_cxx20recursive_init_errorE
+_ZSt15set_new_handlerPFvvE
+_ZSt7nothrow
+__cxa_deleted_virtual
+_ZN10__cxxabiv120__si_class_type_infoD2Ev
+_ZN10__cxxabiv120__si_class_type_infoD1Ev
+_ZN10__cxxabiv120__si_class_type_infoD0Ev
+_ZNK10__cxxabiv120__si_class_type_info20__do_find_public_srcEiPKvPKNS_17__class_type_infoES2_
+_ZNK10__cxxabiv120__si_class_type_info12__do_dyncastEiNS_17__class_type_info10__sub_kindEPKS1_PKvS4_S6_RNS1_16__dyncast_resultE
+_ZNK10__cxxabiv120__si_class_type_info11__do_upcastEPKNS_17__class_type_infoEPKvRNS1_15__upcast_resultE
+_ZTSN10__cxxabiv120__si_class_type_infoE
+_ZTIN10__cxxabiv120__si_class_type_infoE
+_ZN9__gnu_cxx27__verbose_terminate_handlerEv
+__cxa_current_exception_type
+__cxa_demangle
+__gcclibcxx_demangle_callback
+__gnu_Unwind_Find_exidx
+_edata
+_end
+__bss_start
+liblog.so
+libm.so
+libstdc++.so
+libdl.so
+	L	H|D	IxD"FyD#
+I"FxDyD
+h|D"qC
+I FyD
+@	 q
+JxDyDzD
+0h)F"F
+k0F]
+yD"F	h	h
+CIDJ
+yDzD
+ VJyDzD
+PIQJyDzD
+LILJyDzD
+GIHJyDzD
+CICJyDzD	h
+6IyD
+*IyD	h)
+java/lang/RuntimeException
+java/io/InputStream
+java/io/OutputStream
+read
+([B)I
+skip
+(J)J
+write
+([B)V
+([BII)V
+failed to register OutputStream.write
+0xqx
+;HxD
+hBH*
+QF*F F
+PF"F3F
+no transformation to perform
+dHdJxDzD
+cHdJxDzD
+gzJF0FQF
+mF1F(FRFCF
+(F!F
+0F)F
+nF(F!F
+0F!F
+lF F
+wrong scale denominator
+scale numerator cannot be greater than 16
+scale numerator cannot be lower than 1
+}y2F@FIF
+AFJF+F
+hFX!
+#IyDQ
+ FAF
+F F1F
+ F1F*FCF
+ F1F
+ F1F*FCF
+(F1F
+0FP!O
+(F!F
+ FP!O
+apo b
+b F]
+HxD ` F
+xD)F
+G F)F
+yD	h
+D	h{D
+pGpG
+!`hO
+Failed to allocate memory for libjpeg output buffer.
+QF*F
+(D``
+@FIF*F
+0D``3
+AFRF
+`hIFRFPD``@F
+PF2F
+VDIF*F0F
+`h5D
+(FAF2F
+ h5D
+vector::_M_range_insert
+G(b F
+Failed to allocate memory for read buffer
+%F0hU
+hBaHF
+!(hAp(h
+D(`P
+ (`h`
+Failed to allcoate memory for byte buffer.
+5j*h
+CF.jO
+yD	h	h
+yD	h	h
+ pGj
+wrong rotation angle
+yD	h	h
+wrong exif orientation
+zD F
+com/facebook/imagepipeline/nativecode/NativeJpegTranscoder
+libnative-imagetranscoder
+could not register JpegTranscoder methods
+BF#F
+0F)F
+BF#F
+0F)F
+FP)``	
+ hE"
+hBa F
+!Bh F
+hEa F
+G F]
+AF"FCiHF
+F`id(
+f `a
+`ie(
+ h~!BhAa FO
+Ah F
+BAFVh8
+FjF F+F
+yD	h	h
+hBaHF
+IFRFFh
+AFBh(F
+!`h "
+ FJ!
+ FF!
+ FI!
+ FF!
+P F)
+P F)
+ FA!
+ Fd!
+ Fo!
+ Fb!
+ Fe!
+ Fd!
+M!BhAa@F
+2\)D
+ F)F
+qi F
+$a F1h
+ F)F
+ F)F
+ F)F
+hBa F
+ F1F
+hBa F
+ F)F
+el F
+%l F
+&)h F
+)i F
+PFIF
+$)]PF
+!xD("
+AxD#ayD
+hBaPF
+$)hJ
+@ PC	
+libjpeg-turbo version 1.5.3 (build 20180808)
+ h1"
+hBa F
+G(j 
+Ah F
+Ah F
+ ha(j
+ `em
+"0X1
+h)F-
+@FQF-
+hBa F
+F`h`
+Bj F
+ `a``
+aC21Q
+	J F
+!3FzD
+!3FzD
+F`id(
+G`m8
+1K F
+zD{D
+zD{D F1F
+%K FzD{D
+#K FzD{D
+F`id(
+(5Tq
+dR"`mG#
+dC"`mM#
+hBa F
+0h	"
+hBa0F
+G hAF*F
+!`hl"
+)l;H
+)xDh`
+6IxDyD
+0HxDh`2H
+1IxDyD
+ h4"
+G0`@
+ F2F
+hBaXF
+HF"F
+HF1F"F
+h!aQhaa
+ak F
+ F1F*F
+`aiA`
+h!a@h`a
+`aiA`
+ta!a@h`a
+F	hQ
+[B3A
+KIyD	h
+ak F
+ F)F2F
+ F)F2F
+`aiA`
+`d	HF
+F+HxD
+h)a@hha(F
+`iiA`
+ j)#
+Gak F2F
+k F*F
+G(h ahh`a
+hBa F
+zDB`
+ehPC
+F(F!F
+FzDB`
+hBa F
+h@EW
+BENh8
+(h#F
+HFAFJF#F
+h!hFhXF
+!h:i
+BVh8
+G(h D(`
+@FIFBF3F
+hFh@F
+ h9i
+ hX6
+0FIF2F+F
+8i `	
+!`h4"
+FLHLI
+hBa F
+(@HyDxD
+1HxD
+(+HyDxD
+&HxDI
+HxDI
+HxDI
+ he!Aa
+!Bh F
+*`PCX
+!FPD
+)FHD
+!F0D
+!0`F
+!FXD
+!F(D
+ @`F1x
+FPF1F
+YF(D
+F`id(
+!`b F
+a`hCh F
+Gg `a
+F`id(
+0h(`
+ h6"
+ h-"
+hBa F
+JDMF
+Bh F
+yD	h	h
+FP)``	
+F`i 
+ h5"
+hBa F
+Ah F
+!ht#Jh
+0 FO
+!ht#Jh
+0 FO
+#hq"
+	h F
+#Eh F
+Ah F
+!aa0F
+CFEh F
+ h~!BhAa FO
+yD	h	h
+	KyD	J
+{DzD
+Ah F
+!h*#
+#)hH
+N0)h
+6jhX5
+ h="
+hBa F
+ h$"
+hBa F
+!9HO
+<!HC
+<! j
+@FQF*
+hBa F
+&P(m
+F h|!
+)FfE
+w"Kh
+KyD{D
+;BhAa
+AcX!Aa
+AcX!Aa
+hBaPF
+hBaPF
+hBaPF
+h!BhAaPF
+hBaPF
+	?.Q
+Ac_!AaPF
+@`h0
+`h%h
+hBaPF
+JhT 
+Phh0
+hh.h
+||w^u^^^^ib^a^^^MMMMMMMML
+KFE??%%%%%%%%%%%%%%%%?????????????? 
+^!Bh
+W!BhAaPF
+hBaPF
+i!.xBh
+hBaPF
+bj!AaPF
+Hbk HaPF
+%	HN
+ hd#Bh
+iBi F
+`ph 
+ph5h
+	Ka@
+F@HxD
+HFZFCF
+HFZFCF
+yD	h	h
+Abf!AaXF
+hBaXF
+hBaXF
+hBaXF
+aqhBh
+(xJ(;
+hxF(
+xI()
+*zkzC
+(xJ(
+hxF(
+ hO!Aa
+aBh F
+ hn!
+ hz"Ch
+ hY!Bh
+	> F
+G({i{Q
+ h\!Aa){
+aBhi{
+G({i{
+!hZ"
+ hp!
+ ho!
+ h[!AaiyBh
+Hxd(
+!Bh F]
+!Eb F
+% gH
+!j g
+!j	% g
+F j!ghC
+`g`j
+	DX6
+PC"h
+<!HC!hHC
+IyDQ
+oyDQ
+IxDyD
+hBaHF
+!HF@
+G`m(
+ h/"
+hBa F
+!`h0"
+`(` o
+SHTN
+DxDh`~D	
+MHNI
+mxDyD
+jCh F
+=H>N
+DxDh`~D	
+7H8I
+mxDyD
+!`hO
+!`hO
+!`hO
+!`hO
+"Jb@o
+F/JzD
+%DHD
+%BHD
+%BHD
+%DHD
+%BHD
+%BHD
+!q`q
+%DPp
+%DHD
+%BHD
+%BHD
+(FUF
+%DQD
+%DQD
+%DQD
+%BQD
+(FUF
+%DQD
+%DQD
+%DQD
+%BQD
+a\Ap
+"A0DY\ip
+"A0D	
+	Y\)q
+%p`p
+ A,pY\ip
+ @]]
+0x)x
+nB(D
+!0&x^
+ @#D
+&3CC
+$#CC
+0 `]
+"@2i
+ AQ\
+ @.p
+]Fp	
+\Bq	
+P]p	
+Fp"D
+,]Dq
+ @ep
+ BM]
+vDaD
+vDcD
+(D)D^
+EBTF
+!`h@"
+``haj
+&(FO
+Ab F
+*J)I*KzD*NyD
+{D~D
+0%FdF
+^h0DX`
+LHxD
+>3@n
+yD	h	h
+AF2F
+yD	h	h
+yHxD
+AF2F
+hJhKaO
+AF2F
+XFAF2F
+AF2FSF
+%(F]
+AxD `
+.#aih
+!BC(F
+*yDa`(
+@h``
+UF`h
+ jhU
+*hNhAF
+  FCFNh
+"~KyD
+hBa(F
+(jHyDxD
+(gHyDxD
+HFQF%
+'"(h
+hBa(F
+IFYHxD
+FQF%
+0F)F%
+)Frf%
+1HxDHc
+.HxDpc
+(&HyDxD
+($HyDxD
+jh(o
+PHCV
+HF!F
+3CDO
+xJx#x
+0F!F2F
+x(F!F
+qqqqkq
+  d F
+G%FU
+	h F
+ `a!l
+{DEg
+yD	h	h3
+"FxD
+!X"xD
+zDFd{D
+zH{I{KxD
+jyD{DP
+(h:#
+ `CA
+ O!F%
+aYjBh
+jAb`!Aa
+Bha!
+j F)F%
+( RDPT
+\H\I
+x xDyD
+)bexD``
+x0xD
+@B1F$
+4AcdE
+hBa@F
+(FIF$
+ F1F$
+!BFCh F
+!@HDU
+!P&D
+P0D(D
+ )x[
+&0TD
+QFdFP
+&BlXF
+!`h,"
+F3H4I
+QxD*byD
+ h0"
+hBa F
+RCh F
+!:#	
+G(b F]
+"*HyD
+((J)KyDzD{D
+!BFCh F
+G0bAF
+EY5D
+h(FO
+F0F 3
+`Hipa
+FxD+F	
+K{DS
+|L|DT
+	SFO
+(F1F
+@3DE
+@3DE
+0@3`E
+,H,J
+jxD,KzD,NP
+{D~DR
+@2cE
+"xDB
+,@yD
+,@yD
+KCHC
+,@yD
+,@yD
+MyD}DQ
+NyD~DQ
+L|DT
+HCLC@C
+IyDQ
+L|DT
+LCHC
+MyD}DQ
+NyD~DQ
+L|DT
+HC@C`DF
+, yD{D
+pCIC
+vC[C
+xDyDP
+UHVIxDyDP
+(Fn`
+F(FT!
+(h8"
+G4HL
+33JxD
+zD``3H
+`.JyD.K
+zqHC
+zqHC
+JPEGMEM
+%ld%c
+hYEH
+ h8"
+ F)F
+0FBh
+G(F1F
+	!8#
+ F)F#
+hBaHF
+F F)F
+hBaHF
+G F1F
+G F1F
+8	 h
+JCHC
+L0XF1F*F
+HF1F#
+	 h8
+ aXF
+	 h8
+pC!a
+hBa0F
+0hG"
+hBa0F
+0FYF
+PEPF
+0FYF
+hBa0F
+hBa0F
+hBa0F
+0hG"
+hBa0F
+0FYF
+PEPF
+0FYF
+hBa0F
+hBa0F
+PF*F
+PF*F
+= F)F
+ah FT"
+ `` F
+$ HF
+$ HF
+ h1"
+hBa F
+@JAKzD{D
+BIyD
+=J>KzD{D
+ h2"
+!AcAb
+ h2"
+G(`O
+(j!F
+$Ovi
+`(FIF
+(FIF
+(F1F
+(F1F
+(F1F
+FyD	hQ
+ F1F
+ F1F
+ F1F
+ F1F
+vFpF(
+NIvFyD	hQ
+t1RB
+DI0FyD	hQ
+ F1F
+ F1F
+ F1F
+$a#FDFT
+PF!F
+%PF!F
+%PF!F
+4@h;
+PF!F
+PF!F
+%PF!F
+%PF!F
+pi@!
+&0.i
+#L.a
+0ha/
+(j!F
+hBa F
+`haj
+&(FO
+ h}!BhAa FO
+Hb F
+<J<KzD{D
+;J<KzD{D
+ h2"
+G(`@!
+ h2"
+G(`O
+XF)F
+XF1F
+XF1F
+6XFm
+XF1F
+4BhAaXFO
+@F1F
+@F1F
+@F1F
+6@Fm
+@F1F
+4BhAa@FO
+(F1F
+ F1F
+ hu!O
+5BhAa FO
+HF)F
+HF1F
+HF1F
+6HFm
+HF1F
+HF1F
+HF1F
+HF1F
+6HFm
+HF1F
+4BhAaHFO
+hBa F
+hi@!
+!0iC
+",3a
+ihhH
+hBa F
+@!QC
+Da^C
+F@F1F!
+@F1F!
+D1+e
+@1+e
+jPE<
+hBa F
+(kil
+hBa F
+(jjl)k
+)m0F!
+@FYF
+D)m0F
+F@FYF
+FPF1F 
+ o1F
+FAF0F 
+	@o 
+AF0F 
+PF1F 
+FVES
+AF0F 
+AF@o 
+FAF0F 
+F(l)m
+hlim
+FFUF
+hBaXF
+&)F3
+Pxx(
+ xM(
+Pz*(
+a\ \@
+)F@xa\A
+0Iz \@
+!	 (D)D
+DXDYD
+z	zA
+1F@xa\A
+Iz \J
+X"Im	
+?VFV
+BF`hQ
+AC o 
+X!@m
+?*FR
+0>*K
+AC`o 
+X!@m
+?]FU
+!bZRBjR
+0 5 4
+X"Im
+/NFV
+2F`hQ
+$*[!
+X!@m
+*F`hQ
+ F2F
+AC`o 
+X!@m
+2F`hQ
+ BF+h
+%bDP
+$1["
+%Q[$
+hbD 
+X!@m
+?%FU
+pF*F
+ 3 4
+!pZ@BXR
+5 3 6
+0>*K
+AC o
+X!@m
+?2FR
+BF`hQ
+AC o
+X!@m
+@>-0
+ D0D
+AxF)
+Axd)
+ pGpG
+bHxD
+(FQF"F
+(FYF
+(FQF"F
+NF1F
+@F1F
+AHxD
+/proc/cpuinfo
+Features
+neon
+JSIMD_FORCENEON
+JSIMD_FORCENONE
+JSIMD_NOHUFFENC
+pGpG
+pGpG
+pGpG
+FcF 
+FcF 
+FcF 
+FcF 
+IxDyD
+QxD(`+
+bChHF
+HxD``
+! mh
+Bh F
+hEh	
+h0j)F
+)FXF
+FYHxD
+IFBh F
+yD	h	h
+AxD `
+pIjjyDQ
+hBa(F
+G)mH
+4Zn}
+hBa(F
+cHxD
+hBa(F
+G^HxD
+hBa(F
+EHxDp
+hBa(F
+8HxD
+hBa(F
+.HxDM
+hBa(F
+#H$IxDyD!`9
+HxD"
+HyD!`xD
+HyD!`xD
+hBa(F
+HxD``
+%P&htF0xND
+NcPO
+QePF
+&htF
+%Ppx
+" XD
+%P"htFV
+" XD
+%P"htFV
+" XD
+%P"htFV
+" XD
+&htF
+%Ppx
+" XD
+%P&h
+" pD
+%P"htFV
+" XD
+eF$h&x
+$`dF
+#``F
+$`tF
+0tFEx
+$`tF
+$`tF
+0tFEx
+$@tDO
+$@tDO
+x)xB
+$@tDO
+$@tDO
+$@tDO
+$@tDO
+#0+D
+$@#DA
+#0#DE
+$@#DO
+!hhH"
+AxD `
+PIxD
+DIxD
+>IxD
+(h1"
+hBa(F
+(h1"
+hBa(F
+Ghh$&
+)PcPa
+!xDtm
+0h6"
+GHxD
+F%`:LO
+8HxD
+0h1"
+hBa0F
+HF1FRF
+G FAFRF
+HF1FRF
+G FAFRF
+@dD"
+#ycD+
+cycDk
+hBaHF
+		4x
+!!vH
+#XFZ
+%XEO
+!!C)C
+ !f\
+!`hp"
+F@IAJxDAKyD
+zD{D
+ h4"
+ h4"
+G(`@
+G(`@
+ F*F
+ F2F
+F/HxD
+F!`DF
+(P@F
+UF1F*F
+yD	h	h
+z@BF
+hBaPF
+~D6h6hD
+&F)F2F
+yD	h	h
+&F)F2F
+yD	h	h
+F4H5I
+A `O
+yD`g
+bCh0F
+IxDyD
+IxDyD
+"``ph
+F`hX
+F^HxD
+ 	ri
+IFBh F
+yD	h	h
+h(j!F
+F"F[F
+)FBh0F
+L #D
+$ 0F
+IhUo
+XDHC
+QxD(`
+hBa F
+nHxD
+hHxD
+]HxDh`
+\HxD5
+XHxDh``j
+OHajxD
+9HxD	
+6HxDh` F
+9HxD
+1HxD
+)HxD
+(HxD
+@bxDh``h
+uDAD
+HxDv
+hBa F
+HxDd
+HxD^
+h	hS
+ `3DFFO
+`^p[
+$@ D
+`^p[
+$@ D
+"0$hQ
+" &h
+h"hV
+!`hO
+!`hO
+!`hO
+!`hO
+khaF
+RDYDN
+h$hV
+<0ppp
+%P&htF
+<pp0p
+h$hV
+<pp0p
+h$hV
+84ptp
+84ptp
+8lp,p
+$hEF
+"PDF
+h1F^
+h$hV
+(`CxfD
+#0.DO
+xPF,x
+AFKx
+0F)F
+C+FB
+x@&D
+(`fD
+2D.DO
+.@%D_
+x)xY
+xA(\
+  C(
+ @FTF
+F1F	
+F.xO
+ @(\XpX
+!`hT"
+0|D4
+hBa`F
+hBa`F
+MFTFH
+%di*n>sCHxMR
+G(h@
+hBaPF
+"C\c
+ hx!BhAa FO
+(F3F
+(iy#
+hJhKaO
+F$J$K
+zD{D
+zD{D F1F
+K FzD{D
+K FzD{D
+ h}!BhAa FO
+ F*F
+TQni
+k3gkkC
+xDaFrF
+P\FE
+ @5@
+l(DS
+P\FE
+#@ DF
+0^FC
+ P3@
+@^FD
+t D.
+0]FC
+ `+@
+PXFE
+srFaF
+@FaF
+@FaF+F
+@FaF+F
+@FaF
+@FaFSF
+@FaF+F
+@FaF
+@FaFSF
+@FaF+F
+0h	"
+hBa0F
+G hAF*F
+hBa@F
+hBa@F
+AIyDq`Bj
+HxDp`
+HxDp`
+hij,k
+F FQF
+RjPC
+! lad
+@AYF
+(F#F
+qKCC
+@2~D
+*6hC
+:SU*D
+jSpr
+P0ZC
+L*DA
+T"rC
+C10D
+1 pAC@
+ *`T
+P0hC
+QQC@
+3YCA
+#~D6h6h0
+ `kC	
+1s1f
+2YCC
+\sqA
+EE]up
+AA\1q
+#~D6h6h 
+@<	i
+uuCA
+$~DB
+1z6h6h
+0qC@
+AFh	
+H%zD
+tP^CA
+G2ZC
+	"*D
+`P5F
+L`YCD
+,&F@
+` AD
+FaF	
+@sCL
+"a`CA
+scCO
+vNC@
+3 `C
+N@`C
+qqCO
+&.fO
+N63D	
+N4&D
+	""D
+1taC
+9tLCN
+1qJC
+ucCB
+pPCN
+skC@
+#SnCM
+uMC@
+4uFE
+M PC
+sSCB
+@) r
+`&{D
+A\ap!p
+uiCB
+&rKO
+3yD	hzD
+LAF:
+(F1F
+LAF:
+(F1F
+FCh"D
+ F#`
+F F#`
+IyD	ha
+)HxD
+FAF"F
+ F2FO
+(`(Fp
+HxDpG
+HxDpG
+`A`pG
+F*FhF
+HxDpG
+HxDpG
+HxDpG
+  F+`
+`c`8
++h9F2F(F
+#%`g`
+HxDpG
+HxDpG
+3yDzD
+3yDzD
+N~D6h&
+ K{D
+@zDxD
+M}D-h%
+#yD	h
+@yDxD
+|D$h#h F
+!F0F
+(F;`
+CxN+
+Cy++
+ LX0
+CyO+
+|D$h
+cxN+
+#yC+
+cy++
+  G*
+! N*
+" U*
+# C*
+$ C*
+% +*
+& +*
+ pGCxN+
+Cy++
+@jpG8
+`(F8
+bxN*
+"yC*
+by+*
+` Fej
+ 0G+
+!0N+
+"0U+
+#0C+
+$0C+
+%0++
+&0++
+HxDpG
+HxDpG
+L|D F
+ ```
+>>>>
+9F0F
+F#x`
+++u#
+#"F+u
+0"Fku
+RF;F
+ZFKF
+ZF3F
+(F!F
+F FB
+"3F/j
+1F F
+F FC
+! FB
+G"N#*pU"kpC#
+pO#*qR"kq
+ F)F
+@	pG
+"B`{D
+`C`pG
+@	pG
+ 0G+
+!0N+
+"0U+
+#0C+
+$0C+
+%0++
+&0++
+KG!N"{D
+! U!
+' C!+"
+{pGPC
+{pG(C
+Ch3DC`D
+KG!N"{D
+W,U!
+Q,C!+"D
+2B`k
+  G*
+! N*
+" U*
+# C*
+$ C*
+% +*
+& +*
+ZiRBZa
+#NFI
+	*KZ
+CppG
+p@`G
+!FJF;F
+XFQF
+h#F1F*F
+ pG@hpGAh
+K F{D
+@L|D
+F0HxD
+0F)F
+)F@F
+|DeY,
+5dDEa
+!`b`
+4cDDa\B\AHBHA C
+PBPA
+hOFFF
+!#k 
+r:WBWA
+V9JBJA
+!#k 
+	3#c
+OFFF
+`\x#
+x_,C
+;IyD
+"C9	
+.IyD81Ni
+FKFCDDa
+cDBa
+IyDp1
+IyDT1
+M}D#hL+
+3;`bh0
+33`bh
+x0;"
+%\xvB
+M}D#hK+
+hGF[
+jh+h
+FcD2
++hjh
+FfDn`
+CF+`k`
+EFWFNF
+_:SBSA
+.;ZBZAcF
+jBjAsBsA`D
+CBCA
+szN+
+&n-!
+`4x+
+/=_,
+ @Bp
+`\xn,
+x0;"
+h+xT+
+`lx_,5
+`,x3
+/>_,
+2cDBa
+_FVFMFDF
+`bcZxL*
+t9NBNA
+h1+;
+Ch"k
+;vIcD#c8
+;xn+
+3bDca
+`E! 
+hZxc*
+F$I8
+8!JF 
+;xm+
+{xa+
+Zxl*
+F;!JFCF 
+t9OBOA
+Zxl*
+6!JF
+t9OBOA
+[xl+
+bFc:
+Zxn*
+Zxn*
+Zxp*
+DbaJF
+Zxr*
+Zxp*
+DcaCF
+`P`j
+Zxr*
+Gh"k;h
+;cD#c@FyD
+I@FyD
+CF[xa+
+Yxl)
+;!BF 
+5!JFJ
+Ch"k
+IcD#cyD
+Sxa+
+KF[h
+`E! 
+hZxc*
+4I@FyD
+CF8!:
+FKF[h
+hZxc*
+I@FyD
+I@FyD
+I@FyD
+8!CF 
+BFRx
+Yxi)
+hMFDF_FVF
+CFfkcc
+t9OBOA
+Sxl+
+6!JF
+Sxn+
+Sxr+
+Sxp+
+2cDba
+KF[h
+Ch"k
+;SIcD#c8
+;xn+
+{xa+
+[xl+
+;!RF 
+9!JF
+`E! 
+5!JF
+'KF[h
+hZxc*
+8!ZF 
+7!JF
+;xm+
+x_*|
+bFc:
+Zxi*
+hFFOF
+V9r;NBNAYBYA
+#fkcc
+t:WBWA
+xE+C
+#jaj
+ChB`*h
+#jbj
+`Cx_+
+`CxF;
+#jbj
+1bDaa
+'!S`
+`!k[h
+3eDca
+'#+`
+FcDk`#k
+3#cx
+3eDca
+'#+`
+FcDk`#k
+3#c[
+3eDca
+'#+`
+FcDk`#k	3#c>
+3eDca
+'#+`
+FcDk`#k
+3#c!
+3eDca
+'#+`
+cDba,"
+"09	
+h`[h
+xs;XBXA
+3eDca
+'#+`]K
+"{D.
+3eDca
+'#+`
+FcDk`#k
+#fkccCxL+
+t:WBWA
+KFcaCF%c
+xT+i
+]C"i
+FeDca
+#i`+`
+"j`j
+2"b 
+SC!i
+;xn+
+{xa+
+[xl+
+;!BF 
+Ch"k
+IcD#c8
+hZxc*
+8!BF;
+;xm+
+Ch"k
+;nIcD#c8
+;xn+
+{xa+
+[xl+
+;!BF 
+;xm+
+hZxc*4
+FfI8
+8!BF;
+Zxi*
+Zxi*
+E:UBUA*
+YBYA
+E9JBJA
+FaFZBZA
+sxE+
+Rh!k
+"cC`
+'@H=%
+!xDk
+kZBSA
+2cDba
+CFYi
+1cDAa
+Sxl+
+`Qxt)
+&n/1
+h1+j
+`Qxl)
+`Zx_*s
+3eDca
+G#h`+`bj#j
+3UP#b
+Bh#k
+FcDRI
+3#cyD
+FcD#c
+xC)S
+Sx0;
+1eDaa
+E"n`
+`*`aj"j
+1eDaa
+!)`n`
+Sx1;
+1eDaa
+!)`n`
+OFFF
+KBKAO,
+C9KBKA
+U;YBYAcF
++jjj
+3PP+b(
+Sxt+5
+`Zxs*
++jjj
+3PP+b
+xE+!
++jjj
+3VP+b
+Sx "
++k !
+3dDka
+F##`CF
+`f`@
+"yD(
+hFFOF
+E:WBWAKBKA;C$
+dh#h
+xT*C
+`ZxA:
+`[xC;
+F@#G
+>!BF
+3dDka
+3+c#
+1)c(
+1)c(
+sxS+(
+$!ji
+2cDja
+hBhAZ+,
+h'+4
+xn+8
+[h"k
+`=&Kx
+t:VBVA
+Kxl+
+h1+K
+Kxp+
+5cDea
+Kxr+
+Eh"k
+IcD#c8
+hZxc*
+Kxn+
+;xn+
+{xa+
+[xl+
+;xm+
+x_*q
+Zxi*
+`YxY)4
+ABAAO+
+#k !
+DF_FVFMF
+5fDEa
+A#3`
+}@eDu`
+x_+,
+Ch"k
+;cD#c@FyD
+`ekccKxL+
+t:WBWA
+xl+!
+`E! 
+t9OBOA
+Zxl*
+6!JF
+xI+u
+3fDca
+#p`3`
+3I@FyD
+CF[xa+
+[xl+
+;!BF;
+:!JF
+hZxc*
+t9OBOA
+Zxl*
+I@FyD
+I@FyD
+I@FyD
+BFRx
+Zxn*
+t9OBOA
+Zxl*
+t9OBOA
+Zxl*
+t9OBOA
+Zxl*
+6!RF
+Zxr*
+Zxp*
+_C"i
+FgDca
+#;`x`
+Zxn*
+Zxn*
+Zxn*
+Zxn*
+Zxp*
+_C"i
+FgDca
+#;`x`[
+Zxr*
+Zxr*
+Zxp*
+_C"i
+FgDca
+#;`x`
+Zxp*
+ZC!i
+DcaCF
+Zxp*
+ZC!i
+DcaKF
+Zxr*
+`E! 
+Zxi*
+`E! 
+Ch"k
+;cD#cHFyD
+IHFyD
+KF[xa+
+[xl+
+;!RF 
+:!JF
+Zxr*
+KF[h
+;xn+
+{xa+
+;!ZF 
+:!RF
+9!JF
+Ch"k
+;qIcD#c8
+KF[h
+hZxc*
+FcI8
+8!RF 
+7!JF
+`E! 
+`E! 
+5!JF
+hZxc*?
+IHFyD
+IHFyD
+IHFyD
+FI+	
+F8!RFKF 
+Zxi*
+SF[h
+;xn+
+{xa+
+FE*=
+;!ZF 
+9!RF
+Ch"k
+;MIcD#c8
+SF[h
+SF[h
+hZxc*@
+F?I8
+8!ZF 
+7!RF
+;xm+
+x_* 
+5!RF
+;xm+
+`E! 
+I@FyD
+CF[xa+
+Yxl)
+;!RF 
+:!BF
+hZxc*;
+I@FyD
+I@FyD
+I@FyD
+FI+	
+F8!CF 
+Ch~I
+FcD#c@FyD
+Yxi)
+BFRx
+JFRx
+I@FyD
+CF[xa+
+FE*:
+Yxl) 
+;!BF 
+:!JF
+Yxi)
+hZxc*;
+I@FyD
+I@FyD
+I@FyD
+FI+	
+F8!CF 
+Ch9I
+FcD#c@FyD
+BFRx
+x_*&
+VFMFDF_F
+T+h=+
+FaFIh
+cPAF
+AFZF
+IFcP,!
+IFbP
+`KF'P}`
+YrQ*
+FFUF
+_FJF
+WF"h(
+XEF*
+@#3@
+bIyD
+^IyD
+ZIyD
+VIyD
+[FcUKF
+`jh 
+PohK
+CF{`SF
+CF[h
+{aSF
+!CFIB
+aF?a
+CF[h
+{bSF
+!CFIB
+D8baF
+CF[h
+PCF{cSF
+"P: `T
+`T:'
+[FcUKF
+h;h1+
+,#QF
+jhvKQh{D
+cP !
+bQ{"
+ih_hSh
+!mhI
+BPt 
+&Ts%
+;hcQ1
+BFV]
+FAxc)
+I{hyD
+I@FyD
+ZFRh
+P,##p
+MFjh 
+UFjh 
+MFjh 
+XFFMF
+MFjh 
+MFjh 
+AFjh
+IFbP-!
+]Fjh 
+IFcP)!
+BFV]
+MFjh
+JFV]
+MFjh 
+MFjh 
+MFjh 
+BFRhAF
+xMha:
+x ?yByAW
+MFjh 
+MFjh 
+BP{ 
+BFV]
+TCF]h+
+PF XJh`DB`8`	h
+I@FyD
+I@FyD
+Fkh 
+_!#P
+FAFZ
+bP("
+Tzh 
+AFbP
+sx_+
+BFV]
+KF[h
+Pi"'p
+#bp:'
+Pn"'p
+#bp-'
+P-##pi#cpn'
+P)##p
+PCF#pb#
+P[#a"#pbp
+F$IyD
+"IyD
+Fr9	
+BIA	
+c"RB
+FgFBF
+BIA	
+Pm"&p
+Pr#&p
+"cpm&
+Pr"%p
+#bpa%
+P_##pF#cpr%
+Pa"&p
+#bpr&
+P{##pp#cpa&
+Pc"%p
+#bpt%
+Pa#%p
+"cpc%
+xIxhyD
+P:##p
+Pt##ph#cpi&
+Pi"&p
+Pu"%p
+#bpm%
+P%pep
+Pc"%p
+#bpc%
+P_##pA#cpc%
+PRh 
+Pt"'p
+#bp '
+Pa#'p
+"cpt'
+P_##pS#cpa'
+"QF`F
+RF:P
+!PZFPFB`
+`XF@h
+ ZF@
+"PPFH`
+`RFHF
+P[F{b
+b[F[h
+[F[h
+GCFRF
+XAFZ
+"CFR
+hVFMFDF_F
+RFW]
+%CPm
+Tc&`U
+TfUo%
+cP !
+bP !
+cP&!
+TIFrh 
+ :%Z
+T%T*%
+Po"&p
+P&##p
+P ##pc#
+"cp%
+P:""p
+#bp 
+Ps"%p
+#bpt%
+Pn#%p
+"cps%
+MF_FDFVF
+KFbh
+2#h(
+2#h(
+RhYF
+*P: hT
+hT:&
+h#hF+
+dh#h
+P:#+p
+"KFR
+!}&Z
+TnT:&
+TnT:&
+P}#:"+pjp
+OFFF
+bP !
+cP[!
+h*+.
+#P  `T
+`T(!
+bPJF
+cP)!
+"[#R
+P ##p(#
+_FVFMFDF
+gF;B
+cP !
+cP(!
+#BF[
+bP("
+bP)!
+"(#R
+WFNFEF
+#OBOA
+B[A;C
+:SBSA
+VF_FMFDF
+_:TBTA
+.;ZBZA
+"ba"b
+b"cbc
+``bC
+F#akF
+YBYA
+zD%m
+3{Z+
+hx`(
+#JF[
+#BF[
+FcFSCcP
+PKFjF
+hCBXA
+I<aBaA
+CxZ+
+SF_+
+sxZ+
+hx`+BK
+Sx0;
+L!zh
+xx`.+
+BmA+
+cF_+
+#yDjF
+#+` 
+#[B+`
+CF;`
+#[B+`
+@ #!
+!1C "
+libnative-imagetranscoder
+could not find RuntimeException class
+could not find InputStream
+could not find OutputStream
+failed to register InputStream.read
+failed to register InputStream.skip
+Could not register JpegTranscoder methods
+quality should not be lower than 1
+quality should not be greater than 100
+could not find NativeJpegTranscoder class
+nativeTranscodeJpeg
+(Ljava/io/InputStream;Ljava/io/OutputStream;III)V
+nativeTranscodeJpegWithExifOrientation
+Bogus message code %d
+ALIGN_TYPE is wrong, please fix
+MAX_ALLOC_CHUNK is wrong, please fix
+Bogus buffer control mode
+Invalid component ID %d in SOS
+Invalid crop request
+DCT coefficient out of range
+IDCT output block size %d not supported
+Component index %d: mismatching sampling ratio %d:%d, %d:%d, %c
+Bogus Huffman table definition
+Bogus input colorspace
+Bogus JPEG colorspace
+Bogus marker length
+Wrong JPEG library version: library is %d, caller expects %d
+Sampling factors too large for interleaved scan
+Invalid memory pool code %d
+Unsupported JPEG data precision %d
+Invalid progressive parameters Ss=%d Se=%d Ah=%d Al=%d
+Invalid progressive parameters at scan script entry %d
+Bogus sampling factors
+Invalid scan script at entry %d
+Improper call to JPEG library in state %d
+JPEG parameter struct mismatch: library thinks size is %u, caller expects %u
+Bogus virtual array access
+Buffer passed to JPEG library is too small
+Suspension not allowed here
+CCIR601 sampling not implemented yet
+Too many color components: %d, max %d
+Unsupported color conversion request
+Bogus DAC index %d
+Bogus DAC value 0x%x
+Bogus DHT index %d
+Bogus DQT index %d
+Empty JPEG image (DNL not supported)
+Read from EMS failed
+Write to EMS failed
+Didn't expect more than one scan
+Input file read error
+Output file write error --- out of disk space?
+Fractional sampling not implemented yet
+Huffman code size table overflow
+Missing Huffman code table entry
+Maximum supported image dimension is %u pixels
+Empty input file
+Premature end of input file
+Cannot transcode due to multiple use of quantization table %d
+Scan script does not transmit all data
+Invalid color quantization mode change
+Not implemented yet
+Requested feature was omitted at compile time
+Arithmetic table 0x%02x was not defined
+Backing store not supported
+Huffman table 0x%02x was not defined
+JPEG datastream contains no image
+Quantization table 0x%02x was not defined
+Not a JPEG file: starts with 0x%02x 0x%02x
+Insufficient memory (case %d)
+Cannot quantize more than %d color components
+Cannot quantize to fewer than %d colors
+Cannot quantize to more than %d colors
+Invalid JPEG file structure: two SOF markers
+Invalid JPEG file structure: missing SOS marker
+Unsupported JPEG process: SOF type 0x%02x
+Invalid JPEG file structure: two SOI markers
+Invalid JPEG file structure: SOS before SOF
+Failed to create temporary file %s
+Read failed on temporary file
+Seek failed on temporary file
+Write failed on temporary file --- out of disk space?
+Application transferred too few scanlines
+Unsupported marker type 0x%02x
+Virtual array controller messed up
+Image too wide for this implementation
+Read from XMS failed
+Write to XMS failed
+Copyright (C) 1991-2017 The libjpeg-turbo Project and many others
+8d  15-Jan-2012
+Caution: quantization tables are too coarse for baseline JPEG
+Adobe APP14 marker: version %d, flags 0x%04x 0x%04x, transform %d
+Unknown APP0 marker (not JFIF), length %u
+Unknown APP14 marker (not Adobe), length %u
+Define Arithmetic Table 0x%02x: 0x%02x
+Define Huffman Table 0x%02x
+Define Quantization Table %d  precision %d
+Define Restart Interval %u
+Freed EMS handle %u
+Obtained EMS handle %u
+End Of Image
+        %3d %3d %3d %3d %3d %3d %3d %3d
+JFIF APP0 marker: version %d.%02d, density %dx%d  %d
+Warning: thumbnail image size does not match data length %u
+JFIF extension marker: type 0x%02x, length %u
+    with %d x %d thumbnail image
+Miscellaneous marker 0x%02x, length %u
+Unexpected marker 0x%02x
+        %4u %4u %4u %4u %4u %4u %4u %4u
+Quantizing to %d = %d*%d*%d colors
+Quantizing to %d colors
+Selected %d colors for quantization
+At marker 0x%02x, recovery action %d
+RST%d
+Smoothing not supported with nonstandard sampling ratios
+Start Of Frame 0x%02x: width=%u, height=%u, components=%d
+    Component %d: %dhx%dv q=%d
+Start of Image
+Start Of Scan: %d components
+    Component %d: dc=%d ac=%d
+  Ss=%d, Se=%d, Ah=%d, Al=%d
+Closed temporary file %s
+Opened temporary file %s
+JFIF extension marker: JPEG-compressed thumbnail image, length %u
+JFIF extension marker: palette thumbnail image, length %u
+JFIF extension marker: RGB thumbnail image, length %u
+Unrecognized component IDs %d %d %d, assuming YCbCr
+Freed XMS handle %u
+Obtained XMS handle %u
+Unknown Adobe color transform code %d
+Corrupt JPEG data: bad arithmetic code
+Inconsistent progression sequence for component %d coefficient %d
+Corrupt JPEG data: %u extraneous bytes before marker 0x%02x
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: bad Huffman code
+Warning: unknown JFIF revision number %d.%02d
+Premature end of JPEG file
+Corrupt JPEG data: found marker 0x%02x instead of RST%d
+Invalid SOS parameters for sequential JPEG
+Application transferred too many scanlines
+$3br
+%&'()*456789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz
+	#3R
+&'()*56789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz
+sAmTb
+BKbhTb~XBK!;
+A!;I2
+sAmTb
+BKbhTb~XBK!;
+A!;I2
+$3br
+%&'()*456789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz
+	#3R
+&'()*56789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz
+Z@&LHA'
+&E*3
+	N1a
+MQC,ARD
+/TF<)VGy#WH
+Q2XXR
+YpU_Z
+Da\">c]$8c^
+VeaFOfb
+Ahd=<c]^7if1Rjg
+Lkh9Fgc^A
+j'Vlk
+UokOP
+Zpm"U
+Z%s: __pos (which is %zu) > this->size() (which is %zu)
+basic_string::_S_create
+basic_string::append
+basic_string::at: __n (which is %zu) >= this->size() (which is %zu)
+basic_string::copy
+basic_string::compare
+basic_string::erase
+basic_string::_M_replace_aux
+basic_string::assign
+basic_string::insert
+basic_string::resize
+basic_string::replace
+basic_string::_S_construct null not valid
+basic_string::basic_string
+basic_string::substr
+generic
+system
+std::bad_alloc
+std::bad_cast
+std::bad_typeid
+__gnu_cxx::__concurrence_lock_error
+__gnu_cxx::__concurrence_unlock_error
+std::exception
+std::bad_exception
+pure virtual method called
+deleted virtual method called
+terminate called recursively
+terminate called after throwing an instance of '
+terminate called without an active exception
+  what():  
+_GLOBAL_
+(anonymous namespace)
+auto
+string literal
+{default arg#
+JArray
+vtable for 
+VTT for 
+construction vtable for 
+typeinfo for 
+typeinfo name for 
+typeinfo fn for 
+non-virtual thunk to 
+virtual thunk to 
+covariant return thunk to 
+java Class for 
+guard variable for 
+TLS init function for 
+TLS wrapper function for 
+reference temporary #
+ for 
+hidden alias for 
+transaction clone for 
+non-transaction clone for 
+operator
+operator 
+new 
+false
+true
+java resource 
+decltype (
+global constructors keyed to 
+global destructors keyed to 
+{lambda(
+{unnamed type#
+ [clone 
+ restrict
+ volatile
+complex 
+imaginary 
+ __vector(
+std::allocator
+allocator
+std::basic_string
+basic_string
+std::string
+std::basic_string<char, std::char_traits<char>, std::allocator<char> >
+std::istream
+std::basic_istream<char, std::char_traits<char> >
+basic_istream
+std::ostream
+std::basic_ostream<char, std::char_traits<char> >
+basic_ostream
+std::iostream
+std::basic_iostream<char, std::char_traits<char> >
+basic_iostream
+alignof 
+const_cast
+delete[] 
+dynamic_cast
+delete 
+operator"" 
+new[]
+reinterpret_cast
+static_cast
+sizeof 
+throw
+throw 
+signed char
+bool
+boolean
+char
+byte
+double
+long double
+float
+__float128
+unsigned char
+unsigned int
+unsigned
+long
+unsigned long
+__int128
+unsigned __int128
+short
+unsigned short
+void
+wchar_t
+long long
+unsigned long long
+decimal32
+decimal64
+decimal128
+half
+char16_t
+char32_t
+decltype(nullptr)
+*N12_GLOBAL__N_121system_error_categoryE
+St14error_category
+*N12_GLOBAL__N_122generic_error_categoryE
+St9bad_alloc
+St8bad_cast
+St10bad_typeid
+N10__cxxabiv117__class_type_infoE
+N9__gnu_cxx24__concurrence_lock_errorE
+N9__gnu_cxx26__concurrence_unlock_errorE
+N10__cxxabiv115__forced_unwindE
+N10__cxxabiv119__foreign_exceptionE
+St9exception
+St13bad_exception
+N9__gnu_cxx20recursive_init_errorE
+N10__cxxabiv120__si_class_type_infoE
+St9type_info
+St11logic_error
+St12length_error
+GCC: (GNU) 4.9.x 20150123 (prerelease)
+Android clang version 5.0.300080  (based on LLVM 5.0.300080)
+gold 1.11
+aeabi
+ARM v7
+.shstrtab
+.note.gnu.build-id
+.dynsym
+.dynstr
+.hash
+.gnu.version
+.gnu.version_d
+.gnu.version_r
+.rel.dyn
+.rel.plt
+.text
+.ARM.extab
+.ARM.exidx
+.rodata
+.data.rel.ro.local
+.fini_array
+.data.rel.ro
+.init_array
+.dynamic
+.got
+.data
+.bss
+.comment
+.note.gnu.gold-version
+.ARM.attributes

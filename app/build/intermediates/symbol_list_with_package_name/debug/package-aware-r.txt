@@ -3287,6 +3287,7 @@ drawable ic_call_answer_video
 drawable ic_call_answer_video_low
 drawable ic_call_decline
 drawable ic_call_decline_low
+drawable ic_camera
 drawable ic_car_brand
 drawable ic_car_default
 drawable ic_car_generic
@@ -3301,6 +3302,7 @@ drawable ic_check_circle
 drawable ic_chevrolet_logo
 drawable ic_chevron_right
 drawable ic_circle
+drawable ic_clear
 drawable ic_clear_black_24
 drawable ic_climate
 drawable ic_clock_black_24dp
@@ -3626,6 +3628,10 @@ id adaptationRecyclerView
 id adaptationSpinner
 id adaptationTitle
 id adasButton
+id adasCalibration
+id adasCarId
+id adasCard
+id adasSystems
 id add
 id alertTitle
 id aligned
@@ -3643,6 +3649,7 @@ id appBarLayout
 id arc
 id arrowIcon
 id asConfigured
+id assemblyPlantResult
 id async
 id auto
 id autoComplete
@@ -3806,6 +3813,7 @@ id chain
 id chain2
 id chains
 id checkConnectionButton
+id checkDigitResult
 id checkbox
 id checkbox_symptom
 id checked
@@ -3830,6 +3838,7 @@ id chip_group_dtc_codes
 id chip_group_symptoms
 id chronometer
 id circle_center
+id clearButton
 id clear_text
 id clip_horizontal
 id clip_vertical
@@ -3838,6 +3847,9 @@ id closeButton
 id closest
 id codingValidationText
 id collapseActionView
+id commercialCard
+id commercialFeatures
+id commercialType
 id componentDetails
 id componentHealthRecyclerView
 id componentName
@@ -3880,6 +3892,7 @@ id dataBinding
 id date_picker_actions
 id decelerate
 id decelerateAndComplete
+id decodeButton
 id decodedBitsLayout
 id decor_content_parent
 id default_activity_button
@@ -3891,6 +3904,7 @@ id design_menu_item_action_area_stub
 id design_menu_item_text
 id design_navigation_view
 id diagnosisPanel
+id diagnosticCapsResult
 id diagnosticFunctionsTitle
 id diagnosticRecyclerView
 id diagnosticsResultCard
@@ -4043,6 +4057,9 @@ id image_brand_logo
 id image_chevron
 id image_icon
 id immediateStop
+id immoArea
+id immoCarId
+id immoCard
 id included
 id indeterminate
 id info
@@ -4101,6 +4118,7 @@ id longCodingPanel
 id ltr
 id m3_side_sheet
 id maintenanceRecyclerView
+id manufacturerResult
 id marquee
 id masked
 id match_constraint
@@ -4143,6 +4161,7 @@ id modelFuel
 id modelImage
 id modelName
 id modelRecycler
+id modelYearResult
 id modelYears
 id moduleRecycler
 id moduleRecyclerView
@@ -4285,6 +4304,7 @@ id progress_bar
 id progress_bar_diagnosis
 id progress_circular
 id progress_horizontal
+id protocolsResult
 id questionText
 id quickActionsLayout
 id radio
@@ -4316,9 +4336,11 @@ id recycler_view_recommendations
 id recycler_view_symptoms
 id refreshPlatformBtn
 id refreshStatusButton
+id regionResult
 id relatedCodesCard
 id repairProceduresCard
 id report_drawn
+id resultsCard
 id resultsList
 id reverseSawtooth
 id rgRelearnMethod
@@ -4338,10 +4360,14 @@ id rvDtcCodes
 id rvRecentActivity
 id rvSearchResults
 id rvSteps
+id sampleVin1
+id sampleVin2
+id sampleVin3
 id save_non_transition_alpha
 id save_overlay_view
 id sawtooth
 id scale
+id scanBarcodeButton
 id scenarioRecyclerView
 id scenarioSelectionPanel
 id scenarioTitleText
@@ -4378,6 +4404,7 @@ id selectedFileText
 id selectedModuleText
 id selectedScenarioText
 id selection_type
+id serialNumberResult
 id serviceFunctionsTitle
 id serviceRecyclerView
 id settings_container
@@ -4719,7 +4746,9 @@ id up
 id useLogo
 id valueContainer
 id valueText
+id vdsResult
 id vehicleHealthCard
+id versionInfo
 id vertical_only
 id viewLogsButton
 id viewPager
@@ -4734,7 +4763,11 @@ id view_tree_view_model_store_owner
 id vinDetails
 id vinEditText
 id vinInput
+id vinInputLayout
+id vinResult
+id vinTypeResult
 id vinValue
+id visResult
 id visible
 id visible_removing_fragment_view_tag
 id warningComponentsCount
@@ -4746,6 +4779,7 @@ id widgetsRecyclerView
 id withText
 id with_icon
 id withinBounds
+id wmiResult
 id wrap
 id wrap_content
 id wrap_content_constrained
@@ -4923,6 +4957,7 @@ layout activity_test_plans
 layout activity_tpms
 layout activity_vehicle_configuration
 layout activity_vehicle_info
+layout activity_vin_scanner
 layout activity_widget_configuration
 layout custom_dialog
 layout design_bottom_navigation_item
@@ -5074,6 +5109,12 @@ layout select_dialog_multichoice_material
 layout select_dialog_singlechoice_material
 layout support_simple_spinner_dropdown_item
 layout tooltip_layout
+layout vin_adas_info
+layout vin_basic_info
+layout vin_commercial_info
+layout vin_components
+layout vin_diagnostic_caps
+layout vin_immo_info
 layout widget_gauge
 layout widget_line_chart
 layout widget_number_display

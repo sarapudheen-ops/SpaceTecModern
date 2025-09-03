@@ -1,0 +1,239 @@
+Android
+r16b
+4479499
+__cxa_finalize
+LIBC
+libc.so
+libboost_multidex.so
+__cxa_atexit
+Java_com_bytedance_boost_1multidex_BoostNative_obtainCheckSum
+adler32
+munmap
+__stack_chk_fail
+__stack_chk_guard
+Java_com_bytedance_boost_1multidex_BoostNative_loadDirectDex
+sigsetjmp
+__android_log_print
+_ZN7_JNIEnv19CallStaticIntMethodEP7_jclassP10_jmethodIDz
+malloc
+__aeabi_memcpy
+_ZN7_JNIEnv9NewObjectEP7_jclassP10_jmethodIDz
+free
+_ZN7_JNIEnv22CallStaticObjectMethodEP7_jclassP10_jmethodIDz
+sSigFlag
+open
+__errno
+lseek
+mmap
+close
+Java_com_bytedance_boost_1multidex_BoostNative_recoverAction
+sigaction
+sIsSetHandler
+Java_com_bytedance_boost_1multidex_BoostNative_makeOptDexFile
+Java_com_bytedance_boost_1multidex_BoostNative_initialize
+dlopen
+libdl.so
+dlsym
+strerror
+strncmp
+__system_property_get
+strncasecmp
+JNI_OnLoad
+siglongjmp
+_edata
+_end
+__bss_start
+__gnu_Unwind_Find_exidx
+abort
+memcpy
+__cxa_begin_cleanup
+__cxa_type_match
+__cxa_call_unexpected
+liblog.so
+libz.so
+libm.so
+libstdc++.so
+"xDAFO
+ !FO
+F F1F
+	(hAFRF
+XFIF
+JyDzD
+IxDyD
+H3FxD
+ h1F
+F h1F
+x3 F
+ h1FZF
+|S F
+F hQF2F
+" FAF
+(FAF
+ hQF*F
+XF)F
+JyDzDw
+ F3F
+F hBm F
+Hc@F
+H!hxD
+H!hxD
+G|HSF!hxD
+GyIzKwHyD{DxD
+F h1FBF
+bIcJyDzD
+ h1F
+G(FAF
+oIoJyDzD
+%HxD
+ ]JyDzD
+XF)F
+ hIF
+LIMJyDzD
+ h1F
+-H-IxDyD
+h	h<
+fail to call open dex file bytes method
+fail to set bytes
+fail to new bytes
+fail to map file
+fail to set array of file bytes
+ yDKF
+mapping file size is %zu
+fail to map file %s
+fail to open %s
+yD	h	h
+yD	h	h
+yD	h	h
+F.H/I
+ (JyDzD
+%H!F
+F0hAF
+QFxD
+F0h!FJF
+G0hAFRF
+(h!FBm(F
+(h!FBm(F
+)hxD
+I@FyD
+JyDzD
+H)hxD
+h{D(F
+`(hAl(F
+ }DzD)F
+JxDzD
+J(hzD
+k(FIF
+(h!FBm(F
+|H)hxD|J|K
+h{D(F
+GyIyD
+xI@FyD
+tM|D}D F
+ pJyDzD
+nJ(hzD
+xD!F
+RH!F
+xD!F
+MH!F
+RH1hxD
+!DHxD
+dalvik/system/DexFile
+mCookie
+mFileName
+Ljava/lang/String;
+guard
+Ldalvik/system/CloseGuard;
+dalvik/system/CloseGuard
+libdvm.so
+com/android/dex/Dex
+yD2F	h	h
+com/bytedance/boost_multidex/BoostNative
+DpG-
+#	 #a7
+FpG	 pGpGp
+F(F!l
+ )F"Fka+i
+0F!l
+5`8F1l
+3l1FO
+rXF{a
+;iPF9FZF
+QF:F;F
+0FYFO
+ F1l
+@lpG
+;i9FBF
+8F1F
+(F!F
+0F!l
+	hA`
+33`(F1l
+0FAF
+ )F2F
+2hshO
+kc3h
+!*F(
+!8FzD
+/(F#
+;CrCh
+1F3F
+(F1F
+b(FH
+2(FB
+2(FB
+2(FB
+2(FB
+2(FB
+BOOST_MULTIDEX.NATIVE
+recover and skip crash
+fail to map dex file
+fail to alloc array object
+fail to alloc array object for jFileContents
+fail to open dex file bytes
+fail to new array of file bytes
+()Ldalvik/system/CloseGuard;
+Fail to find dvm
+_Z17dvmRawDexFileOpenPKcS0_PP10RawDexFileb
+fail to get dvm func
+openDexFile
+([B)I
+<init>
+([B)V
+dvm_dalvik_system_DexFile
+Fail to find DexFile symbols
+fail to set signal handler
+obtainCheckSum
+(Ljava/lang/String;)J
+ro.product.brand
+ro.product.manufacturer
+fail set action, err=%s
+set action successfully
+GCC: (GNU) 4.9.x 20150123 (prerelease)
+Android clang version 5.0.300080  (based on LLVM 5.0.300080)
+gold 1.12
+aeabi
+cortex-a8
+.shstrtab
+.note.android.ident
+.note.gnu.build-id
+.dynsym
+.dynstr
+.hash
+.gnu.version
+.gnu.version_d
+.gnu.version_r
+.rel.dyn
+.rel.plt
+.text
+.ARM.extab
+.ARM.exidx
+.rodata
+.fini_array
+.init_array
+.dynamic
+.got
+.data
+.bss
+.comment
+.note.gnu.gold-version
+.ARM.attributes

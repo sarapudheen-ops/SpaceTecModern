@@ -1,0 +1,31 @@
+
+Dynamic section at offset 0xbd88 contains 28 entries:
+  Tag        Type                         Name/Value
+ 0x00000003 (PLTGOT)                     0xcee0
+ 0x00000002 (PLTRELSZ)                   552 (bytes)
+ 0x00000017 (JMPREL)                     0x4a80
+ 0x00000014 (PLTREL)                     REL
+ 0x00000011 (REL)                        0x4820
+ 0x00000012 (RELSZ)                      608 (bytes)
+ 0x00000013 (RELENT)                     8 (bytes)
+ 0x6ffffffa (RELCOUNT)                   60
+ 0x00000006 (SYMTAB)                     0x114
+ 0x0000000b (SYMENT)                     16 (bytes)
+ 0x00000005 (STRTAB)                     0x1614
+ 0x0000000a (STRSZ)                      10408 (bytes)
+ 0x00000004 (HASH)                       0x3ebc
+ 0x00000001 (NEEDED)                     Shared library: [libstlport_shared.so]
+ 0x00000001 (NEEDED)                     Shared library: [liblog.so]
+ 0x00000001 (NEEDED)                     Shared library: [libm.so]
+ 0x00000001 (NEEDED)                     Shared library: [libstdc++.so]
+ 0x00000001 (NEEDED)                     Shared library: [libc.so]
+ 0x00000001 (NEEDED)                     Shared library: [libdl.so]
+ 0x0000000e (SONAME)                     Library soname: [libClient_Tcp.so]
+ 0x0000001a (FINI_ARRAY)                 0xcc80
+ 0x0000001c (FINI_ARRAYSZ)               8 (bytes)
+ 0x00000019 (INIT_ARRAY)                 0xcc88
+ 0x0000001b (INIT_ARRAYSZ)               8 (bytes)
+ 0x00000010 (SYMBOLIC)                   0x0
+ 0x0000001e (FLAGS)                      SYMBOLIC BIND_NOW
+ 0x6ffffffb (FLAGS_1)                    Flags: NOW
+ 0x00000000 (NULL)                       0x0

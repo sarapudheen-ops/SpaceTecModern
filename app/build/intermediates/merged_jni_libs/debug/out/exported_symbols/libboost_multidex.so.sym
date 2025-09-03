@@ -1,0 +1,48 @@
+
+Symbol table '.dynsym' contains 45 entries:
+   Num:    Value  Size Type    Bind   Vis      Ndx Name
+     0: 00000000     0 NOTYPE  LOCAL  DEFAULT  UND 
+     1: 00000000     0 FUNC    GLOBAL DEFAULT  UND __cxa_finalize@LIBC (2)
+     2: 00000000     0 FUNC    GLOBAL DEFAULT  UND __cxa_atexit@LIBC (2)
+     3: 00000dc5   144 FUNC    GLOBAL DEFAULT   12 Java_com_bytedance_boost_1multidex_BoostNative_obtainCheckSum
+     4: 00000000     0 FUNC    GLOBAL DEFAULT  UND adler32
+     5: 00000000     0 FUNC    GLOBAL DEFAULT  UND munmap@LIBC (2)
+     6: 00000000     0 FUNC    GLOBAL DEFAULT  UND __stack_chk_fail@LIBC (2)
+     7: 00000000     0 OBJECT  GLOBAL DEFAULT  UND __stack_chk_guard@LIBC (2)
+     8: 00000e55  1140 FUNC    GLOBAL DEFAULT   12 Java_com_bytedance_boost_1multidex_BoostNative_loadDirectDex
+     9: 00000000     0 FUNC    GLOBAL DEFAULT  UND sigsetjmp@LIBC (2)
+    10: 00000000     0 FUNC    GLOBAL DEFAULT  UND __android_log_print
+    11: 000013ad    80 FUNC    WEAK   DEFAULT   12 _ZN7_JNIEnv19CallStaticIntMethodEP7_jclassP10_jmethodIDz
+    12: 00000000     0 FUNC    GLOBAL DEFAULT  UND malloc@LIBC (2)
+    13: 00000000     0 FUNC    GLOBAL DEFAULT  UND __aeabi_memcpy
+    14: 000013fd    80 FUNC    WEAK   DEFAULT   12 _ZN7_JNIEnv9NewObjectEP7_jclassP10_jmethodIDz
+    15: 00000000     0 FUNC    GLOBAL DEFAULT  UND free@LIBC (2)
+    16: 0000144d    80 FUNC    WEAK   DEFAULT   12 _ZN7_JNIEnv22CallStaticObjectMethodEP7_jclassP10_jmethodIDz
+    17: 00004011     1 OBJECT  GLOBAL DEFAULT   21 sSigFlag
+    18: 00000000     0 FUNC    GLOBAL DEFAULT  UND open@LIBC (2)
+    19: 00000000     0 FUNC    GLOBAL DEFAULT  UND __errno@LIBC (2)
+    20: 00000000     0 FUNC    GLOBAL DEFAULT  UND lseek@LIBC (2)
+    21: 00000000     0 FUNC    GLOBAL DEFAULT  UND mmap@LIBC (2)
+    22: 00000000     0 FUNC    GLOBAL DEFAULT  UND close@LIBC (2)
+    23: 0000149d    32 FUNC    GLOBAL DEFAULT   12 Java_com_bytedance_boost_1multidex_BoostNative_recoverAction
+    24: 00000000     0 FUNC    GLOBAL DEFAULT  UND sigaction@LIBC (2)
+    25: 00004010     1 OBJECT  GLOBAL DEFAULT   21 sIsSetHandler
+    26: 000014bd   232 FUNC    GLOBAL DEFAULT   12 Java_com_bytedance_boost_1multidex_BoostNative_makeOptDexFile
+    27: 000015a5  1196 FUNC    GLOBAL DEFAULT   12 Java_com_bytedance_boost_1multidex_BoostNative_initialize
+    28: 00000000     0 FUNC    GLOBAL DEFAULT  UND dlopen@LIBC (3)
+    29: 00000000     0 FUNC    GLOBAL DEFAULT  UND dlsym@LIBC (3)
+    30: 00000000     0 FUNC    GLOBAL DEFAULT  UND strerror@LIBC (2)
+    31: 00000000     0 FUNC    GLOBAL DEFAULT  UND strncmp@LIBC (2)
+    32: 00000000     0 FUNC    GLOBAL DEFAULT  UND __system_property_get@LIBC (2)
+    33: 00000000     0 FUNC    GLOBAL DEFAULT  UND strncasecmp@LIBC (2)
+    34: 00001a51   160 FUNC    GLOBAL DEFAULT   12 JNI_OnLoad
+    35: 00000000     0 FUNC    GLOBAL DEFAULT  UND siglongjmp@LIBC (2)
+    36: 00004010     0 NOTYPE  GLOBAL DEFAULT  ABS _edata
+    37: 00004158     0 NOTYPE  GLOBAL DEFAULT  ABS _end
+    38: 00004010     0 NOTYPE  GLOBAL DEFAULT  ABS __bss_start
+    39: 00000000     0 FUNC    WEAK   DEFAULT  UND __gnu_Unwind_Find_exidx
+    40: 00000000     0 FUNC    GLOBAL DEFAULT  UND abort@LIBC (2)
+    41: 00000000     0 FUNC    GLOBAL DEFAULT  UND memcpy@LIBC (2)
+    42: 00000000     0 NOTYPE  WEAK   DEFAULT  UND __cxa_begin_cleanup
+    43: 00000000     0 NOTYPE  WEAK   DEFAULT  UND __cxa_type_match
+    44: 00000000     0 NOTYPE  WEAK   DEFAULT  UND __cxa_call_unexpected

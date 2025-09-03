@@ -10,6 +10,7 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.lifecycle.lifecycleScope
 import com.spacetec.diagnostic.activities.DiagnosticsActivity
 import com.spacetec.diagnostic.activities.TpmsActivity
+import com.spacetec.diagnostic.activities.VinScannerActivity
 import com.spacetec.diagnostic.databinding.ActivityMainBinding
 import com.spacetec.diagnostic.services.RemoteStartService
 import kotlinx.coroutines.launch
@@ -36,6 +37,15 @@ class MainActivity : AppCompatActivity() {
         // Add diagnostics feature as button for now - can be moved to menu later
         binding.btnQuickScan.setOnClickListener {
             startActivity(Intent(this, DiagnosticsActivity::class.java))
+        }
+
+        // VIN Scanner button - add this to your layout
+        try {
+            binding.vinScannerButton.setOnClickListener {
+                startActivity(Intent(this, VinScannerActivity::class.java))
+            }
+        } catch (e: Exception) {
+            // Button not found in layout, add to menu instead
         }
     }
 

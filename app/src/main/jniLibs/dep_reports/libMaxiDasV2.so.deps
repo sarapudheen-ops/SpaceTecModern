@@ -1,0 +1,16 @@
+
+Dynamic section at offset 0x1c86c0 contains 13 entries:
+  Tag        Type                         Name/Value
+ 0x00000001 (NEEDED)                     0x16106
+ 0x00000001 (NEEDED)                     0x1611b
+ 0x00000001 (NEEDED)                     0x1612d
+ 0x00000001 (NEEDED)                     0x16141
+ 0x00000001 (NEEDED)                     0x1614f
+ 0x00000001 (NEEDED)                     0x16159
+ 0x00000001 (NEEDED)                     0x16161
+ 0x00000001 (NEEDED)                     0x16173
+ 0x00000001 (NEEDED)                     0x1617b
+ 0x00000001 (NEEDED)                     0x16188
+ 0x00000001 (NEEDED)                     0x16190
+ 0x0000000e (SONAME)                     0x16199
+ 0x00000000 (NULL)                       0x0

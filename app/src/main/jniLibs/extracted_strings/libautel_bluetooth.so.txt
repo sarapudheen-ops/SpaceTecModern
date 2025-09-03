@@ -1,0 +1,178 @@
+__cxa_finalize
+__cxa_atexit
+_ZNSsD2Ev
+_ZdlPv
+_ZNSt12__node_alloc13_M_deallocateEPvj
+__aeabi_unwind_cpp_pr0
+_ZN7_JNIEnv14DeleteLocalRefEP8_jobject
+__aeabi_unwind_cpp_pr1
+_ZN7_JNIEnv9NewObjectEP7_jclassP10_jmethodIDz
+_ZN7_JNIEnv22CallStaticObjectMethodEP7_jclassP10_jmethodIDz
+_ZN7_JNIEnv23CallStaticBooleanMethodEP7_jclassP10_jmethodIDz
+_ZN7_JNIEnv19CallStaticIntMethodEP7_jclassP10_jmethodIDz
+_Z12GetVersionBTv
+attachThread
+detachThread
+attachThread_bt
+detachThread_bt
+GetCurrentEnv
+GetCurrentEnv_bt
+GetBlueToothForJniClass
+GetBlueToothForJniClassBattery
+OpenJ2534BlueTooth
+__android_log_print
+CloseJ2534BlueTooth
+ToJByteArray
+ToJByteArray_bt
+SendToJ2534BlueTooth
+ReceiveFromJ2534BlueTooth
+OpenJ2534BlueToothBattery
+CloseJ2534BlueToothBattery
+SendToJ2534BlueToothBattery
+ReceiveFromJ2534BlueToothBattery
+_ZNSt4priv12_String_baseIcSaIcEE17_M_allocate_blockEj
+_Znwj
+_ZNSt12__node_alloc11_M_allocateERj
+_ZSt24__stl_throw_length_errorPKc
+_ZNSsC2EPKcRKSaIcE
+strlen
+memcpy
+_ZNSs20_M_compute_next_sizeEj
+_ZNSs9_M_appendEPKcS0_
+_ZNSs9_M_assignEPKcS0_
+memmove
+_ZNSsaSERKSs
+JNI_OnLoad
+_ZNSsC1EPKcRKSaIcE
+__stack_chk_guard
+_ZNSsD1Ev
+__stack_chk_fail
+__aeabi_atexit
+_ZN19BluetoothManager_OC7SetFuncEPvS0_S0_S0_
+g_bluetooth
+_ZN19BluetoothManager_OC10SetFuncBasEPvS0_S0_S0_
+_edata
+__bss_start
+_end
+libstlport_shared.so
+liblog.so
+libm.so
+libstdc++.so
+libc.so
+libdl.so
+libautel_bluetooth.so
+K{DXipGf"
+JzDQj
+K{D\jT
+KyDzD{D
+KzD{D
+*F!F
+K{D[j
+KzD{D
+*F!F
+@S3F
+G F|
+@S3F
+G F|
+KzD{D
+!F2F+F
+#J#KzD{D
+"F1F
+!FBF
+KzD{D
+*F!F
+KzD{D
+*F!F
+KzD{D
+!F2F+F
+#J#KzD{D
+"F1F
+!FBF
+`a a
+1F*F
+F`iAF#i
+FD%a&`
+U#i*x
+'a F
+ai#iJ
+HU"i
+!i Fci:F
+D;h~D
+J1FCFzD
+ F{D
+J1FzD
+zDCF
+~K~I
+J{DyD
+{J{K
+hzD{D
+GsK{DP
+mJ1FzD
+ eJ1F
+zD;F
+_K_I`J{DyD
+\J\K
+hzD{D
+GTK{D
+JJ1FzD
+ BJ1F
+zD;F
+6J1FzD
+ .J1F
+zD;F
+ )I)J{DyD
+(K(I)J{DyD
+%J%K
+hzD{D
+K1F{DXb
+3yDzD
+L	I|DyD F
+J FyD	hzD
+L|D$h
+L|D$h aaa
+OpenJ2534BlueTooth
+JNI_OnLoad
+LIBDIAG
+%s is null
+openBlueTooth
+closeBlueTooth
+sendToBlueTooth
+([B)I
+receiveFromBlueTooth
+()[B
+basic_string
+libautel_bluetooth %s begin %s
+com/Autel/maxi/BlueTooth/BlueToothForJni
+com/autel/mobvdt200/jnilibs/bluetooth/BluetoothForJni
+com/autel/mobvdt200/jnilibs/bluetooth/BSBluetoothForJni
+com/Autel/maxi/BlueTooth/BSBluetoothForJni
+libautel_bluetooth %s find %s cls=%x
+libautel_bluetooth %s find %s error
+libautel_bluetooth %s find %s success
+<init>
+libautel_bluetooth %s not find any
+libautel_bluetooth %s end
+V1.05.05
+GCC: (GNU) 4.6 20120106 (prerelease)
+gold 1.10
+aeabi
+ARM v7
+.shstrtab
+.dynsym
+.dynstr
+.hash
+.rel.dyn
+.rel.plt
+.text
+.ARM.extab
+.ARM.exidx
+.rodata
+.fini_array
+.init_array
+.dynamic
+.got
+.data
+.bss
+.comment
+.note.gnu.gold-version
+.ARM.attributes
